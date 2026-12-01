@@ -21,8 +21,20 @@ HERE="$ROOT/scripts/legacy"
 cd "$ROOT"
 export LEGACY_EPOCH="${LEGACY_EPOCH:-2026-01-01 00:00:00}"
 
-php "$HERE/write-env.php" .env
-php artisan config:clear -q
+# The PHP that install.sh selects. Another PHP earlier on PATH (such as a nix build)
+# can silently ignore libfaketime and write real timestamps into reference.sql.
+PHP=/usr/bin/php
+frozen() { faketime -f "$LEGACY_EPOCH" "$@"; }
+
+# Stop before changing anything if the clock is not actually frozen.
+seen="$(frozen "$PHP" -r 'echo date("Y-m-d");')"
+if [ "$seen" != "${LEGACY_EPOCH%% *}" ]; then
+  echo "bootstrap-db.sh: faketime did not take effect (PHP sees $seen, expected ${LEGACY_EPOCH%% *}); nothing changed" >&2
+  exit 1
+fi
+
+"$PHP" "$HERE/write-env.php" .env
+"$PHP" artisan config:clear -q
 
 # Stubs from tests.yml: the version files, and an empty compiled-assets manifest
 # unless install.sh has built the real assets.
@@ -40,7 +52,7 @@ mkdir -p public/js public/css
   echo "}"
 } > public/mix-manifest.json
 
-eval "$(php -r '
+eval "$("$PHP" -r '
 require "vendor/autoload.php";
 $e = Dotenv\Dotenv::parse(file_get_contents(".env"));
 foreach (["DB_HOST","DB_PORT","DB_USERNAME","DB_PASSWORD"] as $k) echo $k, "=", escapeshellarg($e[$k] ?? ""), "\n";
@@ -53,14 +65,13 @@ for db in monica monica_test; do
 done
 "${MYSQL[@]}" monica < scripts/database.test.sql
 
-frozen() { faketime -f "$LEGACY_EPOCH" "$@"; }
-frozen php artisan migrate --no-interaction --force -q
-frozen php artisan db:seed --no-interaction --force -q
+frozen "$PHP" artisan migrate --no-interaction --force -q
+frozen "$PHP" artisan db:seed --no-interaction --force -q
 if ! grep -q '^PASSPORT_PRIVATE_KEY=' .env && [ ! -f storage/oauth-private.key ]; then
-  php artisan passport:keys --no-interaction -q
+  "$PHP" artisan passport:keys --no-interaction -q
 fi
-frozen php artisan passport:client --personal --name="Monica Personal Access Client" --no-interaction -q
-php "$HERE/normalize.php"
+frozen "$PHP" artisan passport:client --personal --name="Monica Personal Access Client" --no-interaction -q
+"$PHP" "$HERE/normalize.php"
 
 # One row per INSERT so diffs stay readable. Uses the MySQL 8.4 mysqldump that
 # .agents/setup installs; a MariaDB mysqldump formats differently and starts with a

@@ -21,6 +21,15 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: rust
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: rust/package-lock.json
+      # Frontend first: npm run build writes public/build, which the Rust tests may read.
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
       - run: cargo fmt --check
       - run: cargo clippy --workspace --all-targets -- -D warnings
       - run: cargo build --workspace
