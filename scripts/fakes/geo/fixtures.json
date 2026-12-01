@@ -1,0 +1,88 @@
+{
+  "default": {
+    "country_code": "US",
+    "country_name": "United States",
+    "region": "New York",
+    "region_code": "NY",
+    "city": "New York",
+    "postal": "10001",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "currency_code": "USD",
+    "currency_name": "US Dollar",
+    "currency_symbol": "$",
+    "time_zone": "America/New_York"
+  },
+  "ips": {
+    "81.2.69.142": {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "region": "England",
+      "region_code": "ENG",
+      "city": "London",
+      "postal": "EC1A",
+      "latitude": 51.5142,
+      "longitude": -0.0931,
+      "currency_code": "GBP",
+      "currency_name": "British Pound",
+      "currency_symbol": "£",
+      "time_zone": "Europe/London"
+    },
+    "89.160.20.112": {
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "region": "Östergötland County",
+      "region_code": "E",
+      "city": "Linköping",
+      "postal": "582 12",
+      "latitude": 58.4167,
+      "longitude": 15.6167,
+      "currency_code": "SEK",
+      "currency_name": "Swedish Krona",
+      "currency_symbol": "kr",
+      "time_zone": "Europe/Stockholm"
+    },
+    "2.2.2.2": {
+      "country_code": "FR",
+      "country_name": "France",
+      "region": "Île-de-France",
+      "region_code": "IDF",
+      "city": "Paris",
+      "postal": "75001",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "currency_code": "EUR",
+      "currency_name": "Euro",
+      "currency_symbol": "€",
+      "time_zone": "Europe/Paris"
+    },
+    "133.242.0.1": {
+      "country_code": "JP",
+      "country_name": "Japan",
+      "region": "Tokyo",
+      "region_code": "13",
+      "city": "Tokyo",
+      "postal": "100-0001",
+      "latitude": 35.6895,
+      "longitude": 139.6917,
+      "currency_code": "JPY",
+      "currency_name": "Japanese Yen",
+      "currency_symbol": "¥",
+      "time_zone": "Asia/Tokyo"
+    },
+    "8.8.8.8": {
+      "country_code": "US",
+      "country_name": "United States",
+      "region": "California",
+      "region_code": "CA",
+      "city": "Mountain View",
+      "postal": "94043",
+      "latitude": 37.386,
+      "longitude": -122.0838,
+      "currency_code": "USD",
+      "currency_name": "US Dollar",
+      "currency_symbol": "$",
+      "time_zone": "America/Los_Angeles"
+    }
+  }
+}

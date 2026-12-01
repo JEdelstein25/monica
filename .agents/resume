@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# geo-fake listens on 80 and 443 as the orb user; make sure the kernel still allows it after a wake.
+set -euo pipefail
+sudo -n sysctl -q -w net.ipv4.ip_unprivileged_port_start=0

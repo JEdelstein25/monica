@@ -1,0 +1,260 @@
+#!/usr/bin/env bash
+# Prepares an orb for the Monica 4.x -> Laravel Rust migration: the Rust toolchain,
+# the dev services in .amp/services.yaml (MySQL 8.4, Redis, Mailpit, MinIO, stripe-mock,
+# geo-fake), their data, and the shared env file both apps read. Idempotent; then runs
+# every executable in .agents/setup.d/ in name order.
+set -euo pipefail
+
+repo="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+opt=/opt/monica-dev
+data="$HOME/.local/share/monica-dev"
+envdir="$repo/.amp/env"
+shared_env="$envdir/shared.env"
+
+MYSQL_VERSION=8.4.10
+MYSQL_SHA256=88ac9cc85bed076c4c8c6e816c3369a6febfbb5db13e6e174f1d8971161e0b77
+MAILPIT_VERSION=1.34.1
+MAILPIT_SHA256=018fb5d931f8d3725ea46839622fcb89ab2440a104186c7f410a74ada04895cc
+STRIPE_MOCK_VERSION=0.206.0
+STRIPE_MOCK_SHA256=b6fe5a8f02aaeb5a5001710b304fc93a222f1983a9a6050a38f55cfdc48b8d19
+# MinIO no longer publishes binaries; conda-forge builds them from the release tags.
+MINIO_PKG=minio-server-2025.10.15.17.29.55-ha770c72_1
+MINIO_SHA256=4de06c59e37080837f9c6c3b40f1eac87c4b8dbf2f693b453de721bbe3354b72
+MC_PKG=minio-client-2025.08.13.08.35.41-hfc2019e_0
+MC_SHA256=5dc8fdb7306c97d7243328350cc43b44a7f4e1c08b3d0bf22df18d3adb476c39
+
+step() { echo "==> $* ($(date +%T))"; }
+
+# Downloads $1 to $2 and checks it against sha256 $3.
+fetch() {
+  curl -fsSL --compressed --retry 3 -o "$2" "$1"
+  echo "$3  $2" | sha256sum -c --quiet -
+}
+
+link() { sudo ln -sfn "$1" "/usr/local/bin/$(basename "$1")"; }
+
+step "System packages"
+pkgs=(redis-server redis-tools mkcert libaio1t64 libnuma1 swaks xz-utils zstd unzip openssl)
+missing=()
+for p in "${pkgs[@]}"; do
+  dpkg-query -W -f='${Status}' "$p" 2>/dev/null | grep -q "install ok installed" || missing+=("$p")
+done
+if ((${#missing[@]})); then
+  sudo apt-get update -qq
+  sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${missing[@]}"
+fi
+# .amp/services.yaml runs Redis; keep the Debian unit from holding port 6379.
+if systemctl is-enabled --quiet redis-server 2>/dev/null || systemctl is-active --quiet redis-server 2>/dev/null; then
+  sudo systemctl disable --now redis-server
+fi
+
+step "Low ports for geo-fake (80, 443)"
+echo "net.ipv4.ip_unprivileged_port_start=0" | sudo tee /etc/sysctl.d/60-monica-dev.conf >/dev/null
+sudo sysctl -q -w net.ipv4.ip_unprivileged_port_start=0
+
+sudo mkdir -p "$opt"
+sudo chown "$(id -u):$(id -g)" "$opt"
+mkdir -p "$data" "$envdir"
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+
+step "Rust toolchain"
+channel=1.99
+if [[ -f "$repo/rust/rust-toolchain.toml" ]]; then
+  channel="$(sed -nE 's/^channel *= *"([^"]+)".*/\1/p' "$repo/rust/rust-toolchain.toml")"
+fi
+if [[ ! -x "$HOME/.cargo/bin/rustup" ]]; then
+  curl -fsSL --compressed https://sh.rustup.rs -o "$tmp/rustup-init.sh"
+  sh "$tmp/rustup-init.sh" -y --no-modify-path --profile minimal --default-toolchain none
+fi
+"$HOME/.cargo/bin/rustup" toolchain list | grep -q "^$channel" \
+  || "$HOME/.cargo/bin/rustup" toolchain install "$channel" --profile minimal -c rustfmt,clippy
+"$HOME/.cargo/bin/rustup" default "$channel" >/dev/null
+for b in rustup cargo rustc rustdoc rustfmt cargo-fmt cargo-clippy clippy-driver; do
+  link "$HOME/.cargo/bin/$b"
+done
+grep -qxF '. "$HOME/.cargo/env"' "$HOME/.bash_profile" 2>/dev/null || echo '. "$HOME/.cargo/env"' >>"$HOME/.bash_profile"
+
+step "MySQL $MYSQL_VERSION"
+mysql_home="$opt/mysql-$MYSQL_VERSION"
+if [[ ! -x "$mysql_home/bin/mysqld" ]]; then
+  fetch "https://cdn.mysql.com/archives/mysql-8.4/mysql-$MYSQL_VERSION-linux-glibc2.28-x86_64-minimal.tar.xz" "$tmp/mysql.tar.xz" "$MYSQL_SHA256"
+  mkdir -p "$tmp/mysql"
+  tar -xJf "$tmp/mysql.tar.xz" -C "$tmp/mysql" --strip-components=1
+  # Only the server and the clients; skip the test and debug binaries.
+  rm -f "$tmp/mysql/bin/"*debug* "$tmp/mysql/bin/mysqltest"* 2>/dev/null || true
+  mv "$tmp/mysql" "$mysql_home"
+fi
+# Debian 13 renamed libaio.so.1; mysqld finds it in its own lib/private (RUNPATH).
+ln -sfn /usr/lib/x86_64-linux-gnu/libaio.so.1t64 "$mysql_home/lib/private/libaio.so.1"
+ln -sfn "$mysql_home" "$opt/mysql"
+for b in mysqld mysql mysqladmin mysqldump; do link "$opt/mysql/bin/$b"; done
+
+mkdir -p "$data/mysql"
+cat >"$data/my.cnf" <<EOF
+[mysqld]
+basedir=$opt/mysql
+datadir=$data/mysql/data
+socket=$data/mysql/mysql.sock
+pid-file=$data/mysql/mysqld.pid
+port=3306
+bind-address=127.0.0.1
+mysqlx=OFF
+character-set-server=utf8mb4
+collation-server=utf8mb4_unicode_ci
+# Dev speed over durability.
+skip-log-bin
+innodb_flush_log_at_trx_commit=0
+innodb_doublewrite=OFF
+innodb_buffer_pool_size=256M
+performance_schema=OFF
+EOF
+cat >"$HOME/.my.cnf" <<EOF
+[client]
+host=127.0.0.1
+user=monica
+password=monica
+EOF
+chmod 600 "$HOME/.my.cnf"
+if [[ ! -d "$data/mysql/data/mysql" ]]; then
+  rm -rf "$data/mysql/data"
+  "$opt/mysql/bin/mysqld" --defaults-file="$data/my.cnf" --initialize-insecure --user="$(id -un)"
+fi
+
+mysql_bootstrap_sql="
+CREATE USER IF NOT EXISTS 'monica'@'%' IDENTIFIED BY 'monica';
+CREATE USER IF NOT EXISTS 'monica'@'localhost' IDENTIFIED BY 'monica';
+GRANT ALL PRIVILEGES ON *.* TO 'monica'@'%';
+GRANT ALL PRIVILEGES ON *.* TO 'monica'@'localhost';
+CREATE DATABASE IF NOT EXISTS monica CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE IF NOT EXISTS monica_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+"
+root_mysql() { "$opt/mysql/bin/mysql" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
+root_admin() { "$opt/mysql/bin/mysqladmin" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
+if root_admin ping >/dev/null 2>&1; then
+  root_mysql -e "$mysql_bootstrap_sql"
+else
+  # Start a private server without networking, so a stopped mysql service's port stays free.
+  "$opt/mysql/bin/mysqld" --defaults-file="$data/my.cnf" --skip-networking >"$tmp/mysqld.log" 2>&1 &
+  for _ in $(seq 60); do root_admin ping >/dev/null 2>&1 && break; sleep 0.5; done
+  root_mysql -e "$mysql_bootstrap_sql"
+  root_admin shutdown
+  wait
+fi
+
+step "Mailpit $MAILPIT_VERSION"
+if [[ ! -x "$opt/mailpit-$MAILPIT_VERSION/mailpit" ]]; then
+  fetch "https://github.com/axllent/mailpit/releases/download/v$MAILPIT_VERSION/mailpit-linux-amd64.tar.gz" "$tmp/mailpit.tgz" "$MAILPIT_SHA256"
+  mkdir -p "$opt/mailpit-$MAILPIT_VERSION"
+  tar -xzf "$tmp/mailpit.tgz" -C "$opt/mailpit-$MAILPIT_VERSION" mailpit
+fi
+link "$opt/mailpit-$MAILPIT_VERSION/mailpit"
+
+step "stripe-mock $STRIPE_MOCK_VERSION"
+if [[ ! -x "$opt/stripe-mock-$STRIPE_MOCK_VERSION/stripe-mock" ]]; then
+  fetch "https://github.com/stripe/stripe-mock/releases/download/v$STRIPE_MOCK_VERSION/stripe-mock_${STRIPE_MOCK_VERSION}_linux_amd64.tar.gz" "$tmp/stripe-mock.tgz" "$STRIPE_MOCK_SHA256"
+  mkdir -p "$opt/stripe-mock-$STRIPE_MOCK_VERSION"
+  tar -xzf "$tmp/stripe-mock.tgz" -C "$opt/stripe-mock-$STRIPE_MOCK_VERSION" stripe-mock
+fi
+link "$opt/stripe-mock-$STRIPE_MOCK_VERSION/stripe-mock"
+
+step "MinIO and mc"
+for spec in "$MINIO_PKG:$MINIO_SHA256:minio" "$MC_PKG:$MC_SHA256:mc"; do
+  IFS=: read -r pkg sha bin <<<"$spec"
+  if [[ ! -x "$opt/$pkg/$bin" ]]; then
+    fetch "https://conda.anaconda.org/conda-forge/linux-64/$pkg.conda" "$tmp/$pkg.conda" "$sha"
+    mkdir -p "$tmp/$pkg" "$opt/$pkg"
+    unzip -q -o "$tmp/$pkg.conda" "pkg-$pkg.tar.zst" -d "$tmp/$pkg"
+    zstd -dcq "$tmp/$pkg/pkg-$pkg.tar.zst" | tar -x -C "$tmp/$pkg" "bin/$bin"
+    mv "$tmp/$pkg/bin/$bin" "$opt/$pkg/$bin"
+  fi
+  link "$opt/$pkg/$bin"
+done
+
+step "Shared env ($shared_env)"
+# Generated once and never committed; each missing name is added, existing values stay.
+touch "$shared_env"
+chmod 600 "$shared_env"
+add() { grep -q "^$1=" "$shared_env" || printf '%s=%s\n' "$1" "$2" >>"$shared_env"; }
+add APP_ENV local
+add APP_KEY "base64:$(openssl rand -base64 32)"
+add HASH_SALT "$(openssl rand -hex 20)"
+add HASH_LENGTH 18
+add DB_CONNECTION mysql
+add DB_HOST 127.0.0.1
+add DB_PORT 3306
+add DB_DATABASE monica
+add DB_USERNAME monica
+add DB_PASSWORD monica
+add DB_TEST_HOST 127.0.0.1
+add DB_TEST_PORT 3306
+add DB_TEST_DATABASE monica_test
+add DB_TEST_USERNAME monica
+add DB_TEST_PASSWORD monica
+add REDIS_HOST 127.0.0.1
+add REDIS_PORT 6379
+add MAIL_MAILER smtp
+add MAIL_HOST 127.0.0.1
+add MAIL_PORT 1025
+add MAIL_ENCRYPTION null
+add MAIL_USERNAME null
+add MAIL_PASSWORD null
+add MAIL_FROM_ADDRESS monica@example.test
+add MAIL_FROM_NAME Monica
+add AWS_ACCESS_KEY_ID monica
+add AWS_SECRET_ACCESS_KEY "$(openssl rand -hex 16)"
+add AWS_DEFAULT_REGION us-east-1
+add AWS_BUCKET monica
+add AWS_ENDPOINT http://127.0.0.1:9000
+add AWS_USE_PATH_STYLE_ENDPOINT true
+add STRIPE_KEY pk_test_123
+add STRIPE_SECRET sk_test_123
+add STRIPE_WEBHOOK_SECRET whsec_monica_dev
+add STRIPE_API_BASE http://127.0.0.1:12111
+add IPDATA_TOKEN geo-fake-token
+add GEOLOCATION_URL http://127.0.0.1:8089
+if ! grep -q '^PASSPORT_PRIVATE_KEY=' "$shared_env"; then
+  openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:4096 -out "$tmp/oauth-private.key" 2>/dev/null
+  openssl pkey -in "$tmp/oauth-private.key" -pubout -out "$tmp/oauth-public.key"
+  printf 'PASSPORT_PRIVATE_KEY="%s"\nPASSPORT_PUBLIC_KEY="%s"\n' \
+    "$(cat "$tmp/oauth-private.key")" "$(cat "$tmp/oauth-public.key")" >>"$shared_env"
+fi
+
+step "MinIO data and the monica bucket"
+mkdir -p "$data/minio"
+minio_user="$(sed -n 's/^AWS_ACCESS_KEY_ID=//p' "$shared_env")"
+minio_pass="$(sed -n 's/^AWS_SECRET_ACCESS_KEY=//p' "$shared_env")"
+"$opt/$MC_PKG/mc" alias set local http://127.0.0.1:9000 "$minio_user" "$minio_pass" --api S3v4 --path on >/dev/null
+if curl -fsS -o /dev/null http://127.0.0.1:9000/minio/health/live 2>/dev/null; then
+  "$opt/$MC_PKG/mc" mb --ignore-existing local/monica >/dev/null
+elif [[ ! -d "$data/minio/monica" ]]; then
+  MINIO_ROOT_USER="$minio_user" MINIO_ROOT_PASSWORD="$minio_pass" \
+    "$opt/$MINIO_PKG/minio" server "$data/minio" --address 127.0.0.1:19000 --console-address 127.0.0.1:19001 >"$tmp/minio.log" 2>&1 &
+  minio_pid=$!
+  for _ in $(seq 60); do curl -fsS -o /dev/null http://127.0.0.1:19000/minio/health/live 2>/dev/null && break; sleep 0.5; done
+  MC_HOST_bootstrap="http://$minio_user:$minio_pass@127.0.0.1:19000" "$opt/$MC_PKG/mc" mb --ignore-existing bootstrap/monica >/dev/null
+  kill "$minio_pid"
+  wait "$minio_pid" || true
+fi
+
+step "Local CA and the geo-fake certificate"
+export CAROOT="$HOME/.local/share/mkcert"
+if [[ ! -f "$CAROOT/rootCA.pem" ]] || ! grep -qF "$(sed -n 2p "$CAROOT/rootCA.pem")" /etc/ssl/certs/ca-certificates.crt; then
+  TRUST_STORES=system mkcert -install
+fi
+mkdir -p "$envdir/certs"
+if [[ ! -f "$envdir/certs/geo.pem" ]]; then
+  mkcert -cert-file "$envdir/certs/geo.pem" -key-file "$envdir/certs/geo-key.pem" \
+    localhost 127.0.0.1 ::1 api.ipdata.co ipinfo.io www.geoplugin.net geoplugin.net
+fi
+cp "$CAROOT/rootCA.pem" "$envdir/certs/ca.pem"
+
+if [[ -d "$repo/.agents/setup.d" ]]; then
+  for f in "$repo"/.agents/setup.d/*; do
+    [[ -f "$f" && -x "$f" ]] || continue
+    step "setup.d/$(basename "$f")"
+    "$f"
+  done
+fi
+
+step "Done"

@@ -1,0 +1,27 @@
+# Dev services for the Monica migration. .agents/setup installs them and prepares their data
+# under ~/.local/share/monica-dev; shared settings live in .amp/env/shared.env (git-ignored).
+services:
+  mysql:
+    command: exec mysqld --defaults-file="$HOME/.local/share/monica-dev/my.cnf" --console
+    port: 3306
+  redis:
+    command: mkdir -p "$HOME/.local/share/monica-dev/redis" && exec redis-server --bind 127.0.0.1 --port 6379 --dir "$HOME/.local/share/monica-dev/redis" --save "" --appendonly no
+    port: 6379
+  mailpit:
+    command: exec mailpit --smtp 127.0.0.1:1025 --listen 127.0.0.1:8025 --database "$HOME/.local/share/monica-dev/mailpit.db" --smtp-auth-accept-any --smtp-auth-allow-insecure
+    port: 8025
+    health: /readyz
+  minio:
+    command: set -a && . .amp/env/shared.env && set +a && MINIO_ROOT_USER="$AWS_ACCESS_KEY_ID" MINIO_ROOT_PASSWORD="$AWS_SECRET_ACCESS_KEY" exec minio server "$HOME/.local/share/monica-dev/minio" --address 127.0.0.1:9000 --console-address 127.0.0.1:9001
+    port: 9000
+    health: /minio/health/ready
+  stripe-mock:
+    command: exec stripe-mock -http-port 12111
+    port: 12111
+  geo-fake:
+    # Plain HTTP on 8089 for the Rust app (GEOLOCATION_URL); 80 and 443 (mkcert certificate)
+    # for the legacy app, which reaches api.ipdata.co over HTTPS and ipinfo.io and
+    # www.geoplugin.net over HTTP once those names point at 127.0.0.1.
+    command: exec python3 scripts/fakes/geo/server.py --http 8089 --http 80 --https 443 --cert .amp/env/certs/geo.pem --key .amp/env/certs/geo-key.pem
+    port: 8089
+    health: /healthz
