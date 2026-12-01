@@ -1,5 +1,6 @@
 //! Shared code for every Monica section, and the `core` section itself.
 
+pub mod mail;
 pub mod schedule;
 
 use laravel::container::Registrar;
