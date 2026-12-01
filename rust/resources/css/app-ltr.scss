@@ -1,0 +1,6 @@
+// Monica's left-to-right stylesheet. Task #106 ports resources/sass/app-ltr.scss here.
+$htmldir: ltr !default;
+
+html {
+  direction: $htmldir;
+}

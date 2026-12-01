@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ page.props.locale }}" dir="{{ page.props.htmldir }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="apple-mobile-web-app-title" content="Monica">
+    <meta name="application-name" content="Monica">
+    <meta name="theme-color" content="#325776">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {{ vite("resources/js/app.ts", "resources/css/app-" ~ page.props.htmldir ~ ".scss", "resources/js/Pages/" ~ page.component ~ ".vue") }}
+    {{ inertia_head }}
+  </head>
+  <body class="bg-gray-monica min-vh-100 flex flex-column">
+    {{ inertia }}
+  </body>
+</html>

@@ -1,9 +1,27 @@
-//! The `frontend` section of Monica. See `rust/AGENTS.md` for what goes here.
+//! The `frontend` section of Monica: the Inertia root page and the props every page shares. Its
+//! Vue app lives in `rust/resources/js`; pages go in `rust/resources/js/Pages/<Feature>/`.
+
+mod shared;
+
+use std::sync::Arc;
 
 use laravel::container::Registrar;
+use laravel::inertia;
 use monica_core::schedule::ScheduledEntries;
+
+pub use shared::{CurrentUser, Guest, HandleInertiaRequests, SharedUser, html_dir};
 
 /// Add this section's routes, services, console commands, and scheduled entries.
 ///
 /// `rust/app` calls this once at startup, in the order listed in `app::SECTIONS`.
-pub fn register(_app: &mut Registrar, _schedule: &mut ScheduledEntries) {}
+pub fn register(app: &mut Registrar, _schedule: &mut ScheduledEntries) {
+    app.discover(env!("CARGO_CRATE_NAME"));
+    app.views()
+        .namespace("frontend", laravel::embed!("resources/views"));
+    app.instance_as::<dyn CurrentUser>(Arc::new(Guest));
+
+    let version = std::env::var("APP_VERSION").unwrap_or_default();
+    app.middleware().web(|web| {
+        web.append(inertia::middleware(HandleInertiaRequests { version }));
+    });
+}
