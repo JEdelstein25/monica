@@ -10,6 +10,12 @@ use std::sync::Arc;
 
 use laravel::schedule::Task;
 
+mod cron;
+#[cfg(test)]
+mod tests;
+
+pub use self::cron::{Cron, CronEvent, Frequency};
+
 /// The future a scheduled entry returns each time it runs.
 pub type JobFuture = Pin<Box<dyn Future<Output = laravel::Result<()>> + Send>>;
 
@@ -31,8 +37,12 @@ pub struct ScheduledEntries {
 }
 
 impl ScheduledEntries {
-    /// Add an entry that runs `job` on the five-field cron expression `cron`, such as
-    /// `"0 * * * *"` for hourly. The name must be unique: the gate and `schedule:list` use it.
+    /// Add an entry that runs `job` on the five-field cron expression `cron`. The name must be
+    /// unique: the gate and `schedule:list` use it.
+    ///
+    /// For a command PHP schedules, use its PHP name and `"* * * * *"`, as in
+    /// `schedule.add("send:reminders", "* * * * *", send_reminders)`: [`gate`] then runs it once
+    /// per period from [`Frequency::of`], as PHP's `CronEvent` does.
     pub fn add<F, Fut>(&mut self, name: impl Into<String>, cron: impl Into<String>, job: F)
     where
         F: Fn() -> Fut + Send + Sync + 'static,
@@ -51,8 +61,25 @@ impl ScheduledEntries {
 }
 
 /// The hook `rust/app` applies to every scheduled entry after naming it and setting its
-/// frequency.
+/// frequency: PHP's `Kernel::scheduleCommand`, which runs the entry only when
+/// [`CronEvent::is_due`] says so.
 ///
-/// Section #2 implements the CronEvent `last_run` gate here, for example with `task.when(..)`
-/// and `task.after(..)`. Until then it leaves the task unchanged.
-pub fn gate(_task: &mut Task, _entry: &str) {}
+/// `entry` is the PHP command name, such as `send:reminders`, which keys the `crons` row both
+/// apps share, and [`Frequency::of`] gives its period as `app/Console/Kernel.php` does. Register
+/// every entry with `"* * * * *"`, as PHP runs `schedule:run` each minute and lets CronEvent
+/// decide: the framework's scheduler doesn't catch up on minutes it missed, so an entry that
+/// fired only at minute 0 would skip a period after downtime that spans it.
+pub fn gate(task: &mut Task, entry: &str) {
+    let command: Arc<str> = entry.into();
+    let frequency = Frequency::of(entry);
+    task.when(move || {
+        let command = Arc::clone(&command);
+        async move {
+            CronEvent::command(&command)
+                .await?
+                .frequency(frequency)
+                .is_due(laravel::now().timestamp())
+                .await
+        }
+    });
+}
