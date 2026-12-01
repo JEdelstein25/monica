@@ -34,12 +34,14 @@ pub fn register(app: &mut Registrar, schedule: &mut ScheduledEntries) {
     app.singleton(async |_| Ok(MyService::new()));
     app.commands().add::<MyCommand>();
 
-    // Scheduled entries: a unique name, a five-field cron frequency (UTC), and an async job.
-    schedule.add("monica:send-reminders", "0 * * * *", send_reminders);
+    // Scheduled entries: PHP's command name, a five-field cron frequency (UTC), and an async job.
+    schedule.add("send:reminders", "0 * * * *", send_reminders);
 }
 ```
 
 Add scheduled work only through `schedule.add`, never `app.schedule()`: `app` passes every entry through `monica_core::schedule::gate`, where the CronEvent `last_run` gate lives, and `app.schedule()` would skip it. Do not use `#[schedule::tasks]` either, for the same reason.
+
+Name each entry with the PHP command it replaces (`send:reminders`, `send:stay_in_touch`, `monica:davclients`, as in `app/Console/Kernel.php`). The gate keys the shared `crons` row on that name, so a different name would let both apps run the same job in the same hour.
 
 The app answers health checks at `/up`. Run the scheduler with `cargo run -p monica-app -- schedule:work` (or `schedule:run` from cron) and list entries with `schedule:list`.
 
