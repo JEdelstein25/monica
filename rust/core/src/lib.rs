@@ -9,6 +9,7 @@
 pub mod db;
 pub mod mail;
 pub mod schedule;
+pub mod schema;
 pub mod scoping;
 
 use laravel::container::Registrar;
