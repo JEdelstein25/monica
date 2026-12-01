@@ -7,8 +7,13 @@ license.workspace = true
 publish.workspace = true
 
 [dependencies]
+hickory-resolver = "0.26.4"
+indexmap = "2.14.2"
 laravel-rust.workspace = true
 monica-core.workspace = true
+roxmltree = "0.21.2"
+thiserror = "2.0.21"
+url = "2.5.9"
 
 [lints]
 workspace = true

@@ -1,5 +1,7 @@
 //! The `dav` section of Monica. See `rust/AGENTS.md` for what goes here.
 
+pub mod client;
+
 use laravel::container::Registrar;
 use laravel::foundation::ApplicationBuilder;
 use monica_core::schedule::ScheduledEntries;
