@@ -1,0 +1,97 @@
+{
+  "_comment": "Captured from Monica 4.x (Laravel 9.52.16) with scripts/legacy/tinker.sh: trans_choice('app.footer_modal_version_release_away', n, ['number' => n], locale).",
+  "key": "app.footer_modal_version_release_away",
+  "counts": [
+    0,
+    1,
+    2,
+    5,
+    21
+  ],
+  "expected": {
+    "en": {
+      "0": "You are 0 releases behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 2 releases behind the latest version available. You should update your instance.",
+      "5": "You are 5 releases behind the latest version available. You should update your instance.",
+      "21": "You are 21 releases behind the latest version available. You should update your instance."
+    },
+    "fr": {
+      "0": "Vous avez une version de retard par rapport à la dernière version disponible.",
+      "1": "Vous avez une version de retard par rapport à la dernière version disponible.",
+      "2": "Vous avez 2 versions de retard par rapport à la dernière version disponible. Vous devriez mettre à jour votre instance.",
+      "5": "Vous avez 5 versions de retard par rapport à la dernière version disponible. Vous devriez mettre à jour votre instance.",
+      "21": "Vous avez 21 versions de retard par rapport à la dernière version disponible. Vous devriez mettre à jour votre instance."
+    },
+    "ru": {
+      "0": "You are 1 release behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 2 releases behind the latest version available. You should update your instance.",
+      "5": "You are 1 release behind the latest version available. You should update your instance.",
+      "21": "You are 1 release behind the latest version available. You should update your instance."
+    },
+    "ar": {
+      "0": "إن إصدارك أقدم من آخر إصدار متاح. يجب أن تقوم بالتحديث. ",
+      "1": " أنت متأخر بـ1 إصدارات من آخر إصدار متاح. يجب أن تقوم بالتحديث.",
+      "2": "إن إصدارك أقدم من آخر إصدار متاح. يجب أن تقوم بالتحديث. ",
+      "5": "إن إصدارك أقدم من آخر إصدار متاح. يجب أن تقوم بالتحديث. ",
+      "21": "إن إصدارك أقدم من آخر إصدار متاح. يجب أن تقوم بالتحديث. "
+    },
+    "pt-BR": {
+      "0": "Sua instalação está 1 versão atrás da versão mais recente. Atualize para aproveitar as novidades.",
+      "1": "Sua instalação está 1 versão atrás da versão mais recente. Atualize para aproveitar as novidades.",
+      "2": "Sua instalação está 1 versão atrás da versão mais recente. Atualize para aproveitar as novidades.",
+      "5": "Sua instalação está 1 versão atrás da versão mais recente. Atualize para aproveitar as novidades.",
+      "21": "Sua instalação está 1 versão atrás da versão mais recente. Atualize para aproveitar as novidades."
+    },
+    "en-GB": {
+      "0": "You are 1 release behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 1 release behind the latest version available. You should update your instance.",
+      "5": "You are 1 release behind the latest version available. You should update your instance.",
+      "21": "You are 1 release behind the latest version available. You should update your instance."
+    },
+    "zh-TW": {
+      "0": "您有一個最新發布版本可更新。您應該更新例項. ",
+      "1": "您有一個最新發布版本可更新。您應該更新例項. ",
+      "2": "您有一個最新發布版本可更新。您應該更新例項. ",
+      "5": "您有一個最新發布版本可更新。您應該更新例項. ",
+      "21": "您有一個最新發布版本可更新。您應該更新例項. "
+    },
+    "cs": {
+      "0": "Jste jedno vydání pozadu za nejnovější dostupnou verzí. Měli byste aktualizovat svou instanci.",
+      "1": "Jste jedno vydání pozadu za nejnovější dostupnou verzí. Měli byste aktualizovat svou instanci.",
+      "2": "Jste 2 vydání pozadu za nejnovější dostupnou verzí. Měli byste aktualizovat svou instanci.",
+      "5": "Jste jedno vydání pozadu za nejnovější dostupnou verzí. Měli byste aktualizovat svou instanci.",
+      "21": "Jste jedno vydání pozadu za nejnovější dostupnou verzí. Měli byste aktualizovat svou instanci."
+    },
+    "he": {
+      "0": "גרסה זו יצאה לאור 0 גרסאות לפני הגרסה העדכנית הנוכחית. עליך לעדכן את העותק שלך.",
+      "1": "גרסה זו יצאה לאור גרסה אחת לפני הגרסה העדכנית הנוכחית. עליך לעדכן את העותק שלך.",
+      "2": "גרסה זו יצאה לאור 2 גרסאות לפני הגרסה העדכנית הנוכחית. עליך לעדכן את העותק שלך.",
+      "5": "גרסה זו יצאה לאור 5 גרסאות לפני הגרסה העדכנית הנוכחית. עליך לעדכן את העותק שלך.",
+      "21": "גרסה זו יצאה לאור 21 גרסאות לפני הגרסה העדכנית הנוכחית. עליך לעדכן את העותק שלך."
+    },
+    "hr": {
+      "0": "You are 1 release behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 2 releases behind the latest version available. You should update your instance.",
+      "5": "You are 1 release behind the latest version available. You should update your instance.",
+      "21": "You are 1 release behind the latest version available. You should update your instance."
+    },
+    "uk": {
+      "0": "You are 1 release behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 2 releases behind the latest version available. You should update your instance.",
+      "5": "You are 1 release behind the latest version available. You should update your instance.",
+      "21": "You are 1 release behind the latest version available. You should update your instance."
+    },
+    "ja": {
+      "0": "You are 1 release behind the latest version available. You should update your instance.",
+      "1": "You are 1 release behind the latest version available. You should update your instance.",
+      "2": "You are 1 release behind the latest version available. You should update your instance.",
+      "5": "You are 1 release behind the latest version available. You should update your instance.",
+      "21": "You are 1 release behind the latest version available. You should update your instance."
+    }
+  }
+}

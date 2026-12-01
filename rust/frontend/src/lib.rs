@@ -1,6 +1,7 @@
 //! The `frontend` section of Monica: the Inertia root page and the props every page shares. Its
 //! Vue app lives in `rust/resources/js`; pages go in `rust/resources/js/Pages/<Feature>/`.
 
+pub mod lang;
 mod shared;
 
 use std::sync::Arc;
@@ -10,6 +11,7 @@ use laravel::foundation::ApplicationBuilder;
 use laravel::inertia;
 use monica_core::schedule::ScheduledEntries;
 
+pub use lang::{trans, trans_choice};
 pub use shared::{CurrentUser, Guest, HandleInertiaRequests, SharedUser, html_dir};
 
 /// Add this section's routes, services, console commands, and scheduled entries.

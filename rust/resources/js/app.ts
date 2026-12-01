@@ -1,5 +1,6 @@
-import { createInertiaApp } from '@inertiajs/vue3'
+import { createInertiaApp, router } from '@inertiajs/vue3'
 import { createApp, h, type DefineComponent } from 'vue'
+import { i18n, setLocale } from './app.i18n'
 
 // Feature sections add their pages as resources/js/Pages/<Feature>/<Page>.vue, and handlers
 // render them as inertia::render("<Feature>/<Page>", ...).
@@ -13,9 +14,16 @@ createInertiaApp({
     }
     return page()
   },
-  setup({ el, App, props, plugin }) {
+  async setup({ el, App, props, plugin }) {
+    // Every page shares the request's locale (monica-frontend's HandleInertiaRequests); load its
+    // lines before the first render and again whenever a visit changes it.
+    await setLocale(props.initialPage.props.locale)
+    router.on('navigate', (event) => {
+      void setLocale(event.detail.page.props.locale)
+    })
     createApp({ render: () => h(App, props) })
       .use(plugin)
+      .use(i18n)
       .mount(el)
   },
   progress: { color: '#325776' },
