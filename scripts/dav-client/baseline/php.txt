@@ -1,0 +1,1449 @@
+### Discovery: .well-known/carddav
+> GET /.well-known/carddav
+< 301 Moved Permanently
+< Content-Type: text/html; charset=utf-8
+< Location: /dav
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='/dav'" />
+
+        <title>Redirecting to /dav</title>
+    </head>
+    <body>
+        Redirecting to <a href="/dav">/dav</a>.
+    </body>
+</html>
+
+### Discovery: .well-known/caldav
+> GET /.well-known/caldav
+< 301 Moved Permanently
+< Content-Type: text/html; charset=utf-8
+< Location: /dav
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='/dav'" />
+
+        <title>Redirecting to /dav</title>
+    </head>
+    <body>
+        Redirecting to <a href="/dav">/dav</a>.
+    </body>
+</html>
+
+### Current user principal
+> PROPFIND /dav/
+> Depth: 0
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:current-user-principal>
+          <d:href>/dav/principals/admin@admin.com/</d:href>
+        </d:current-user-principal>
+        <d:resourcetype>
+          <d:collection />
+        </d:resourcetype>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Principal
+> PROPFIND /dav/principals/admin@admin.com/
+> Depth: 0
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:cal="urn:ietf:params:xml:ns:caldav" xmlns:card="urn:ietf:params:xml:ns:carddav" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/principals/admin@admin.com/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:displayname>John Doe</d:displayname>
+        <d:principal-URL>
+          <d:href>/dav/principals/admin@admin.com/</d:href>
+        </d:principal-URL>
+        <d:resourcetype>
+          <d:principal />
+        </d:resourcetype>
+        <cal:calendar-home-set>
+          <d:href>/dav/calendars/admin@admin.com/</d:href>
+        </cal:calendar-home-set>
+        <cal:calendar-user-address-set>
+          <d:href>mailto:admin@admin.com</d:href>
+          <d:href>/dav/principals/admin@admin.com/</d:href>
+        </cal:calendar-user-address-set>
+        <card:addressbook-home-set>
+          <d:href>/dav/addressbooks/admin@admin.com/</d:href>
+        </card:addressbook-home-set>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Address book home
+> PROPFIND /dav/addressbooks/admin@admin.com/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:card="urn:ietf:params:xml:ns:carddav" xmlns:cs="http://calendarserver.org/ns/" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:resourcetype>
+          <d:collection />
+        </d:resourcetype>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+    <d:propstat>
+      <d:prop>
+        <d:displayname />
+        <d:sync-token />
+        <cs:getctag />
+        <cs:me-card />
+        <card:supported-address-data />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:displayname>Contacts</d:displayname>
+        <d:resourcetype>
+          <d:collection />
+          <card:addressbook />
+        </d:resourcetype>
+        <d:sync-token>{{sync-1}}</d:sync-token>
+        <cs:getctag>{{sync-1}}</cs:getctag>
+        <card:supported-address-data>
+          <card:address-data-type content-type="text/vcard" version="3.0" />
+          <card:address-data-type content-type="text/vcard" version="4.0" />
+          <card:address-data-type content-type="application/vcard+json" version="4.0" />
+        </card:supported-address-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+    <d:propstat>
+      <d:prop>
+        <cs:me-card />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Calendar home
+> PROPFIND /dav/calendars/admin@admin.com/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:cal="urn:ietf:params:xml:ns:caldav" xmlns:cs="http://calendarserver.org/ns/" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:resourcetype>
+          <d:collection />
+        </d:resourcetype>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+    <d:propstat>
+      <d:prop>
+        <d:displayname />
+        <d:sync-token />
+        <cs:getctag />
+        <cal:calendar-description />
+        <cal:supported-calendar-component-set />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:displayname>Birthdays</d:displayname>
+        <d:resourcetype>
+          <d:collection />
+          <cal:calendar />
+        </d:resourcetype>
+        <d:sync-token>{{sync-2}}</d:sync-token>
+        <cs:getctag>{{sync-2}}</cs:getctag>
+        <cal:calendar-description>John Doe’s contact’s birthdays</cal:calendar-description>
+        <cal:supported-calendar-component-set>
+          <cal:comp name="VEVENT" />
+        </cal:supported-calendar-component-set>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:displayname>Tasks</d:displayname>
+        <d:resourcetype>
+          <d:collection />
+          <cal:calendar />
+        </d:resourcetype>
+        <d:sync-token>{{sync-3}}</d:sync-token>
+        <cs:getctag>{{sync-3}}</cs:getctag>
+        <cal:calendar-description>John Doe’s tasks</cal:calendar-description>
+        <cal:supported-calendar-component-set>
+          <cal:comp name="VTODO" />
+        </cal:supported-calendar-component-set>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Initial sync-collection: contacts
+> REPORT /dav/addressbooks/admin@admin.com/contacts/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-1}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-2}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-3}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-4}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-1}}</d:sync-token>
+</d:multistatus>
+
+### Initial sync-collection: birthdays
+> REPORT /dav/calendars/admin@admin.com/birthdays/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-5}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-6}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000004.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-7}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-2}}</d:sync-token>
+</d:multistatus>
+
+### Initial sync-collection: tasks
+> REPORT /dav/calendars/admin@admin.com/tasks/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-8}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-9}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000003.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-10}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-3}}</d:sync-token>
+</d:multistatus>
+
+### addressbook-multiget: contacts
+> REPORT /dav/addressbooks/admin@admin.com/contacts/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:card="urn:ietf:params:xml:ns:carddav" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-1}}"</d:getetag>
+        <card:address-data>BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000001
+SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+FN:Ada Lovelace (Enchantress)
+N:Lovelace;Ada;;;
+NICKNAME:Enchantress
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000001.jpg?{{MTIME}}
+BDAY:18151210
+REV:20260102T090000Z
+END:VCARD
+</card:address-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-2}}"</d:getetag>
+        <card:address-data>BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000002
+SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+FN:Alan Turing
+N:Turing;Alan;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
+BDAY:19120623
+REV:20260102T090000Z
+END:VCARD
+</card:address-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-3}}"</d:getetag>
+        <card:address-data>BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000003
+SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+FN:Grace Hopper
+N:Hopper;Grace;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
+REV:20260102T090000Z
+END:VCARD
+</card:address-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-4}}"</d:getetag>
+        <card:address-data>BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000004
+SOURCE:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+FN:Edsger Dijkstra
+N:Dijkstra;Edsger;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000004.jpg?{{MTIME}}
+BDAY:19300511
+REV:20260102T090000Z
+END:VCARD
+</card:address-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### calendar-multiget: birthdays
+> REPORT /dav/calendars/admin@admin.com/birthdays/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:cal="urn:ietf:params:xml:ns:caldav" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-5}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000001
+DTSTART;VALUE=DATE:18151210
+DTEND;VALUE=DATE:18151211
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Ada Lovelace (Enchantress)
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VEVENT
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-6}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000002
+DTSTART;VALUE=DATE:19120623
+DTEND;VALUE=DATE:19120624
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Alan Turing
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+END:VEVENT
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000004.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-7}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000004
+DTSTART;VALUE=DATE:19300511
+DTEND;VALUE=DATE:19300512
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Edsger Dijkstra
+ATTACH:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+END:VEVENT
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### calendar-multiget: tasks
+> REPORT /dav/calendars/admin@admin.com/tasks/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:cal="urn:ietf:params:xml:ns:caldav" xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-8}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000001
+SUMMARY:Buy a birthday present for Ada
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+DESCRIPTION:A first edition of the Notes.
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VTODO
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-9}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000002
+SUMMARY:Read On Computable Numbers
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+STATUS:COMPLETED
+COMPLETED:20260102T090000Z
+END:VTODO
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000003.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-10}}"</d:getetag>
+        <cal:calendar-data>BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000003
+SUMMARY:Renew the library card
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+DESCRIPTION:Before the end of the month.
+END:VTODO
+END:VCALENDAR
+</cal:calendar-data>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-1}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000001
+SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+FN:Ada Lovelace (Enchantress)
+N:Lovelace;Ada;;;
+NICKNAME:Enchantress
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000001.jpg?{{MTIME}}
+BDAY:18151210
+REV:20260102T090000Z
+END:VCARD
+
+### GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-2}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000002
+SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+FN:Alan Turing
+N:Turing;Alan;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
+BDAY:19120623
+REV:20260102T090000Z
+END:VCARD
+
+### GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-3}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000003
+SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+FN:Grace Hopper
+N:Hopper;Grace;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
+REV:20260102T090000Z
+END:VCARD
+
+### GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-4}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000004
+SOURCE:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+FN:Edsger Dijkstra
+N:Dijkstra;Edsger;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000004.jpg?{{MTIME}}
+BDAY:19300511
+REV:20260102T090000Z
+END:VCARD
+
+### GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-5}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000001
+DTSTART;VALUE=DATE:18151210
+DTEND;VALUE=DATE:18151211
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Ada Lovelace (Enchantress)
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VEVENT
+END:VCALENDAR
+
+### GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000002.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-6}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000002
+DTSTART;VALUE=DATE:19120623
+DTEND;VALUE=DATE:19120624
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Alan Turing
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+END:VEVENT
+END:VCALENDAR
+
+### GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000004.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-7}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000004
+DTSTART;VALUE=DATE:19300511
+DTEND;VALUE=DATE:19300512
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Edsger Dijkstra
+ATTACH:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+END:VEVENT
+END:VCALENDAR
+
+### GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-8}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000001
+SUMMARY:Buy a birthday present for Ada
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+DESCRIPTION:A first edition of the Notes.
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VTODO
+END:VCALENDAR
+
+### GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-9}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000002
+SUMMARY:Read On Computable Numbers
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+STATUS:COMPLETED
+COMPLETED:20260102T090000Z
+END:VTODO
+END:VCALENDAR
+
+### GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000003.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-10}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000003
+SUMMARY:Renew the library card
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+DESCRIPTION:Before the end of the month.
+END:VTODO
+END:VCALENDAR
+
+### PUT new contact
+> PUT /dav/addressbooks/admin@admin.com/contacts/55555555-5555-4555-8555-000000000001.vcf
+> If-None-Match: *
+< 201 Created
+< Content-Type: text/html; charset=UTF-8
+
+### PUT new task
+> PUT /dav/calendars/admin@admin.com/tasks/55555555-5555-4555-8555-000000000002.ics
+> If-None-Match: *
+< 201 Created
+< Content-Type: text/html; charset=UTF-8
+< ETag: "{{etag-11}}"
+
+### PUT edited contact
+> PUT /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf
+< 204 No Content
+
+### DELETE contact
+> DELETE /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf
+< 204 No Content
+
+### DELETE task
+> DELETE /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000003.ics
+< 204 No Content
+
+### Incremental sync-collection: contacts
+> REPORT /dav/addressbooks/admin@admin.com/contacts/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-12}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf</d:href>
+    <d:status>HTTP/1.1 404 Not Found</d:status>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/55555555-5555-4555-8555-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-13}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-4}}</d:sync-token>
+</d:multistatus>
+
+### Incremental sync-collection: birthdays
+> REPORT /dav/calendars/admin@admin.com/birthdays/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-1}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-14}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-2}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-15}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-5}}</d:sync-token>
+</d:multistatus>
+
+### Incremental sync-collection: tasks
+> REPORT /dav/calendars/admin@admin.com/tasks/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/55555555-5555-4555-8555-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-11}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-6}}</d:sync-token>
+</d:multistatus>
+
+### Final listing: contacts
+> PROPFIND /dav/addressbooks/admin@admin.com/contacts/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype />
+        <d:getetag />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/vcard; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-1}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/vcard; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-12}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/vcard; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-3}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/55555555-5555-4555-8555-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/vcard; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-13}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Final sync-collection: contacts
+> REPORT /dav/addressbooks/admin@admin.com/contacts/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-1}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-12}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-3}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000004.vcf</d:href>
+    <d:status>HTTP/1.1 404 Not Found</d:status>
+  </d:response>
+  <d:response>
+    <d:href>/dav/addressbooks/admin@admin.com/contacts/55555555-5555-4555-8555-000000000001.vcf</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-13}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-4}}</d:sync-token>
+</d:multistatus>
+
+### Final GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000001.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-1}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000001
+SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+FN:Ada Lovelace (Enchantress)
+N:Lovelace;Ada;;;
+NICKNAME:Enchantress
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000001.jpg?{{MTIME}}
+BDAY:18151210
+REV:20260102T090000Z
+END:VCARD
+
+### Final GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000002.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-12}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000002
+SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+FN:Alan Mathison Turing
+N:Turing;Alan;Mathison;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
+BDAY:19120623
+EMAIL;TYPE=HOME:alan@example.com
+REV:{{NOW}}
+END:VCARD
+
+### Final GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/11111111-1111-4111-8111-000000000003.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-3}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:11111111-1111-4111-8111-000000000003
+SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+FN:Grace Hopper
+N:Hopper;Grace;;;
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
+REV:20260102T090000Z
+END:VCARD
+
+### Final GET contacts item
+> GET /dav/addressbooks/admin@admin.com/contacts/55555555-5555-4555-8555-000000000001.vcf
+< 200 OK
+< Content-Type: text/vcard; charset=utf-8
+< ETag: "{{etag-13}}"
+
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:55555555-5555-4555-8555-000000000001
+SOURCE:{{BASE}}/people/h:O9xwoNApPEzaXv6G5M
+FN:Margaret Hamilton (Maggie)
+N:Hamilton;Margaret;;;
+NICKNAME:Maggie
+GENDER:O
+PHOTO;VALUE=URI:{{BASE}}/store/avatars/55555555-5555-4555-8555-000000000001.jpg?{{MTIME}}
+BDAY:19360817
+EMAIL;TYPE=WORK:margaret@example.com
+TEL;TYPE=CELL:+1 555 0100
+REV:{{NOW}}
+END:VCARD
+
+### Final listing: birthdays
+> PROPFIND /dav/calendars/admin@admin.com/birthdays/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype />
+        <d:getetag />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-5}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-1}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-14}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-2}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-15}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Final sync-collection: birthdays
+> REPORT /dav/calendars/admin@admin.com/birthdays/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-5}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-1}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-14}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/birthdays/{{uuid-2}}.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-15}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-7}}</d:sync-token>
+</d:multistatus>
+
+### Final GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/33333333-3333-4333-8333-000000000001.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-5}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:33333333-3333-4333-8333-000000000001
+DTSTART;VALUE=DATE:18151210
+DTEND;VALUE=DATE:18151211
+RRULE:FREQ=YEARLY
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+SUMMARY:Birthday of Ada Lovelace (Enchantress)
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VEVENT
+END:VCALENDAR
+
+### Final GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/{{uuid-1}}.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-14}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:{{uuid-1}}
+DTSTART;VALUE=DATE:19120623
+DTEND;VALUE=DATE:19120624
+RRULE:FREQ=YEARLY
+DTSTAMP:{{NOW}}
+CREATED:{{NOW}}
+SUMMARY:Birthday of Alan Mathison Turing
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+DESCRIPTION:See Alan Mathison Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+END:VEVENT
+END:VCALENDAR
+
+### Final GET birthdays item
+> GET /dav/calendars/admin@admin.com/birthdays/{{uuid-2}}.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-15}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:{{uuid-2}}
+DTSTART;VALUE=DATE:19360817
+DTEND;VALUE=DATE:19360818
+RRULE:FREQ=YEARLY
+DTSTAMP:{{NOW}}
+CREATED:{{NOW}}
+SUMMARY:Birthday of Margaret Hamilton (Maggie)
+ATTACH:{{BASE}}/people/h:O9xwoNApPEzaXv6G5M
+DESCRIPTION:See Margaret Hamilton (Maggie)’s profile: {{BASE}}/people/h:O9xwoNApPEzaXv6G5M
+END:VEVENT
+END:VCALENDAR
+
+### Final listing: tasks
+> PROPFIND /dav/calendars/admin@admin.com/tasks/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+< DAV: 1, 3, extended-mkcol, addressbook, calendar-access, calendar-proxy, access-control, calendarserver-principal-property-search
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype />
+        <d:getetag />
+      </d:prop>
+      <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-8}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-9}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/55555555-5555-4555-8555-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getcontenttype>text/calendar; charset=utf-8</d:getcontenttype>
+        <d:getetag>"{{etag-11}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+</d:multistatus>
+
+### Final sync-collection: tasks
+> REPORT /dav/calendars/admin@admin.com/tasks/
+> Depth: 1
+< 207 Multi-Status
+< Content-Type: application/xml; charset=utf-8
+
+<d:multistatus xmlns:d="DAV:">
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-8}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-9}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:response>
+    <d:href>/dav/calendars/admin@admin.com/tasks/55555555-5555-4555-8555-000000000002.ics</d:href>
+    <d:propstat>
+      <d:prop>
+        <d:getetag>"{{etag-11}}"</d:getetag>
+      </d:prop>
+      <d:status>HTTP/1.1 200 OK</d:status>
+    </d:propstat>
+  </d:response>
+  <d:sync-token>{{sync-6}}</d:sync-token>
+</d:multistatus>
+
+### Final GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000001.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-8}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000001
+SUMMARY:Buy a birthday present for Ada
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+DESCRIPTION:A first edition of the Notes.
+ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+END:VTODO
+END:VCALENDAR
+
+### Final GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/44444444-4444-4444-8444-000000000002.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-9}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:44444444-4444-4444-8444-000000000002
+SUMMARY:Read On Computable Numbers
+DTSTAMP:20260102T090000Z
+CREATED:20260102T090000Z
+ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+STATUS:COMPLETED
+COMPLETED:20260102T090000Z
+END:VTODO
+END:VCALENDAR
+
+### Final GET tasks item
+> GET /dav/calendars/admin@admin.com/tasks/55555555-5555-4555-8555-000000000002.ics
+< 200 OK
+< Content-Type: text/calendar; charset=utf-8
+< ETag: "{{etag-11}}"
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+END:VTIMEZONE
+BEGIN:VTODO
+UID:55555555-5555-4555-8555-000000000002
+SUMMARY:Call Margaret about Apollo
+DTSTAMP:{{NOW}}
+CREATED:{{NOW}}
+DESCRIPTION:Ask about the guidance computer.
+END:VTODO
+END:VCALENDAR
