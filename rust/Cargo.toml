@@ -1,0 +1,43 @@
+[workspace]
+resolver = "2"
+members = [
+    "app",
+    "core",
+    "frontend",
+    "auth",
+    "api",
+    "contacts",
+    "activity",
+    "reminders",
+    "dav",
+    "settings",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "AGPL-3.0"
+publish = false
+
+[workspace.dependencies]
+laravel-rust = { version = "0.1", features = ["database-mysql", "redis", "s3", "inertia"] }
+monica-core = { path = "core" }
+monica-frontend = { path = "frontend" }
+monica-auth = { path = "auth" }
+monica-api = { path = "api" }
+monica-contacts = { path = "contacts" }
+monica-activity = { path = "activity" }
+monica-reminders = { path = "reminders" }
+monica-dav = { path = "dav" }
+monica-settings = { path = "settings" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"

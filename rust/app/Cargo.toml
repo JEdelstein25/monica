@@ -1,0 +1,31 @@
+[package]
+name = "monica-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Laravel discovers commands, schedules, and services in the library named `app`.
+[lib]
+name = "app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "monica"
+path = "src/main.rs"
+
+[dependencies]
+laravel-rust.workspace = true
+monica-core.workspace = true
+monica-frontend.workspace = true
+monica-auth.workspace = true
+monica-api.workspace = true
+monica-contacts.workspace = true
+monica-activity.workspace = true
+monica-reminders.workspace = true
+monica-dav.workspace = true
+monica-settings.workspace = true
+
+[lints]
+workspace = true
