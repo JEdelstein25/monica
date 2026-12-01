@@ -17,7 +17,8 @@ $shared = Dotenv\Dotenv::parse(file_get_contents($sharedPath));
 $legacy = [
     'APP_ENV' => 'local',
     'APP_DEBUG' => 'true',
-    'APP_URL' => 'http://localhost:8000',
+    'APP_URL' => 'http://php.localhost:8000',
+    'SESSION_COOKIE' => 'monica_php_session',
     'APP_FORCE_URL' => 'false',
     // serve-https.sh's Caddy forwards X-Forwarded-Proto from here.
     'APP_TRUSTED_PROXIES' => '127.0.0.1',

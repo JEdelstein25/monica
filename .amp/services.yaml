@@ -25,3 +25,34 @@ services:
     command: exec python3 scripts/fakes/geo/server.py --http 8089 --http 80 --https 443 --cert .amp/env/certs/geo.pem --key .amp/env/certs/geo-key.pem
     port: 8089
     health: /healthz
+  # The two apps, on separate hosts so they never share cookies (laravel-rust always names
+  # its CSRF cookie XSRF-TOKEN). .agents/resume maps both hosts to 127.0.0.1.
+  legacy-php:
+    # PHP 8.2 artisan serve at http://php.localhost:8000 (scripts/legacy/README.md).
+    command: exec scripts/legacy/serve.sh
+    port: 8000
+    health: /login
+    portal:
+      title: Monica PHP (legacy)
+  rust-app:
+    # The monica binary of monica-app at http://rust.localhost:8080, reading the shared env.
+    # MAIL_MAILER=log until rust/app registers monica_core::mail's smtp mailer (#163):
+    # laravel-rust refuses to boot when the default mailer is not defined.
+    cwd: rust
+    command: >-
+      cargo build --locked -q -p monica-app --bin monica &&
+      set -a && . ../.amp/env/shared.env && set +a &&
+      APP_URL=http://rust.localhost:8080 SESSION_COOKIE=monica_rust_session MAIL_MAILER=log SERVER_PORT="$PORT"
+      exec target/debug/monica
+    port: 8080
+    health: /up
+    portal:
+      title: Monica Rust
+  # HTTPS on localhost, only for the cross-app WebAuthn check (rust/AGENTS.md): Caddy with
+  # an mkcert certificate in front of each app. No portals: WebAuthn needs the localhost host.
+  legacy-https:
+    command: exec scripts/legacy/serve-https.sh
+    port: 8443
+  rust-https:
+    command: UPSTREAM=127.0.0.1:8080 exec scripts/legacy/serve-https.sh
+    port: 8444

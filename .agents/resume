@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
-# geo-fake listens on 80 and 443 as the orb user; make sure the kernel still allows it after a wake.
+# Runs after an orb starts and each time it wakes; .agents/setup runs it too.
 set -euo pipefail
+# geo-fake listens on 80 and 443 as the orb user; make sure the kernel still allows it after a wake.
 sudo -n sysctl -q -w net.ipv4.ip_unprivileged_port_start=0
+# The two apps' hosts, so curl and the comparison harness reach http://php.localhost:8000 and
+# http://rust.localhost:8080 the way Chromium does (rust/AGENTS.md, "Running both apps").
+marker="# monica-dev app hosts"
+if ! grep -qF "$marker" /etc/hosts; then
+  echo "127.0.0.1 php.localhost rust.localhost $marker" | sudo -n tee -a /etc/hosts >/dev/null
+fi

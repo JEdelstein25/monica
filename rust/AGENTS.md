@@ -77,6 +77,30 @@ A guard's `UserProvider` is resolved from the container too, so register it in `
 
 The app answers health checks at `/up`. Run the scheduler with `cargo run -p monica-app -- schedule:work` (or `schedule:run` from cron) and list entries with `schedule:list`.
 
+## Running both apps
+
+In an orb, `amp orb services ensure` starts both apps against the same `monica` database (the root AGENTS.md lists every service):
+
+| App | URL | Service | Session cookie |
+| --- | --- | --- | --- |
+| PHP (legacy) | http://php.localhost:8000 | `legacy-php` (`scripts/legacy/serve.sh`) | `monica_php_session` |
+| Rust | http://rust.localhost:8080 (health `/up`) | `rust-app` (builds, then runs `target/debug/monica`) | `monica_rust_session` |
+
+`rust-app` runs from `rust/` with `../.amp/env/shared.env` loaded, plus `APP_URL`, `SESSION_COOKIE`, `SERVER_PORT=8080` and `MAIL_MAILER=log` (until `app/` registers `monica_core::mail`'s smtp mailer, #163). Setup builds the frontend into `public/build` once; run `npm run build` in `rust/` after changing it. A `rust/.env` is optional; process variables win over it. After changing Rust code, run `amp orb service restart rust-app`. Both apps also have portals, for people to look at. Portals are other hosts, so never use them for cookie or WebAuthn checks.
+
+Use the two hosts for daily work and for the comparison harness. Each app runs on its own host because laravel-rust always names its CSRF cookie `XSRF-TOKEN`, and cookies ignore the port. Sessions never carry over between the apps either: laravel-rust stores session payloads as JSON and PHP stores them serialized (#154). So sign in on each app separately, ideally in a separate browser context per app. `.agents/resume` maps both names to 127.0.0.1, so curl resolves them too. Chromium treats `*.localhost` as loopback and a secure context.
+
+### The cross-app WebAuthn check
+
+A WebAuthn credential belongs to its relying party ID, which is the host without the port. Both apps take the ID from the request host and the name from `APP_NAME` (Monica). So the check that a key registered on PHP authenticates on Rust (section #4, #26) opens both apps on `localhost`. WebAuthn also needs HTTPS: webauthn-lib 4.8 rejects http://localhost with "Invalid scheme. HTTPS required.". Use these two:
+
+- PHP: https://localhost:8443 (`legacy-https`)
+- Rust: https://localhost:8444 (`rust-https`)
+
+Both are Caddy (`scripts/legacy/serve-https.sh`) with a certificate from the mkcert CA, which setup installs in the system and Chromium trust stores. Open them as `localhost`, never `127.0.0.1`. On localhost both apps share the `XSRF-TOKEN` cookie, so load a page from an app before each POST to that app. Their session cookies keep different names. Use one CDP virtual authenticator for both origins, for example `WebAuthn.addVirtualAuthenticator` with `protocol: "ctap2"`, `hasResidentKey: true`, `hasUserVerification: true`, `isUserVerified: true` and `automaticPresenceSimulation: true`.
+
+Caddy sends `X-Forwarded-Proto: https`. PHP trusts it from 127.0.0.1. The Rust app ignores it until `app/` trusts 127.0.0.1 as a proxy (`middleware.trust_proxies`), so until then Rust sees its requests as `http://localhost:8444`. Ask section #1 for that before checking WebAuthn origins on Rust.
+
 ## Checks
 
 Run from `rust/`:

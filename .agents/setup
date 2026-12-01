@@ -48,6 +48,9 @@ if systemctl is-enabled --quiet redis-server 2>/dev/null || systemctl is-active 
   sudo systemctl disable --now redis-server
 fi
 
+step "App hosts (php.localhost, rust.localhost)"
+"$repo/.agents/resume"
+
 step "Low ports for geo-fake (80, 443)"
 echo "net.ipv4.ip_unprivileged_port_start=0" | sudo tee /etc/sysctl.d/60-monica-dev.conf >/dev/null
 sudo sysctl -q -w net.ipv4.ip_unprivileged_port_start=0
@@ -131,13 +134,22 @@ CREATE DATABASE IF NOT EXISTS monica_test CHARACTER SET utf8mb4 COLLATE utf8mb4_
 "
 root_mysql() { "$opt/mysql/bin/mysql" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
 root_admin() { "$opt/mysql/bin/mysqladmin" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
-if root_admin ping >/dev/null 2>&1; then
+# Both apps start from the legacy reference snapshot (#13) the first time; an existing
+# monica database, with whatever people changed in it, stays as it is.
+mysql_bootstrap() {
   root_mysql -e "$mysql_bootstrap_sql"
+  if [[ "$(root_mysql -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='monica'")" == 0 ]]; then
+    echo "Loading scripts/legacy/reference.sql into monica"
+    root_mysql monica <"$repo/scripts/legacy/reference.sql"
+  fi
+}
+if root_admin ping >/dev/null 2>&1; then
+  mysql_bootstrap
 else
   # Start a private server without networking, so a stopped mysql service's port stays free.
   "$opt/mysql/bin/mysqld" --defaults-file="$data/my.cnf" --skip-networking >"$tmp/mysqld.log" 2>&1 &
   for _ in $(seq 60); do root_admin ping >/dev/null 2>&1 && break; sleep 0.5; done
-  root_mysql -e "$mysql_bootstrap_sql"
+  mysql_bootstrap
   root_admin shutdown
   wait
 fi
@@ -176,6 +188,7 @@ step "Shared env ($shared_env)"
 touch "$shared_env"
 chmod 600 "$shared_env"
 add() { grep -q "^$1=" "$shared_env" || printf '%s=%s\n' "$1" "$2" >>"$shared_env"; }
+add APP_NAME Monica
 add APP_ENV local
 add APP_KEY "base64:$(openssl rand -base64 32)"
 add HASH_SALT "$(openssl rand -hex 20)"
@@ -186,6 +199,9 @@ add DB_PORT 3306
 add DB_DATABASE monica
 add DB_USERNAME monica
 add DB_PASSWORD monica
+# laravel-rust reads its connections from URLs instead of the DB_*/REDIS_* parts PHP reads.
+add DATABASE_URL mysql://monica:monica@127.0.0.1:3306/monica
+add REDIS_URL redis://127.0.0.1:6379
 add DB_TEST_HOST 127.0.0.1
 add DB_TEST_PORT 3306
 add DB_TEST_DATABASE monica_test

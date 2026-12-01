@@ -8,8 +8,8 @@ secrets from `.amp/env/shared.env`.
 | --- | --- |
 | `scripts/legacy/install.sh` | PHP 8.2 with Monica's extensions, Composer, `vendor/`, and the Vue 2 assets built with a private Node 20 in `/opt/node20`. `.agents/setup.d/20-legacy-php.sh` runs it during setup. |
 | `scripts/legacy/bootstrap-db.sh` | Writes `.env`, rebuilds `monica` the way CI does (database.test.sql, migrate, db:seed, passport), writes `reference.sql`, and loads that snapshot into `monica_test`. |
-| `scripts/legacy/serve.sh` | `php artisan serve` on http://localhost:8000. |
-| `scripts/legacy/serve-https.sh` | Caddy on https://localhost:8443, proxying to :8000. Only WebAuthn needs it (see below). |
+| `scripts/legacy/serve.sh` | `php artisan serve` on http://php.localhost:8000, session cookie `monica_php_session` (the `legacy-php` service). |
+| `scripts/legacy/serve-https.sh` | Caddy on https://localhost:8443, proxying to :8000 (`legacy-https`). With `PORT=8444 UPSTREAM=127.0.0.1:8080` it fronts the Rust app (`rust-https`). Only WebAuthn needs it (see below). |
 | `scripts/legacy/tinker.sh --execute '...'` | Runs tinker against `monica` with the shared env. |
 | `vendor/bin/phpunit --testsuite Api` | PHPUnit against `monica_test`. |
 
@@ -47,5 +47,5 @@ open the app as `localhost`, never as `127.0.0.1`. Over http://localhost:8000 th
 browser does create the credential, but web-auth/webauthn-lib 4.8 then rejects it
 with "Invalid scheme. HTTPS required.". The package never whitelists localhost
 through `setSecuredRelyingPartyId`, so register keys through
-https://localhost:8443 instead. Sessions are shared with :8000, because cookies
-ignore the port.
+https://localhost:8443 instead. Its sessions are separate from
+http://php.localhost:8000's, because that is another host.
