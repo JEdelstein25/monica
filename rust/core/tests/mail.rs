@@ -34,11 +34,6 @@ async fn mailpit(path: &str) -> laravel::Result<Value> {
 
 #[laravel::test(app = create)]
 async fn smtp_mailer_delivers_html_and_text_to_mailpit() -> laravel::Result<()> {
-    if client::get(format!("{MAILPIT}/info")).await.is_err() && std::env::var_os("CI").is_some() {
-        eprintln!("skipped: Mailpit isn't running at {MAILPIT}");
-        return Ok(());
-    }
-
     let nanos = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .expect("clock after 1970")

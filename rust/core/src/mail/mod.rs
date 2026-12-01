@@ -18,7 +18,7 @@
 //! # Ok(()) }
 //! ```
 //!
-//! `rust/app` calls [`configure`] once, through section #1's configure hook. That is the only
+//! [`crate::configure`], the core section's configure hook, calls [`configure`]. That is the only
 //! wiring the mailer needs.
 //!
 //! # Variables
@@ -53,7 +53,7 @@ pub const MAILER: &str = "smtp";
 
 /// Add the `smtp` mailer to the application, configured from the `MAIL_*` variables.
 ///
-/// `rust/app` calls this once, through its configure hook. Sending through the mailer still
+/// [`crate::configure`] calls this once. Sending through the mailer still
 /// needs `MAIL_MAILER=smtp`, or `laravel::mail::mailer("smtp")` for a single send.
 pub fn configure(builder: ApplicationBuilder) -> ApplicationBuilder {
     builder

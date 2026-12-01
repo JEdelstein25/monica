@@ -27,8 +27,8 @@ pub type Configure = fn(ApplicationBuilder) -> ApplicationBuilder;
 /// Add the core section's routes, services, console commands, and scheduled entries.
 pub fn register(_app: &mut Registrar, _schedule: &mut ScheduledEntries) {}
 
-/// Set the core section's application-wide builder config, such as a mailer (`with_config`),
-/// and return the builder.
+/// Set the core section's application-wide builder config, and return the builder: the MySQL
+/// connection from `DB_*` ([`db::configure`]), then the `smtp` mailer ([`mail::configure`]).
 pub fn configure(app: ApplicationBuilder) -> ApplicationBuilder {
-    app
+    mail::configure(app.with_config(db::configure))
 }
