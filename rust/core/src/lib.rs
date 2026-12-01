@@ -12,11 +12,23 @@ pub mod schedule;
 pub mod scoping;
 
 use laravel::container::Registrar;
+use laravel::foundation::ApplicationBuilder;
 
 use crate::schedule::ScheduledEntries;
 
 /// The signature of every section's `register` function, which `rust/app` calls at startup.
 pub type Register = fn(&mut Registrar, &mut ScheduledEntries);
 
+/// The signature of every section's `configure` function, which `rust/app` calls while it builds
+/// the application, for config that only the builder accepts, such as `with_auth` and
+/// `with_config`.
+pub type Configure = fn(ApplicationBuilder) -> ApplicationBuilder;
+
 /// Add the core section's routes, services, console commands, and scheduled entries.
 pub fn register(_app: &mut Registrar, _schedule: &mut ScheduledEntries) {}
+
+/// Set the core section's application-wide builder config, such as a mailer (`with_config`),
+/// and return the builder.
+pub fn configure(app: ApplicationBuilder) -> ApplicationBuilder {
+    app
+}

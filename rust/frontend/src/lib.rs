@@ -6,6 +6,7 @@ mod shared;
 use std::sync::Arc;
 
 use laravel::container::Registrar;
+use laravel::foundation::ApplicationBuilder;
 use laravel::inertia;
 use monica_core::schedule::ScheduledEntries;
 
@@ -24,4 +25,13 @@ pub fn register(app: &mut Registrar, _schedule: &mut ScheduledEntries) {
     app.middleware().web(|web| {
         web.append(inertia::middleware(HandleInertiaRequests { version }));
     });
+}
+
+/// Set this section's application-wide builder config, such as the session guard (`with_auth`)
+/// or a mailer (`with_config`), and return the builder.
+///
+/// `rust/app` calls this once while it builds the application, before any section's `register`,
+/// in the order listed in `app::SECTIONS`.
+pub fn configure(app: ApplicationBuilder) -> ApplicationBuilder {
+    app
 }

@@ -1,9 +1,19 @@
 //! The `dav` section of Monica. See `rust/AGENTS.md` for what goes here.
 
 use laravel::container::Registrar;
+use laravel::foundation::ApplicationBuilder;
 use monica_core::schedule::ScheduledEntries;
 
 /// Add this section's routes, services, console commands, and scheduled entries.
 ///
 /// `rust/app` calls this once at startup, in the order listed in `app::SECTIONS`.
 pub fn register(_app: &mut Registrar, _schedule: &mut ScheduledEntries) {}
+
+/// Set this section's application-wide builder config, such as the session guard (`with_auth`)
+/// or a mailer (`with_config`), and return the builder.
+///
+/// `rust/app` calls this once while it builds the application, before any section's `register`,
+/// in the order listed in `app::SECTIONS`.
+pub fn configure(app: ApplicationBuilder) -> ApplicationBuilder {
+    app
+}
