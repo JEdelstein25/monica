@@ -3,9 +3,9 @@ name: Rust
 on:
   push:
     branches: [4.x]
-    paths: ['rust/**', '.github/workflows/rust.yml']
+    paths: ['rust/**', 'scripts/legacy/reference.sql', '.github/workflows/rust.yml']
   pull_request:
-    paths: ['rust/**', '.github/workflows/rust.yml']
+    paths: ['rust/**', 'scripts/legacy/reference.sql', '.github/workflows/rust.yml']
 
 defaults:
   run:
@@ -14,8 +14,44 @@ defaults:
 jobs:
   check:
     runs-on: ubuntu-latest
+    # monica-core's testing connection (db::configure_testing) reads these, like phpunit.xml.
+    env:
+      DB_TEST_HOST: 127.0.0.1
+      DB_TEST_PORT: 3306
+      DB_TEST_DATABASE: monica_test
+      DB_TEST_USERNAME: monica
+      DB_TEST_PASSWORD: monica
+    # The same services and credentials as the orb (.agents/setup, .amp/services.yaml).
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_USER: monica
+          MYSQL_PASSWORD: monica
+          MYSQL_DATABASE: monica_test
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+      mailpit:
+        image: axllent/mailpit:v1.34.1
+        ports: ['1025:1025', '8025:8025']
     steps:
       - uses: actions/checkout@v4
+      # Like scripts/legacy/bootstrap-db.sh: utf8mb4_unicode_ci databases, with the seeded
+      # reference snapshot loaded into monica_test.
+      - name: Prepare the databases
+        working-directory: .
+        env:
+          MYSQL_PWD: root
+        run: |
+          mysql --protocol=tcp -h 127.0.0.1 -u root -e "
+            ALTER DATABASE monica_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+            CREATE DATABASE IF NOT EXISTS monica CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+            GRANT ALL ON monica.* TO 'monica'@'%';
+            GRANT ALL ON monica_test.* TO 'monica'@'%';"
+          mysql --protocol=tcp -h 127.0.0.1 -u root monica_test < scripts/legacy/reference.sql
       - name: Install the pinned toolchain
         run: rustup show active-toolchain || rustup toolchain install
       - uses: Swatinem/rust-cache@v2
