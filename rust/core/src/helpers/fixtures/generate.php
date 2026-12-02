@@ -11,9 +11,12 @@
  */
 
 use App\Helpers\DateHelper;
+use App\Helpers\LocaleHelper;
 use App\Helpers\TimezoneHelper;
 use App\Models\User\User;
 use Carbon\Carbon;
+use libphonenumber\PhoneNumberFormat;
+use libphonenumber\PhoneNumberUtil;
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Auth;
 
@@ -301,3 +304,107 @@ foreach (['2026-01-15 12:00:00', '2026-07-15 12:00:00'] as $now) {
     Carbon::setTestNow();
 }
 write_json($fixturesDir.'/timezones.json', $timezoneFixture);
+
+// ---------------------------------------------------------------------------------------------
+// Phone numbers: the parts of giggsey/libphonenumber-for-php's metadata that parsing and
+// formatting read, which the Rust port in locale/phone.rs uses so both follow the same rules, and
+// the formatted output for numbers from every region.
+// ---------------------------------------------------------------------------------------------
+
+$phoneUtil = PhoneNumberUtil::getInstance();
+$regions = $phoneUtil->getSupportedRegions();
+sort($regions);
+$nonGeo = $phoneUtil->getSupportedGlobalNetworkCallingCodes();
+sort($nonGeo);
+$slim = function (libphonenumber\PhoneMetadata $metadata): array {
+    $all = $metadata->toArray();
+    $territory = array_intersect_key($all, array_flip(['id', 'countryCode', 'internationalPrefix', 'nationalPrefixForParsing', 'nationalPrefixTransformRule', 'preferredExtnPrefix']));
+    $territory['generalDesc'] = array_intersect_key($all['generalDesc'], array_flip(['NationalNumberPattern', 'PossibleLength', 'PossibleLengthLocalOnly']));
+    foreach (['numberFormat', 'intlNumberFormat'] as $key) {
+        $territory[$key] = array_map(
+            fn ($format) => array_intersect_key($format, array_flip(['pattern', 'format', 'leadingDigitsPatterns', 'nationalPrefixFormattingRule'])),
+            $all[$key]
+        );
+    }
+
+    return $territory;
+};
+$territories = [];
+foreach ($regions as $region) {
+    $territories[] = $slim($phoneUtil->getMetadataForRegion($region));
+}
+foreach ($nonGeo as $code) {
+    $territories[] = $slim($phoneUtil->getMetadataForNonGeographicalRegion($code));
+}
+// One territory per line: small enough to diff when the library updates.
+$encode = fn ($value) => json_encode($value, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+file_put_contents(
+    $dataDir.'/phone_metadata.json',
+    "{\n\"country_codes\": ".$encode((object) libphonenumber\CountryCodeToRegionCodeMap::$countryCodeToRegionCodeMap).",\n\"territories\": [\n"
+        .implode(",\n", array_map($encode, $territories))."\n]\n}\n"
+);
+echo "wrote $dataDir/phone_metadata.json\n";
+
+$formats = [
+    'E164' => PhoneNumberFormat::E164,
+    'INTERNATIONAL' => PhoneNumberFormat::INTERNATIONAL,
+    'NATIONAL' => PhoneNumberFormat::NATIONAL,
+    'RFC3966' => PhoneNumberFormat::RFC3966,
+];
+$phoneCases = [];
+$addPhone = function (string $tel, ?string $iso) use (&$phoneCases, $formats) {
+    $outputs = [];
+    foreach ($formats as $name => $format) {
+        $outputs[$name] = LocaleHelper::formatTelephoneNumberByISO($tel, $iso, $format);
+    }
+    $phoneCases[] = ['tel' => $tel, 'iso' => $iso, 'outputs' => $outputs];
+};
+
+// Hand-picked: the PHP unit test, punctuation, vanity letters, extensions, national prefixes,
+// numbers for another country than the ISO, invalid numbers, and missing or unknown ISOs.
+$handPicked = [
+    '202-555-0191', '(202) 555-0191', '+1 202 555 0191', '0044 20 7946 0958', '020 7946 0958', '07700 900123',
+    '+44 20 7946 0958', '+33 1 23 45 67 89', '01 23 45 67 89', '06 12 34 56 78', '030 1234567', '+49 30 1234567',
+    '1-800-FLOWERS', '1 800 356 9377', '202-555-0191 ext. 123', '202-555-0191 x123', '+44 20 7946 0958 #12',
+    '011 54 9 11 1234 5678', '+54 9 11 1234-5678', '011 15-1234-5678', '+55 11 91234-5678', '(11) 91234-5678',
+    '+91 98765 43210', '098765 43210', '03-1234-5678', '+81 3-1234-5678', '+86 10 1234 5678', '010 1234 5678',
+    '06 1234 5678', '+39 06 1234 5678', '8 (495) 123-45-67', '+7 495 123-45-67', '+61 2 1234 5678', '(02) 1234 5678',
+    '+41 44 668 18 00', '+52 1 55 1234 5678', '55 1234 5678', '+800 1234 5678', '+882 1234 567890',
+    '123', '12', '1', '0', '', ' ', 'abc', '+', '++44', 'not a number', '+999 123456', '1234567890123456789012',
+    '202-555-019', '+44', '+44 0', '911', '112', '+1 (202) 555-0191 ', ' 202.555.0191', 'tel:+1-202-555-0191',
+    '+1-202-555-0191;ext=12', '٠١٢٣٤٥٦٧٨٩', '+١ ٢٠٢ ٥٥٥ ٠١٩١', '２０２５５５０１９１',
+    '＋44 20 7946 0958', '٠١٢٣٤٥٦٧٨٩)', '२०२५५५०१९१', '1-800-ABC-DEFG', '+1 800 ABC DEFG', 'ABC',
+    '202 555 0191,,12', '202 555 0191;12', '202 555 0191 - 503#', '202 555 0191 / x 12', '202-555-0191\\x12',
+    '202 555 0191 ext 1234567890123456789012', '202 555 0191 ext. ١٢', '+44 20 7946 0958 доб 12', '0011 44 20 7946 0958',
+    '011 0 44 20 7946 0958', '00 0 33 1 23 45 67 89', '+0 123 4567', '+00 44 20 7946 0958', '+44 (0) 20 7946 0958',
+    'tel:+44-20-7946-0958;isub=123', 'tel:20-7946-0958;phone-context=+44', 'tel:7946-0958;phone-context=example.com',
+    'tel:123;phone-context=', 'tel:123;phone-context=+', ';phone-context=+44tel:20 7946 0958', '20 7946 0958;phone-context=+44',
+    '+44 20 7946 0958 (home)', 'Tel: +44 20 7946 0958.', '(+33) 6.12.34.56.78', '0033612345678', '33612345678',
+    '+86 13912345678', '013912345678', '+7 701 123 4567', '87011234567', '+378 0549 123456', '+39 0549 123456',
+    '+262 269 12 34 56', '+590 590 27 12 34', '+1 684 733 1234', '0000000', '+44 0000 000000', str_repeat('1', 251),
+];
+foreach ($handPicked as $tel) {
+    foreach (['gb', 'US', 'fr', 'de', 'ar', 'br', 'in', 'jp', 'cn', 'it', 'ru', 'au', 'ch', 'mx', 'xx', 'zz', '001', '', null] as $iso) {
+        $addPhone($tel, $iso);
+    }
+}
+// Every region and type: the example number in national format and in E.164.
+foreach ($regions as $region) {
+    foreach ($phoneUtil->getSupportedTypesForRegion($region) as $type) {
+        $example = $phoneUtil->getExampleNumberForType($region, $type);
+        if ($example === null) {
+            continue;
+        }
+        $addPhone($phoneUtil->format($example, PhoneNumberFormat::NATIONAL), strtolower($region));
+        $addPhone($phoneUtil->format($example, PhoneNumberFormat::E164), 'US');
+    }
+}
+foreach ($nonGeo as $code) {
+    $example = $phoneUtil->getExampleNumberForNonGeoEntity($code);
+    if ($example !== null) {
+        $addPhone($phoneUtil->format($example, PhoneNumberFormat::INTERNATIONAL), 'FR');
+    }
+}
+// One case per line.
+file_put_contents($fixturesDir.'/phone.json', "[\n".implode(",\n", array_map($encode, $phoneCases))."\n]\n");
+echo "wrote $fixturesDir/phone.json\n";

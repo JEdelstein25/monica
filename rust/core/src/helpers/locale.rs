@@ -2,6 +2,12 @@
 //!
 //! PHP reads the request's locale when none is given; here callers always pass it.
 
+mod phone;
+#[cfg(test)]
+mod tests;
+
+pub use phone::PhoneNumberFormat;
+
 /// `LocaleHelper::getLang`: the language of `locale` in lowercase, `pt` for `pt-BR` or `pt_BR`.
 pub fn lang(locale: &str) -> String {
     locale
@@ -29,8 +35,23 @@ pub fn direction(locale: &str) -> &'static str {
     }
 }
 
+/// `LocaleHelper::formatTelephoneNumberByISO`: `tel` formatted for the country `iso` (any
+/// case), or `tel` unchanged when `iso` is empty or `tel` is not a phone number. PHP's default
+/// format is [`PhoneNumberFormat::International`].
+pub fn format_telephone_number_by_iso(
+    tel: &str,
+    iso: Option<&str>,
+    format: PhoneNumberFormat,
+) -> String {
+    // PHP's `empty()`.
+    let Some(iso) = iso.filter(|iso| !iso.is_empty() && *iso != "0") else {
+        return tel.to_owned();
+    };
+    phone::format_by_iso(tel, iso, format).unwrap_or_else(|| tel.to_owned())
+}
+
 #[cfg(test)]
-mod tests {
+mod unit_tests {
     use super::*;
 
     #[test]
