@@ -1,12 +1,15 @@
 //! Shared code for every Monica section, and the `core` section itself.
 //!
-//! - [`helpers`]: ports of PHP's `app/Helpers` (dates, timezones, collation, locale).
+//! - [`crypt`]: `encrypt()`/`decrypt()` and `Crypt::encryptString()` values that PHP and Rust
+//!   both read, under `APP_KEY`.
 //! - [`db`]: the MySQL connection from Monica's `DB_*` variables, soft deletes, pruning, lazily
 //!   written uuids, and the conventions for eager loads.
+//! - [`helpers`]: ports of PHP's `app/Helpers` (dates, timezones, collation, locale).
 //! - [`mail`]: the SMTP mail transport.
 //! - [`scoping`]: the `account_id` filter for account-owned models.
 //! - [`schedule`]: scheduled entries and the gate they pass through.
 
+pub mod crypt;
 pub mod db;
 pub mod helpers;
 pub mod mail;
