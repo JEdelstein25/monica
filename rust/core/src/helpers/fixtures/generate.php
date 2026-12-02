@@ -13,6 +13,8 @@
 use App\Helpers\CountriesHelper;
 use App\Helpers\DateHelper;
 use App\Helpers\LocaleHelper;
+use App\Helpers\MoneyHelper;
+use Illuminate\Support\Facades\DB;
 use App\Helpers\TimezoneHelper;
 use App\Models\User\User;
 use Carbon\Carbon;
@@ -490,3 +492,231 @@ foreach (array_merge($names, $isos) as $name) {
     $countryFixture['find'][] = ['name' => $name, 'iso' => CountriesHelper::find($name), 'country' => CountriesHelper::getCountry($name)?->getIsoAlpha2()];
 }
 write_json($fixturesDir.'/countries.json', $countryFixture);
+
+// ---------------------------------------------------------------------------------------------
+// Money: moneyphp's subunits, and how ICU (through PHP's NumberFormatter) writes numbers and
+// amounts in each locale: digits, separators, grouping, the fraction digits of each currency,
+// and the text around the number for each currency and sign. The generator fills these the way
+// the Rust side does and checks the result against MoneyHelper for every locale and currency.
+// ---------------------------------------------------------------------------------------------
+
+$currencyCodes = DB::table('currencies')->orderBy('id')->pluck('iso')->all();
+$isoCurrencies = new Money\Currencies\ISOCurrencies();
+$subunits = [];
+foreach ($currencyCodes as $code) {
+    $currency = new Money\Currency($code);
+    $subunits[$code] = $isoCurrencies->contains($currency) ? $isoCurrencies->subunitFor($currency) : null;
+}
+$knownCodes = array_keys(array_filter($subunits, fn ($s) => $s !== null));
+
+/** [prefix, number, suffix] of a formatted number: the number runs from its first to last digit. */
+function split_number(string $formatted): array
+{
+    if (! preg_match('/^(.*?)(\p{Nd}(?:.*\p{Nd})?)(.*)$/us', $formatted, $m)) {
+        fail("no digits in '$formatted'");
+    }
+
+    return [$m[1], $m[2], $m[3]];
+}
+
+/** Smallest number of integer digits that get a group separator, or 0 for none. */
+function min_grouping(callable $format, string $group): int
+{
+    foreach ([4 => 1, 5 => 2] as $digits => $min) {
+        if (str_contains(split_number($format((int) str_pad('1', $digits, '0')))[1], $group)) {
+            return $min;
+        }
+    }
+
+    return 0;
+}
+
+$moneyLocales = [];
+$icuDigits = [];
+foreach (array_merge($locales, ['xx']) as $locale) {
+    $decimal = new NumberFormatter($locale, NumberFormatter::DECIMAL);
+    $currencyFormatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+    $pattern = new NumberFormatter($locale, NumberFormatter::PATTERN_DECIMAL);
+    foreach ([$decimal, $currencyFormatter] as $f) {
+        if ($f->getAttribute(NumberFormatter::GROUPING_USED) && $f->getAttribute(NumberFormatter::GROUPING_SIZE) !== 3 || ! in_array($f->getAttribute(NumberFormatter::SECONDARY_GROUPING_SIZE), [0, -1, 3], true)) {
+            fail("$locale groups digits other than by three");
+        }
+    }
+    $digits = '';
+    for ($i = 0; $i < 10; $i++) {
+        $digits .= split_number($decimal->format($i))[1];
+    }
+    $entry = [
+        'digits' => $digits,
+        'decimal' => [
+            'group' => $decimal->getSymbol(NumberFormatter::GROUPING_SEPARATOR_SYMBOL),
+            'min_grouping' => min_grouping(fn ($n) => $decimal->format($n), $decimal->getSymbol(NumberFormatter::GROUPING_SEPARATOR_SYMBOL)),
+            'negative' => array_values(array_diff_key(split_number($decimal->format(-1)), [1 => 0])),
+        ],
+        'currency' => [
+            'separator' => $currencyFormatter->getSymbol(NumberFormatter::MONETARY_SEPARATOR_SYMBOL),
+            'group' => $currencyFormatter->getSymbol(NumberFormatter::MONETARY_GROUPING_SEPARATOR_SYMBOL),
+            'min_grouping' => min_grouping(fn ($n) => $currencyFormatter->formatCurrency($n, 'EUR'), $currencyFormatter->getSymbol(NumberFormatter::MONETARY_GROUPING_SEPARATOR_SYMBOL)),
+            'affixes' => [],
+        ],
+        'pattern' => [
+            'separator' => $pattern->getSymbol(NumberFormatter::DECIMAL_SEPARATOR_SYMBOL),
+            'negative' => array_values(array_diff_key(split_number($pattern->formatCurrency(-1, 'EUR')), [1 => 0])),
+            'fraction_digits' => new stdClass(),
+        ],
+    ];
+    foreach ($knownCodes as $code) {
+        [$prefix, $number, $suffix] = split_number($currencyFormatter->formatCurrency(1, $code));
+        [$negativePrefix, , $negativeSuffix] = split_number($currencyFormatter->formatCurrency(-1, $code));
+        $entry['currency']['affixes'][$code] = [$prefix, $suffix, $negativePrefix, $negativeSuffix];
+        $fraction = explode($entry['currency']['separator'], $number)[1] ?? '';
+        $count = mb_strlen($fraction);
+        if (isset($icuDigits[$code]) && $icuDigits[$code] !== $count) {
+            fail("$code has $count fraction digits in $locale, {$icuDigits[$code]} elsewhere");
+        }
+        $icuDigits[$code] = $count;
+        // The pattern formatter keeps its own fraction digits for the locale's own currency.
+        $plainDigits = fn ($n) => mb_strlen(explode($entry['pattern']['separator'], split_number($pattern->formatCurrency($n, $code))[1])[1] ?? '');
+        $range = [$plainDigits(1), $plainDigits(0.123456789)];
+        if ($range !== [$count, $count]) {
+            $entry['pattern']['fraction_digits']->$code = $range;
+        }
+    }
+    $moneyLocales[$locale === 'xx' ? 'root' : $locale] = $entry;
+}
+// One locale per line.
+file_put_contents($dataDir.'/money.json', "{\n\"subunits\": ".$encode($subunits).",\n\"fraction_digits\": ".$encode($icuDigits).",\n\"locales\": {\n"
+    .implode(",\n", array_map(fn ($name, $entry) => $encode($name).': '.$encode($entry), array_keys($moneyLocales), $moneyLocales))."\n}\n}\n");
+echo "wrote $dataDir/money.json\n";
+
+/** Round a decimal string half to even to $digits fraction digits: [negative, integer, fraction]. */
+function round_decimal(string $value, int $digits): array
+{
+    $negative = $value[0] === '-';
+    $value = ltrim($value, '-');
+    [$int, $frac] = array_pad(explode('.', $value), 2, '');
+    $frac = str_pad($frac, $digits, '0');
+    $kept = $int.substr($frac, 0, $digits);
+    $rest = substr($frac, $digits);
+    if ($rest !== '' && ($rest[0] > '5' || ($rest[0] === '5' && (rtrim(substr($rest, 1), '0') !== '' || ((int) substr($kept, -1)) % 2 === 1)))) {
+        $kept = bcadd($kept, '1');
+    }
+    $kept = str_pad($kept, $digits + 1, '0', STR_PAD_LEFT);
+
+    return [$negative, substr($kept, 0, strlen($kept) - $digits), substr($kept, strlen($kept) - $digits)];
+}
+
+function group_digits(string $int, string $group, int $minGrouping): string
+{
+    if ($minGrouping === 0 || strlen($int) < 3 + $minGrouping) {
+        return $int;
+    }
+
+    return strrev(implode(strrev($group), str_split(strrev($int), 3)));
+}
+
+function glyphs(string $s, string $digits): string
+{
+    $glyphs = mb_str_split($digits);
+
+    return preg_replace_callback('/\d/', fn ($m) => $glyphs[(int) $m[0]], $s);
+}
+
+/** MoneyHelper's three locale-dependent outputs, from the tables, as Rust computes them. */
+function fill_money(array $entry, array $digitsByCode, ?int $subunit, ?string $code, int $amount): array
+{
+    if ($code === null) {
+        $negative = $amount < 0;
+        $s = group_digits((string) abs($amount), $entry['decimal']['group'], $entry['decimal']['min_grouping']);
+        $s = glyphs($s, $entry['digits']);
+
+        return ['format' => $negative ? $entry['decimal']['negative'][0].$s.$entry['decimal']['negative'][1] : $s];
+    }
+    $base = (string) abs($amount);
+    $base = strlen($base) > $subunit ? substr($base, 0, strlen($base) - $subunit).($subunit > 0 ? '.'.substr($base, -$subunit) : '') : '0.'.str_pad($base, $subunit, '0', STR_PAD_LEFT);
+    [, $int, $frac] = round_decimal($base, $digitsByCode[$code]);
+    $c = $entry['currency'];
+    $number = glyphs(group_digits($int, $c['group'], $c['min_grouping']).($frac !== '' ? $c['separator'].$frac : ''), $entry['digits']);
+    [$pp, $ps, $np, $ns] = $c['affixes'][$code];
+    [$min, $max] = $entry['pattern']['fraction_digits']->$code ?? [$digitsByCode[$code], $digitsByCode[$code]];
+    [, $plainInt, $plainFrac] = round_decimal($base, $max);
+    $plainFrac = substr($plainFrac, 0, $min).rtrim(substr($plainFrac, $min), '0');
+    $plain = glyphs($plainInt.($plainFrac !== '' ? $entry['pattern']['separator'].$plainFrac : ''), $entry['digits']);
+
+    return [
+        'format' => $amount < 0 ? $np.$number.$ns : $pp.$number.$ps,
+        'value' => $amount < 0 ? $entry['pattern']['negative'][0].$plain.$entry['pattern']['negative'][1] : $plain,
+    ];
+}
+
+$amounts = [0, 1, 5, 49, 50, 51, 99, 100, 150, 250, 999, 1000, 9999, 12345, 50000, 99999, 503829, 1234567, 100000000, 123456789012, -1, -5, -50, -150, -12345, -1234567];
+$moneyFixture = ['cases' => [], 'plain' => [], 'parse' => []];
+$fixtureCodes = ['EUR', 'USD', 'GBP', 'JPY', 'BRL', 'CHF', 'IQD', 'KWD', 'HUF', 'ISK', 'INR', 'AED', 'BYR'];
+foreach ($moneyLocales as $name => $entry) {
+    $locale = $name === 'root' ? 'xx' : $name;
+    App::setLocale('en');
+    App::setLocale($locale);
+    foreach (array_merge([null], $currencyCodes) as $code) {
+        foreach ($amounts as $amount) {
+            $currency = null;
+            if ($code !== null) {
+                $currency = new \App\Models\Settings\Currency();
+                $currency->iso = $code;
+            }
+            try {
+                $actual = ['format' => MoneyHelper::format($amount, $currency)];
+                if ($code !== null) {
+                    $actual['value'] = MoneyHelper::getValue($amount, $currency);
+                }
+            } catch (Money\Exception\UnknownCurrencyException $e) {
+                $actual = null;
+            }
+            if ($actual !== null) {
+                $expected = fill_money($entry, $icuDigits, $subunits[$code] ?? null, $code, $amount);
+                if ($expected !== $actual) {
+                    fail("$locale $code $amount: tables give ".json_encode($expected, JSON_UNESCAPED_UNICODE).', MoneyHelper '.json_encode($actual, JSON_UNESCAPED_UNICODE));
+                }
+            }
+            $sample = in_array($amount, [0, 1, 50, 150, 503829, 123456789012, -1, -150], true);
+            if ($sample && ($code === null || in_array($code, $fixtureCodes, true)) || in_array($locale, ['en', 'fr', 'ar', 'fa'], true) && in_array($amount, [0, 503829, -150], true)) {
+                $moneyFixture['cases'][] = ['locale' => $locale, 'iso' => $code, 'amount' => $amount, 'outputs' => $actual];
+            }
+        }
+    }
+}
+App::setLocale('en');
+$plainAmounts = array_merge($amounts, [null, 7, -7, 12345678901234567, -9223372036854775807]);
+foreach (array_merge([null], $fixtureCodes) as $code) {
+    $currency = null;
+    if ($code !== null) {
+        $currency = new \App\Models\Settings\Currency();
+        $currency->iso = $code;
+    }
+    foreach ($plainAmounts as $amount) {
+        try {
+            $exchange = MoneyHelper::exchangeValue($amount, $currency);
+        } catch (Throwable $e) {
+            $exchange = null;
+        }
+        $row = ['iso' => $code, 'amount' => $amount, 'exchange' => $exchange];
+        if ($code === null) {
+            $row['value'] = MoneyHelper::getValue($amount, null);
+            $row['format'] = MoneyHelper::format($amount, null);
+        }
+        $moneyFixture['plain'][] = $row;
+    }
+    foreach (['500.00', '5038.29', '500', '0', '', ' 12.5 ', '.5', '5.', '-5', '-.05', '-0.004', '0.005', '0.015', '0.0151', '1.999', '-1.995', '9.995', '99.999', '007.10', '-', '.', '1,5', '1e3', 'abc', '12abc', '+5', ' -3 ', "5\n", '1.2.3', '99999999999999999999', '1e30', '123456789.987654321', '٥'] as $input) {
+        try {
+            $output = MoneyHelper::parseInput($input, $currency);
+        } catch (Throwable $e) {
+            $output = null;
+        }
+        $moneyFixture['parse'][] = ['iso' => $code, 'input' => $input, 'output' => $output];
+    }
+}
+// One case per line.
+file_put_contents($fixturesDir.'/money.json', "{\n".implode(",\n", array_map(
+    fn ($key) => $encode($key).": [\n".implode(",\n", array_map($encode, $moneyFixture[$key]))."\n]",
+    ['cases', 'plain', 'parse']
+))."\n}\n");
+echo "wrote $fixturesDir/money.json\n";
