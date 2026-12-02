@@ -8,9 +8,13 @@
 //! - [`collection`], `CollectionHelper`.
 //! - [`locale`], `LocaleHelper`.
 //! - [`countries`], `CountriesHelper`.
+//! - [`form`], `FormHelper`.
+//! - [`string`], `StringHelper`.
 
 pub mod collection;
 pub mod countries;
 pub mod date;
+pub mod form;
 pub mod locale;
+pub mod string;
 pub mod timezone;
