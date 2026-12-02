@@ -3373,6 +3373,7 @@ dependencies = [
  "icu_locale_core",
  "laravel-rust",
  "lettre",
+ "rand 0.9.5",
  "regex",
  "serde",
  "serde_json",

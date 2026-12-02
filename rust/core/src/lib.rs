@@ -8,6 +8,7 @@
 //! - [`hashing`]: PHP's `IdHasher`, the `h:…` ids in URLs and API responses.
 //! - [`helpers`]: ports of PHP's `app/Helpers` (dates, timezones, collation, locale).
 //! - [`mail`]: the SMTP mail transport.
+//! - [`models`]: the ported `app/Models`, with their relations, scopes and accessors.
 //! - [`scoping`]: the `account_id` filter for account-owned models.
 //! - [`schedule`]: scheduled entries and the gate they pass through.
 
@@ -17,6 +18,7 @@ pub mod db;
 pub mod hashing;
 pub mod helpers;
 pub mod mail;
+pub mod models;
 pub mod schedule;
 pub mod schema;
 pub mod scoping;

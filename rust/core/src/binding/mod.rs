@@ -58,6 +58,7 @@ mod tests;
 use async_trait::async_trait;
 use laravel::axum::extract::FromRequestParts;
 use laravel::axum::http::request::Parts;
+use laravel::db::Condition;
 use laravel::model::{Column, ModelNotFound};
 
 use crate::hashing::{DecodeIdError, IdHasher};
@@ -89,6 +90,12 @@ pub trait RouteBinding: AccountScoped + Clone + Send + Sync + 'static {
     /// `ModelBindingHasherWithContact`: the row must belong to the `{contact}` parameter's
     /// contact.
     const CONTACT_ID: Option<Column<Self, i64>> = None;
+
+    /// What PHP's global scopes add to the binding query, such as `Contact`'s
+    /// [`not_trashed`](crate::db::SoftDeletes::not_trashed), since `#[model]` has none.
+    fn route_scope() -> Option<Condition> {
+        None
+    }
 
     /// PHP's `hashID()` and the hashed models' `getRouteKey()`: the id's `h:…` hash, for links
     /// and API responses.
@@ -157,6 +164,9 @@ pub async fn find<T: RouteBinding>(parts: &Parts) -> laravel::Result<T> {
     let mut query = laravel::model::__query::<T>()
         .filter(T::in_account(account_id))
         .filter(T::ID.eq(id));
+    if let Some(scope) = T::route_scope() {
+        query = query.filter(scope);
+    }
     if let Some(contact_id) = T::CONTACT_ID {
         // PHP reads the `{contact}` parameter that `RouteServiceProvider` already bound to a
         // contact of the user's account; null (no such parameter) returns null, a 404.
