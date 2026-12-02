@@ -1,0 +1,30 @@
+/* v-tooltip (directives.ts): a dark label beside the element, as vue-directive-tooltip drew it. */
+.monica-tooltip {
+  position: absolute;
+  z-index: 9100;
+  max-width: 280px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.4;
+  pointer-events: none;
+  white-space: normal;
+}
+
+.monica-tooltip--top {
+  transform: translate(-50%, -100%);
+}
+
+.monica-tooltip--bottom {
+  transform: translate(-50%, 0);
+}
+
+.monica-tooltip--left {
+  transform: translate(-100%, -50%);
+}
+
+.monica-tooltip--right {
+  transform: translate(0, -50%);
+}
