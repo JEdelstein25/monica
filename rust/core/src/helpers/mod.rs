@@ -10,6 +10,8 @@
 //! - [`countries`], `CountriesHelper`.
 //! - [`form`], `FormHelper`.
 //! - [`money`], `MoneyHelper` and the `AmountFormatter` trait.
+//! - [`request`], `RequestHelper`.
+//! - [`storage`], `StorageHelper`.
 //! - [`string`], `StringHelper`.
 
 pub mod collection;
@@ -18,5 +20,7 @@ pub mod date;
 pub mod form;
 pub mod locale;
 pub mod money;
+pub mod request;
+pub mod storage;
 pub mod string;
 pub mod timezone;

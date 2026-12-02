@@ -14,6 +14,8 @@ use App\Helpers\CountriesHelper;
 use App\Helpers\DateHelper;
 use App\Helpers\LocaleHelper;
 use App\Helpers\MoneyHelper;
+use App\Helpers\RequestHelper;
+use Illuminate\Support\Facades\Request;
 use Illuminate\Support\Facades\DB;
 use App\Helpers\TimezoneHelper;
 use App\Models\User\User;
@@ -720,3 +722,71 @@ file_put_contents($fixturesDir.'/money.json', "{\n".implode(",\n", array_map(
     ['cases', 'plain', 'parse']
 ))."\n}\n");
 echo "wrote $fixturesDir/money.json\n";
+
+// ---------------------------------------------------------------------------------------------
+// Requests: the client IP from headers, and the country, currency and timezone of an IP, which
+// PHP looks up through the geo fake (scripts/fakes/geo, which /etc/hosts puts in place of
+// api.ipdata.co, ipinfo.io and www.geoplugin.net). Needs `amp orb services ensure`.
+// ---------------------------------------------------------------------------------------------
+
+$ipHeaders = ['incap-client-ip', 'cf-connecting-ip', 'client-ip', 'x-forwarded-for', 'x-forwarded', 'x-cluster-client-ip', 'forwarded-for', 'forwarded', 'x-real-ip'];
+/** Make $headers and $remoteAddr the current request, for Whip ($_SERVER) and Laravel. */
+$setRequest = function (array $headers, ?string $remoteAddr) use ($ipHeaders) {
+    foreach ($ipHeaders as $header) {
+        unset($_SERVER['HTTP_'.strtoupper(str_replace('-', '_', $header))]);
+    }
+    unset($_SERVER['HTTP_CF_IPCOUNTRY'], $_SERVER['REMOTE_ADDR']);
+    $request = Request::create('/', 'GET', [], [], [], $remoteAddr === null ? [] : ['REMOTE_ADDR' => $remoteAddr]);
+    if ($remoteAddr === null) {
+        $request->server->remove('REMOTE_ADDR');
+    } else {
+        $_SERVER['REMOTE_ADDR'] = $remoteAddr;
+    }
+    foreach ($headers as $name => $value) {
+        $_SERVER['HTTP_'.strtoupper(str_replace('-', '_', $name))] = $value;
+        $request->headers->set($name, $value);
+    }
+    app()->instance('request', $request);
+    Request::clearResolvedInstance('request');
+};
+
+$requestFixture = ['ip' => [], 'infos' => []];
+$ipCases = [
+    [[], '1.2.3.4'],
+    [[], null],
+    [[], 'not an ip'],
+    [['cf-connecting-ip' => '5.6.7.8'], '1.2.3.4'],
+    [['x-forwarded-for' => '9.9.9.9, 10.0.0.1'], '1.2.3.4'],
+    [['x-forwarded-for' => ' 2001:db8::1 '], '1.2.3.4'],
+    [['incap-client-ip' => '4.4.4.4', 'x-real-ip' => '3.3.3.3'], '1.2.3.4'],
+    [['x-real-ip' => '3.3.3.3'], '1.2.3.4'],
+    [['forwarded' => 'for=7.7.7.7'], '1.2.3.4'],
+    [['forwarded' => 'for=7.7.7.7', 'cf-connecting-ip' => 'garbage'], '1.2.3.4'],
+    [['x-forwarded-for' => 'unknown', 'cf-connecting-ip' => '8.8.4.4'], '1.2.3.4'],
+    [['x-forwarded-for' => '0', 'x-real-ip' => '3.3.3.3'], '1.2.3.4'],
+    [['client-ip' => ''], '1.2.3.4'],
+    [['x-forwarded-for' => '01.2.3.4'], '1.2.3.4'],
+    [['x-forwarded-for' => 'fe80::1%eth0'], null],
+    [['x-forwarded-for' => '::ffff:1.2.3.4'], null],
+];
+foreach ($ipCases as [$headers, $remoteAddr]) {
+    $setRequest($headers, $remoteAddr);
+    $requestFixture['ip'][] = ['headers' => (object) $headers, 'remote_addr' => $remoteAddr, 'ip' => RequestHelper::ip()];
+}
+foreach ([null, 'test-token'] as $token) {
+    config(['location.ipdata.token' => $token, 'location.ipstack_apikey' => null]);
+    foreach ([null, 'XX', ''] as $cfCountry) {
+        foreach (['81.2.69.142', '89.160.20.112', '2.2.2.2', '133.242.0.1', '8.8.8.8', '1.2.3.4', '2001:db8::1', 'test', '10.0.0.1'] as $ip) {
+            $setRequest($cfCountry === null ? [] : ['cf-ipcountry' => $cfCountry], '127.0.0.1');
+            $requestFixture['infos'][] = [
+                'token' => $token,
+                'cf_ipcountry' => $cfCountry,
+                'ip' => $ip,
+                'country' => RequestHelper::country($ip),
+                'infos' => RequestHelper::infos($ip),
+            ];
+        }
+    }
+}
+config(['location.ipdata.token' => null]);
+write_json($fixturesDir.'/request.json', $requestFixture);

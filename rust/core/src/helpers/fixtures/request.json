@@ -1,0 +1,710 @@
+{
+    "ip": [
+        {
+            "headers": {},
+            "remote_addr": "1.2.3.4",
+            "ip": "1.2.3.4"
+        },
+        {
+            "headers": {},
+            "remote_addr": null,
+            "ip": null
+        },
+        {
+            "headers": {},
+            "remote_addr": "not an ip",
+            "ip": "not an ip"
+        },
+        {
+            "headers": {
+                "cf-connecting-ip": "5.6.7.8"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "5.6.7.8"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "9.9.9.9, 10.0.0.1"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "9.9.9.9"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": " 2001:db8::1 "
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "2001:db8::1"
+        },
+        {
+            "headers": {
+                "incap-client-ip": "4.4.4.4",
+                "x-real-ip": "3.3.3.3"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "4.4.4.4"
+        },
+        {
+            "headers": {
+                "x-real-ip": "3.3.3.3"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "3.3.3.3"
+        },
+        {
+            "headers": {
+                "forwarded": "for=7.7.7.7"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "1.2.3.4"
+        },
+        {
+            "headers": {
+                "forwarded": "for=7.7.7.7",
+                "cf-connecting-ip": "garbage"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "garbage"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "unknown",
+                "cf-connecting-ip": "8.8.4.4"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "8.8.4.4"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "0",
+                "x-real-ip": "3.3.3.3"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "3.3.3.3"
+        },
+        {
+            "headers": {
+                "client-ip": ""
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "1.2.3.4"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "01.2.3.4"
+            },
+            "remote_addr": "1.2.3.4",
+            "ip": "1.2.3.4"
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "fe80::1%eth0"
+            },
+            "remote_addr": null,
+            "ip": null
+        },
+        {
+            "headers": {
+                "x-forwarded-for": "::ffff:1.2.3.4"
+            },
+            "remote_addr": null,
+            "ip": "::ffff:1.2.3.4"
+        }
+    ],
+    "infos": [
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "81.2.69.142",
+            "country": "GB",
+            "infos": {
+                "country": "GB",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "89.160.20.112",
+            "country": "SE",
+            "infos": {
+                "country": "SE",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "2.2.2.2",
+            "country": "FR",
+            "infos": {
+                "country": "FR",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "133.242.0.1",
+            "country": "JP",
+            "infos": {
+                "country": "JP",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "8.8.8.8",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "1.2.3.4",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "2001:db8::1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "test",
+            "country": null,
+            "infos": {
+                "country": null,
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": null,
+            "ip": "10.0.0.1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "81.2.69.142",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "89.160.20.112",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "2.2.2.2",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "133.242.0.1",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "8.8.8.8",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "1.2.3.4",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "2001:db8::1",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "test",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "XX",
+            "ip": "10.0.0.1",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "81.2.69.142",
+            "country": "GB",
+            "infos": {
+                "country": "GB",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "89.160.20.112",
+            "country": "SE",
+            "infos": {
+                "country": "SE",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "2.2.2.2",
+            "country": "FR",
+            "infos": {
+                "country": "FR",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "133.242.0.1",
+            "country": "JP",
+            "infos": {
+                "country": "JP",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "8.8.8.8",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "1.2.3.4",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "2001:db8::1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "test",
+            "country": null,
+            "infos": {
+                "country": null,
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": null,
+            "cf_ipcountry": "",
+            "ip": "10.0.0.1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "81.2.69.142",
+            "country": "GB",
+            "infos": {
+                "country": "GB",
+                "currency": "GBP",
+                "timezone": "Europe/London"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "89.160.20.112",
+            "country": "SE",
+            "infos": {
+                "country": "SE",
+                "currency": "SEK",
+                "timezone": "Europe/Stockholm"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "2.2.2.2",
+            "country": "FR",
+            "infos": {
+                "country": "FR",
+                "currency": "EUR",
+                "timezone": "Europe/Paris"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "133.242.0.1",
+            "country": "JP",
+            "infos": {
+                "country": "JP",
+                "currency": "JPY",
+                "timezone": "Asia/Tokyo"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "8.8.8.8",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/Los_Angeles"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "1.2.3.4",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "2001:db8::1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "test",
+            "country": null,
+            "infos": {
+                "country": null,
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": null,
+            "ip": "10.0.0.1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "81.2.69.142",
+            "country": "XX",
+            "infos": {
+                "country": "GB",
+                "currency": "GBP",
+                "timezone": "Europe/London"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "89.160.20.112",
+            "country": "XX",
+            "infos": {
+                "country": "SE",
+                "currency": "SEK",
+                "timezone": "Europe/Stockholm"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "2.2.2.2",
+            "country": "XX",
+            "infos": {
+                "country": "FR",
+                "currency": "EUR",
+                "timezone": "Europe/Paris"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "133.242.0.1",
+            "country": "XX",
+            "infos": {
+                "country": "JP",
+                "currency": "JPY",
+                "timezone": "Asia/Tokyo"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "8.8.8.8",
+            "country": "XX",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/Los_Angeles"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "1.2.3.4",
+            "country": "XX",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "2001:db8::1",
+            "country": "XX",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "test",
+            "country": "XX",
+            "infos": {
+                "country": "XX",
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "XX",
+            "ip": "10.0.0.1",
+            "country": "XX",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "81.2.69.142",
+            "country": "GB",
+            "infos": {
+                "country": "GB",
+                "currency": "GBP",
+                "timezone": "Europe/London"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "89.160.20.112",
+            "country": "SE",
+            "infos": {
+                "country": "SE",
+                "currency": "SEK",
+                "timezone": "Europe/Stockholm"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "2.2.2.2",
+            "country": "FR",
+            "infos": {
+                "country": "FR",
+                "currency": "EUR",
+                "timezone": "Europe/Paris"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "133.242.0.1",
+            "country": "JP",
+            "infos": {
+                "country": "JP",
+                "currency": "JPY",
+                "timezone": "Asia/Tokyo"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "8.8.8.8",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/Los_Angeles"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "1.2.3.4",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "2001:db8::1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "test",
+            "country": null,
+            "infos": {
+                "country": null,
+                "currency": null,
+                "timezone": null
+            }
+        },
+        {
+            "token": "test-token",
+            "cf_ipcountry": "",
+            "ip": "10.0.0.1",
+            "country": "US",
+            "infos": {
+                "country": "US",
+                "currency": "USD",
+                "timezone": "America/New_York"
+            }
+        }
+    ]
+}
