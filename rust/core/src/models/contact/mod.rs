@@ -10,6 +10,7 @@ mod occupation;
 mod tag;
 
 pub use self::contact::Contact;
+pub(super) use self::fields::touch_contact;
 pub use self::fields::{
     Address, AddressContactFieldLabel, ContactField, ContactFieldContactFieldLabel,
     ContactFieldLabel, ContactFieldType,

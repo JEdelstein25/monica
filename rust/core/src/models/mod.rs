@@ -27,6 +27,7 @@
 pub mod account;
 pub mod contact;
 pub mod instance;
+pub mod relationship;
 pub mod settings;
 pub mod user;
 
@@ -43,6 +44,7 @@ pub use self::contact::{
 pub use self::instance::{
     AuditLog, Emotion, Instance, PrimaryEmotion, SecondaryEmotion, SpecialDate, Statistic,
 };
+pub use self::relationship::{Relationship, RelationshipType, RelationshipTypeGroup};
 pub use self::settings::{Currency, Term, TermUser};
 pub use self::user::{Module, NAMES_ORDER, RecoveryCode, User};
 

@@ -11,7 +11,7 @@ use crate::binding::RouteBinding;
 use crate::db::{HasUuid, Prunable, SoftDeletes};
 use crate::helpers::locale::lang;
 use crate::models::Account;
-use crate::models::{Address, ContactField, ContactTag, Gender, Occupation, Tag};
+use crate::models::{Address, ContactField, ContactTag, Gender, Occupation, Relationship, Tag};
 use crate::scoping::AccountScoped;
 
 /// PHP's `App\Models\Contact\Contact`: a person in an account's address book.
@@ -33,8 +33,8 @@ use crate::scoping::AccountScoped;
 /// (or `"0"`) `last_name` or `nickname` into `NULL`.
 ///
 /// Not yet ported, because the model on the other side isn't: `account`, `addressBook`,
-/// `siblingContacts`, `activities`, `activityStatistics`, `debts`, `gifts`, `notes`,
-/// `reminders`, `tasks`, `calls`, `entries`, `relationships`, `pets`, `specialDates`,
+/// `activities`, `activityStatistics`, `debts`, `gifts`, `notes`,
+/// `reminders`, `tasks`, `calls`, `entries`, `pets`, `specialDates`,
 /// `birthdate`, `deceasedDate`, `firstMetDate`, `conversations`, `messages`, `documents`,
 /// `photos`, `lifeEvents`, `avatarPhoto` and `logs`, and the methods that read them.
 #[model(table = "contacts", hooks)]
@@ -118,6 +118,9 @@ pub struct Contact {
     /// The tags, with the `contact_tag` row.
     #[belongs_to_many]
     pub tags: BelongsToMany<Tag, ContactTag>,
+    /// The relationships whose `contact_is` is this contact.
+    #[has_many(foreign_key = "contact_is")]
+    pub relationships: HasMany<Relationship>,
 
     #[belongs_to]
     pub account: BelongsTo<Account>,
@@ -269,6 +272,20 @@ impl Contact {
     /// yet, so this takes the id (`None` when PHP finds no address book of that name).
     pub fn in_address_book(address_book_id: Option<i64>) -> Condition {
         Contact::address_book_id.eq(address_book_id)
+    }
+
+    /// PHP's `siblingContacts()`: the contacts of the same account and address book, this one
+    /// included, without trashed ones. Chain [`with_defaults`](Self::with_defaults) for PHP's
+    /// `$with`.
+    ///
+    /// PHP finds the address book again by name in the account, so it would pick another address
+    /// book of the same name; this keeps the contact's `address_book_id`.
+    pub fn sibling_contacts(&self) -> Builder<Self> {
+        Contact::query().filter(
+            Contact::in_account(self.account_id)
+                & Contact::in_address_book(self.address_book_id)
+                & Contact::not_trashed(),
+        )
     }
 
     /// PHP's `scopeIntroductionAdditionalInformation`: contacts of the account whose "how we met"

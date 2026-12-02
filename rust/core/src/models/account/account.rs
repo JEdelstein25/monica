@@ -5,7 +5,8 @@ use laravel::time::Timestamp;
 use crate::db::HasUuid;
 use crate::models::{
     Address, AuditLog, Company, Contact, ContactField, ContactFieldType, Gender, Module,
-    Occupation, Place, SpecialDate, Tag, User,
+    Occupation, Place, Relationship, RelationshipType, RelationshipTypeGroup, SpecialDate, Tag,
+    User,
 };
 
 /// The translation keys of the three genders a new account gets, with each gender's `type`:
@@ -19,8 +20,8 @@ pub const GENDER_TRANSLATION_KEYS: [(&str, &str); 3] = [
 
 /// A row of `accounts`: PHP's `App\Models\Account\Account`.
 ///
-/// Relationships to models that aren't ported yet (activities, reminder rules, relationship
-/// types and the rest of PHP's `hasMany`) are added by the tasks that port them. PHP's
+/// Relationships to models that aren't ported yet (activities, reminder rules and the rest of
+/// PHP's `hasMany`) are added by the tasks that port them. PHP's
 /// `contacts()` is [`all_contacts`](Self::all_contacts) in the default address book:
 /// `account.all_contacts().filter(Contact::in_address_book(None))`.
 /// Read the uuid with [`HasUuid::ensure_uuid`].
@@ -76,6 +77,12 @@ pub struct Account {
     pub special_dates: HasMany<SpecialDate>,
     #[has_many]
     pub audit_logs: HasMany<AuditLog>,
+    #[has_many]
+    pub relationships: HasMany<Relationship>,
+    #[has_many]
+    pub relationship_types: HasMany<RelationshipType>,
+    #[has_many]
+    pub relationship_type_groups: HasMany<RelationshipTypeGroup>,
 }
 
 impl HasUuid for Account {
@@ -83,6 +90,32 @@ impl HasUuid for Account {
 }
 
 impl Account {
+    /// The account's first relationship type named exactly `name`: PHP's
+    /// `getRelationshipTypeByType()`. See [`RelationshipType::find_by_name`].
+    ///
+    /// # Errors
+    ///
+    /// Fails when the query fails.
+    pub async fn relationship_type_by_type(
+        &self,
+        name: &str,
+    ) -> laravel::Result<Option<RelationshipType>> {
+        RelationshipType::find_by_name(self.id, name).await
+    }
+
+    /// The account's first relationship type group named exactly `name`: PHP's
+    /// `getRelationshipTypeGroupByType()`. See [`RelationshipTypeGroup::find_by_name`].
+    ///
+    /// # Errors
+    ///
+    /// Fails when the query fails.
+    pub async fn relationship_type_group_by_type(
+        &self,
+        name: &str,
+    ) -> laravel::Result<Option<RelationshipTypeGroup>> {
+        RelationshipTypeGroup::find_by_name(self.id, name).await
+    }
+
     /// The locale of the account's first user, or `None` for an account without users: PHP's
     /// `getFirstLocale()`.
     ///

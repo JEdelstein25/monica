@@ -23,7 +23,7 @@ async fn show_contact(Bind(contact): Bind<Contact>) -> String {
     contact.first_name.clone()
 }
 
-fn app() -> Application {
+pub(super) fn app() -> Application {
     let mut builder = Application::configure().for_testing(env!("CARGO_MANIFEST_DIR"));
     for (key, default) in [
         ("DB_TEST_HOST", "127.0.0.1"),
@@ -50,13 +50,13 @@ fn app() -> Application {
         .create()
 }
 
-async fn account() -> laravel::Result<i64> {
+pub(super) async fn account() -> laravel::Result<i64> {
     db::table("accounts")
         .insert_get_id(values! { api_key: "models-test" }, "id")
         .await
 }
 
-async fn delete_account(id: i64) -> laravel::Result<()> {
+pub(super) async fn delete_account(id: i64) -> laravel::Result<()> {
     db::table("accounts")
         .filter(col("id").eq(id))
         .delete()
@@ -64,7 +64,7 @@ async fn delete_account(id: i64) -> laravel::Result<()> {
     Ok(())
 }
 
-async fn contact(account_id: i64, first_name: &str) -> laravel::Result<Contact> {
+pub(super) async fn contact(account_id: i64, first_name: &str) -> laravel::Result<Contact> {
     create!(Contact {
         account_id,
         first_name,
