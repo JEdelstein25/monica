@@ -6,9 +6,11 @@
 //! - [`date`], `DateHelper`.
 //! - [`timezone`], `TimezoneHelper`.
 //! - [`collection`], `CollectionHelper`.
-//! - [`locale`], `LocaleHelper` (language, country and direction so far).
+//! - [`locale`], `LocaleHelper`.
+//! - [`countries`], `CountriesHelper`.
 
 pub mod collection;
+pub mod countries;
 pub mod date;
 pub mod locale;
 pub mod timezone;

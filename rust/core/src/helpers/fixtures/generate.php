@@ -10,6 +10,7 @@
  * rust/core/src/helpers/fixtures/*.json (expected values the Rust tests compare against).
  */
 
+use App\Helpers\CountriesHelper;
 use App\Helpers\DateHelper;
 use App\Helpers\LocaleHelper;
 use App\Helpers\TimezoneHelper;
@@ -408,3 +409,84 @@ foreach ($nonGeo as $code) {
 // One case per line.
 file_put_contents($fixturesDir.'/phone.json', "[\n".implode(",\n", array_map($encode, $phoneCases))."\n]\n");
 echo "wrote $fixturesDir/phone.json\n";
+
+// ---------------------------------------------------------------------------------------------
+// Countries and locales: rinvex/countries (longlist order, the names getTranslation() picks
+// from, languages, the first PHP timezone), matriphe/iso-639's two- to three-letter codes,
+// and the locale names of the settings page; then the helpers' output for every locale.
+// ---------------------------------------------------------------------------------------------
+
+$countries = [];
+foreach (Rinvex\Country\CountryLoader::countries(true, true) as $country) {
+    $names = array_map(fn ($t) => $t['common'], $country->getTranslations());
+    $countries[] = [
+        'alpha2' => $country->getIsoAlpha2(),
+        'alpha3' => $country->getIsoAlpha3(),
+        'name' => $country->getName(),
+        // Keys only: CountryLoader::where("languages.$lang", '>', '0') matches every name.
+        'languages' => array_keys(array_filter($country->getLanguages() ?? [], fn ($name) => $name > '0')),
+        'timezone' => collect($country->getTimezones())->first(),
+        // CountryLoader::where('alt_spellings', '') matches a country without any (null == '').
+        'no_alt_spellings' => $country->getAltSpellings() === null,
+        // ksort()ed, as getTranslations() returns them: the first is getTranslation()'s fallback.
+        'names' => $names,
+    ];
+}
+file_put_contents($dataDir.'/countries.json', "[\n".implode(",\n", array_map($encode, $countries))."\n]\n");
+echo "wrote $dataDir/countries.json\n";
+
+$alpha = [];
+foreach ((new Matriphe\ISO639\ISO639)->allLanguages() as $language) {
+    $alpha[$language[0]] ??= $language[1];
+}
+
+$listLangs = array_values(collect(config('lang-detector.languages'))->all());
+$localeNames = [];
+foreach (array_unique(array_merge($locales, $listLangs)) as $locale) {
+    App::setLocale($locale);
+    $localeNames[$locale] = LocaleHelper::getLocaleList()->pluck('name', 'lang')->all();
+}
+App::setLocale('en');
+write_json($dataDir.'/locales.json', ['alpha' => $alpha, 'list' => $listLangs, 'names' => $localeNames]);
+
+// Every locale Monica has, unknown ones, and the PHP tests' cases.
+$localeInputs = array_values(array_unique(array_merge(
+    $locales, $listLangs, array_keys($alpha), array_map('strtoupper', array_keys($alpha)),
+    ['En', 'en-us', 'en_US', 'en-', 'fr-BE', 'xx', 'xx-YY', 'pt-br', 'ZH_tw', 'iw', '', 'eng', 'zh-Hant-TW']
+)));
+$countryFixture = ['locales' => []];
+foreach ($localeInputs as $locale) {
+    try {
+        $fromLocale = CountriesHelper::getCountryFromLocale($locale);
+    } catch (Throwable $e) {
+        $fromLocale = null; // PHP fails when the locale names a country rinvex doesn't know
+    }
+    try {
+        $country = LocaleHelper::getCountry($locale);
+    } catch (Throwable $e) {
+        $country = null; // PHP fails when no country matches
+    }
+    $countryFixture['locales'][] = [
+        'locale' => $locale,
+        'alpha' => LocaleHelper::getLocaleAlpha($locale),
+        'country' => $country,
+        'country_from_locale' => $fromLocale?->getIsoAlpha2(),
+        'default_timezone' => $fromLocale ? CountriesHelper::getDefaultTimezone($fromLocale) : null,
+    ];
+}
+$isos = ['fr', 'FR', 'us', 'GB', 'UK', 'xx', '', 'Nippon', 'JPN', 'jp'];
+$names = ['France', 'france', 'United States', 'Japan', 'Côte d\'Ivoire', 'Ivory Coast', 'de', 'DE', 'Nippon', 'xx', ''];
+foreach (array_merge($locales, ['xx', 'pt-BR', 'zh-TW']) as $locale) {
+    App::setLocale('en');
+    App::setLocale($locale);
+    $countryFixture['all'][$locale] = CountriesHelper::getAll()->values()->all();
+    foreach ($isos as $iso) {
+        $countryFixture['get'][] = ['locale' => $locale, 'iso' => $iso, 'name' => CountriesHelper::get($iso)];
+    }
+    $countryFixture['locale_list'][$locale] = LocaleHelper::getLocaleList()->values()->all();
+}
+App::setLocale('en');
+foreach (array_merge($names, $isos) as $name) {
+    $countryFixture['find'][] = ['name' => $name, 'iso' => CountriesHelper::find($name), 'country' => CountriesHelper::getCountry($name)?->getIsoAlpha2()];
+}
+write_json($fixturesDir.'/countries.json', $countryFixture);
