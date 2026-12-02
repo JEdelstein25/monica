@@ -1,2 +1,4 @@
 // Monica's right-to-left stylesheet: the left-to-right one with $htmldir set to rtl.
-@use 'app-ltr' with ($htmldir: rtl);
+$htmldir: rtl;
+
+@import "app-ltr";
