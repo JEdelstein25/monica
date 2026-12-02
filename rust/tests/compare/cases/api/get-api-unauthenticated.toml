@@ -1,0 +1,8 @@
+# GET /api sits behind auth:api (routes/api.php:12). Without a token, a JSON client gets
+# 401 {"message":"Unauthenticated."}; without the Accept header PHP redirects to /login.
+description = "Unauthenticated GET /api asking for JSON"
+method = "GET"
+path = "/api"
+
+[headers]
+Accept = "application/json"
