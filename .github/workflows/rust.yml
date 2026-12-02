@@ -3,9 +3,9 @@ name: Rust
 on:
   push:
     branches: [4.x]
-    paths: ['rust/**', 'scripts/legacy/reference.sql', '.github/workflows/rust.yml']
+    paths: ['rust/**', 'scripts/legacy/reference.sql', 'scripts/fakes/geo/**', '.github/workflows/rust.yml']
   pull_request:
-    paths: ['rust/**', 'scripts/legacy/reference.sql', '.github/workflows/rust.yml']
+    paths: ['rust/**', 'scripts/legacy/reference.sql', 'scripts/fakes/geo/**', '.github/workflows/rust.yml']
 
 defaults:
   run:
@@ -82,4 +82,13 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --workspace --all-targets -- -D warnings
       - run: cargo build --workspace
+      # The geo fake from the orb (scripts/fakes/geo), for monica-core's PHP-generated lookups.
+      - name: Start the geo fake
+        working-directory: .
+        run: |
+          python3 scripts/fakes/geo/server.py --http 8089 > /tmp/geo-fake.log 2>&1 &
+          for _ in $(seq 30); do curl -sf -o /dev/null http://127.0.0.1:8089/8.8.8.8 && exit 0; sleep 1; done
+          cat /tmp/geo-fake.log; exit 1
       - run: cargo test --workspace
+        env:
+          GEOLOCATION_URL: http://127.0.0.1:8089
