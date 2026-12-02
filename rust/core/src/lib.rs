@@ -1,5 +1,7 @@
 //! Shared code for every Monica section, and the `core` section itself.
 //!
+//! - [`audit`]: writing audit rows (PHP's `LogAccountAudit`) and the lines the logs page shows
+//!   (`AuditLogHelper`).
 //! - [`binding`]: route binding for account data, PHP's `ModelBinding*` bases.
 //! - [`crypt`]: `encrypt()`/`decrypt()` and `Crypt::encryptString()` values that PHP and Rust
 //!   both read, under `APP_KEY`.
@@ -12,6 +14,7 @@
 //! - [`scoping`]: the `account_id` filter for account-owned models.
 //! - [`schedule`]: scheduled entries and the gate they pass through.
 
+pub mod audit;
 pub mod binding;
 pub mod crypt;
 pub mod db;
