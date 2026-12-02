@@ -4,9 +4,9 @@ use laravel::time::Timestamp;
 
 use crate::db::HasUuid;
 use crate::models::{
-    Address, AuditLog, Company, Contact, ContactField, ContactFieldType, Gender, Module,
-    Occupation, Place, Relationship, RelationshipType, RelationshipTypeGroup, Reminder,
-    ReminderOutbox, ReminderRule, SpecialDate, Tag, User,
+    Address, AuditLog, Company, Contact, ContactField, ContactFieldType, Gender, ImportJob,
+    ImportJobReport, Invitation, Module, Occupation, Place, Relationship, RelationshipType,
+    RelationshipTypeGroup, Reminder, ReminderOutbox, ReminderRule, SpecialDate, Tag, User,
 };
 
 /// The translation keys of the three genders a new account gets, with each gender's `type`:
@@ -89,6 +89,13 @@ pub struct Account {
     pub reminder_outboxes: HasMany<ReminderOutbox>,
     #[has_many]
     pub reminder_rules: HasMany<ReminderRule>,
+    #[has_many]
+    pub invitations: HasMany<Invitation>,
+    /// PHP's `importjobs()`, which orders them by `created_at` descending.
+    #[has_many]
+    pub import_jobs: HasMany<ImportJob>,
+    #[has_many]
+    pub import_job_reports: HasMany<ImportJobReport>,
 }
 
 impl HasUuid for Account {

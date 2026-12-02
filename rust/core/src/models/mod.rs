@@ -21,12 +21,15 @@
 //! - [`contact`]: [`Contact`] and the models of its sheet.
 //! - [`instance`]: the instance-wide models ([`Instance`], [`AuditLog`], [`SpecialDate`],
 //!   [`Statistic`], the emotions) and the product [`changelog`](instance::changelog).
+//! - [`jobs`]: the account's [`ImportJob`]s with their [`ImportJobReport`]s, its [`ExportJob`]s
+//!   and its [`Invitation`]s.
 //! - [`settings`]: [`Currency`] and [`Term`].
 //! - [`user`]: [`User`], [`Module`] and [`RecoveryCode`].
 
 pub mod account;
 pub mod contact;
 pub mod instance;
+pub mod jobs;
 pub mod relationship;
 pub mod settings;
 pub mod user;
@@ -45,6 +48,7 @@ pub use self::contact::{
 pub use self::instance::{
     AuditLog, Emotion, Instance, PrimaryEmotion, SecondaryEmotion, SpecialDate, Statistic,
 };
+pub use self::jobs::{ExportJob, ImportJob, ImportJobReport, Invitation};
 pub use self::relationship::{Relationship, RelationshipType, RelationshipTypeGroup};
 pub use self::settings::{Currency, Term, TermUser};
 pub use self::user::{Module, NAMES_ORDER, RecoveryCode, User};
