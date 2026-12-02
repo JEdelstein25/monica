@@ -10,5 +10,9 @@ publish.workspace = true
 laravel-rust.workspace = true
 monica-core.workspace = true
 
+[dev-dependencies]
+base64 = "0.22"
+serde_json = "1"
+
 [lints]
 workspace = true

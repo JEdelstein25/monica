@@ -1,0 +1,9 @@
+{
+    "about": "Made by Monica's PHP app (PHP 8.2, Laravel 9) with scripts/legacy/tinker.sh. Hashes use PHP's default BCRYPT_ROUNDS (10). google2fa_secret is what $user->google2fa_secret = 'JBSWY3DPEHPK3PXP' stores, with the encrypter swapped for the public test key of 32 bytes of 0x07.",
+    "password": "correct horse battery staple",
+    "password_hash": "$2y$10$7aD5A/9OQZ6PCziabM60Hu9B8r.8k2SuzOZPd6.QlDqhEgW0q0wta",
+    "long_password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaatail-PHP-ignores",
+    "long_password_hash": "$2y$10$1Yhz4cVHav1AtmUrRpiFx.4PtMuH7fhLm6AcRYnufMpfy5G4xxenO",
+    "google2fa_plaintext": "JBSWY3DPEHPK3PXP",
+    "google2fa_secret": "eyJpdiI6Ik00NndYT0FqenFmc1p6bjcrc015WlE9PSIsInZhbHVlIjoiMnM0a3NHSUlTOENsOFdIL0UwMHN5aW13ZHVjTnMvby8zelNUR296TUNxRT0iLCJtYWMiOiIzNDVlNzdlMDBkMGJhZDE2ZGExOGI3MGQxM2Y2ZjllNDBmNGIyNDdiMWU0MTdhNDZiYWU2NWI4OGNhZWI3NmQzIiwidGFnIjoiIn0="
+}

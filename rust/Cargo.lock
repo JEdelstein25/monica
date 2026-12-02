@@ -3351,8 +3351,10 @@ dependencies = [
 name = "monica-auth"
 version = "0.1.0"
 dependencies = [
+ "base64 0.22.1",
  "laravel-rust",
  "monica-core",
+ "serde_json",
 ]
 
 [[package]]
