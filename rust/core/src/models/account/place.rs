@@ -1,7 +1,8 @@
-use laravel::model::{Column, model};
+use laravel::model::{BelongsTo, Column, model};
 use laravel::time::Timestamp;
 
 use crate::helpers::countries;
+use crate::models::Account;
 use crate::scoping::AccountScoped;
 
 /// PHP's `App\Models\Account\Place`: a postal address, which an
@@ -22,6 +23,9 @@ pub struct Place {
     pub longitude: Option<f64>,
     pub created_at: Option<Timestamp>,
     pub updated_at: Option<Timestamp>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl AccountScoped for Place {

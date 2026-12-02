@@ -10,6 +10,7 @@ use super::ascii::to_ascii;
 use crate::binding::RouteBinding;
 use crate::db::{HasUuid, Prunable, SoftDeletes};
 use crate::helpers::locale::lang;
+use crate::models::Account;
 use crate::models::{Address, ContactField, ContactTag, Gender, Occupation, Tag};
 use crate::scoping::AccountScoped;
 
@@ -117,6 +118,9 @@ pub struct Contact {
     /// The tags, with the `contact_tag` row.
     #[belongs_to_many]
     pub tags: BelongsToMany<Tag, ContactTag>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl AccountScoped for Contact {
@@ -229,10 +233,10 @@ impl Contact {
     /// The name order PHP uses when no user is signed in.
     pub const DEFAULT_NAME_ORDER: &str = "firstname_lastname";
 
-    /// PHP's `$with`: eager-load `gender`. PHP also loads `account` and `avatarPhoto`, which are
-    /// added here when those models are ported.
+    /// PHP's `$with`: eager-load `account` and `gender`. PHP also loads `avatarPhoto`, which is
+    /// added here when `Photo` is ported.
     pub fn with_defaults(query: Builder<Self>) -> Builder<Self> {
-        query.with(Contact::gender)
+        query.with(Contact::account).with(Contact::gender)
     }
 
     /// PHP's `scopeReal`: contacts that aren't [`is_partial`](Self::is_partial).

@@ -1,8 +1,9 @@
-use laravel::model::{Column, model};
+use laravel::model::{BelongsTo, Column, model};
 use laravel::time::Timestamp;
 
 use crate::binding::RouteBinding;
 use crate::db::HasUuid;
+use crate::models::Account;
 use crate::scoping::AccountScoped;
 
 /// PHP's `App\Models\Contact\ContactFieldType`: a kind of contact field an account offers, such
@@ -25,6 +26,9 @@ pub struct ContactFieldType {
     pub r#type: Option<String>,
     pub created_at: Option<Timestamp>,
     pub updated_at: Option<Timestamp>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl ContactFieldType {

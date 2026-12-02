@@ -1,0 +1,760 @@
+{
+    "en": {
+        "genders": [
+            {
+                "uuid": null,
+                "name": "Man",
+                "type": "M",
+                "has_timestamps": true
+            },
+            {
+                "uuid": null,
+                "name": "Woman",
+                "type": "F",
+                "has_timestamps": true
+            },
+            {
+                "uuid": null,
+                "name": "Rather not say",
+                "type": "O",
+                "has_timestamps": true
+            }
+        ],
+        "reminder_rules": [
+            {
+                "number_of_days_before": 7,
+                "active": 1,
+                "has_timestamps": true
+            },
+            {
+                "number_of_days_before": 30,
+                "active": 1,
+                "has_timestamps": true
+            }
+        ],
+        "relationship_type_groups": [
+            {
+                "name": "love",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "family",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "friend",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "work",
+                "delible": 0,
+                "has_timestamps": false
+            }
+        ],
+        "relationship_types": [
+            {
+                "name": "partner",
+                "name_reverse_relationship": "partner",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "spouse",
+                "name_reverse_relationship": "spouse",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "date",
+                "name_reverse_relationship": "date",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "lover",
+                "name_reverse_relationship": "lover",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "inlovewith",
+                "name_reverse_relationship": "lovedby",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "lovedby",
+                "name_reverse_relationship": "inlovewith",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "ex",
+                "name_reverse_relationship": "ex",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "parent",
+                "name_reverse_relationship": "child",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "child",
+                "name_reverse_relationship": "parent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "sibling",
+                "name_reverse_relationship": "sibling",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "grandparent",
+                "name_reverse_relationship": "grandchild",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "grandchild",
+                "name_reverse_relationship": "grandparent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "uncle",
+                "name_reverse_relationship": "nephew",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "nephew",
+                "name_reverse_relationship": "uncle",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "cousin",
+                "name_reverse_relationship": "cousin",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "godfather",
+                "name_reverse_relationship": "godson",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "godson",
+                "name_reverse_relationship": "godfather",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "friend",
+                "name_reverse_relationship": "friend",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "friend"
+            },
+            {
+                "name": "bestfriend",
+                "name_reverse_relationship": "bestfriend",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "friend"
+            },
+            {
+                "name": "colleague",
+                "name_reverse_relationship": "colleague",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "boss",
+                "name_reverse_relationship": "subordinate",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "subordinate",
+                "name_reverse_relationship": "boss",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "mentor",
+                "name_reverse_relationship": "protege",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "protege",
+                "name_reverse_relationship": "mentor",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "ex_husband",
+                "name_reverse_relationship": "ex_husband",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "stepparent",
+                "name_reverse_relationship": "stepchild",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "stepchild",
+                "name_reverse_relationship": "stepparent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            }
+        ],
+        "activity_type_categories": [
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "simple_activities",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "sport",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "food",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "cultural_activities",
+                "has_timestamps": false
+            }
+        ],
+        "activity_types": [
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "just_hung_out",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "watched_movie_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "talked_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "did_sport_activities_together",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "sport"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_at_his_place",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_bar",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "picnicked",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_restaurant",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_theater",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_concert",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_play",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_museum",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            }
+        ]
+    },
+    "fr": {
+        "genders": [
+            {
+                "uuid": null,
+                "name": "Homme",
+                "type": "M",
+                "has_timestamps": true
+            },
+            {
+                "uuid": null,
+                "name": "Femme",
+                "type": "F",
+                "has_timestamps": true
+            },
+            {
+                "uuid": null,
+                "name": "Aucun",
+                "type": "O",
+                "has_timestamps": true
+            }
+        ],
+        "reminder_rules": [
+            {
+                "number_of_days_before": 7,
+                "active": 1,
+                "has_timestamps": true
+            },
+            {
+                "number_of_days_before": 30,
+                "active": 1,
+                "has_timestamps": true
+            }
+        ],
+        "relationship_type_groups": [
+            {
+                "name": "love",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "family",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "friend",
+                "delible": 0,
+                "has_timestamps": false
+            },
+            {
+                "name": "work",
+                "delible": 0,
+                "has_timestamps": false
+            }
+        ],
+        "relationship_types": [
+            {
+                "name": "partner",
+                "name_reverse_relationship": "partner",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "spouse",
+                "name_reverse_relationship": "spouse",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "date",
+                "name_reverse_relationship": "date",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "lover",
+                "name_reverse_relationship": "lover",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "inlovewith",
+                "name_reverse_relationship": "lovedby",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "lovedby",
+                "name_reverse_relationship": "inlovewith",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "ex",
+                "name_reverse_relationship": "ex",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "parent",
+                "name_reverse_relationship": "child",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "child",
+                "name_reverse_relationship": "parent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "sibling",
+                "name_reverse_relationship": "sibling",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "grandparent",
+                "name_reverse_relationship": "grandchild",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "grandchild",
+                "name_reverse_relationship": "grandparent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "uncle",
+                "name_reverse_relationship": "nephew",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "nephew",
+                "name_reverse_relationship": "uncle",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "cousin",
+                "name_reverse_relationship": "cousin",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "godfather",
+                "name_reverse_relationship": "godson",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "godson",
+                "name_reverse_relationship": "godfather",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "friend",
+                "name_reverse_relationship": "friend",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "friend"
+            },
+            {
+                "name": "bestfriend",
+                "name_reverse_relationship": "bestfriend",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "friend"
+            },
+            {
+                "name": "colleague",
+                "name_reverse_relationship": "colleague",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "boss",
+                "name_reverse_relationship": "subordinate",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "subordinate",
+                "name_reverse_relationship": "boss",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "mentor",
+                "name_reverse_relationship": "protege",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "protege",
+                "name_reverse_relationship": "mentor",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "work"
+            },
+            {
+                "name": "ex_husband",
+                "name_reverse_relationship": "ex_husband",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "love"
+            },
+            {
+                "name": "stepparent",
+                "name_reverse_relationship": "stepchild",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            },
+            {
+                "name": "stepchild",
+                "name_reverse_relationship": "stepparent",
+                "delible": 0,
+                "has_timestamps": true,
+                "group": "family"
+            }
+        ],
+        "activity_type_categories": [
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "simple_activities",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "sport",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "food",
+                "has_timestamps": false
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "cultural_activities",
+                "has_timestamps": false
+            }
+        ],
+        "activity_types": [
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "just_hung_out",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "watched_movie_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "talked_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "simple_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "did_sport_activities_together",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "sport"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_at_his_place",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_bar",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_at_home",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "picnicked",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "ate_restaurant",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "food"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_theater",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_concert",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_play",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            },
+            {
+                "uuid": null,
+                "name": null,
+                "translation_key": "went_museum",
+                "location_type": null,
+                "has_timestamps": false,
+                "category": "cultural_activities"
+            }
+        ]
+    }
+}

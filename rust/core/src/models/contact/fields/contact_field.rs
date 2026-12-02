@@ -7,6 +7,7 @@ use laravel::time::Timestamp;
 use super::touch_contact;
 use crate::binding::RouteBinding;
 use crate::db::HasUuid;
+use crate::models::Account;
 use crate::models::{Contact, ContactFieldLabel, ContactFieldType};
 use crate::scoping::AccountScoped;
 
@@ -35,6 +36,9 @@ pub struct ContactField {
     /// The labels, through `contact_field_contact_field_label`.
     #[belongs_to_many]
     pub labels: BelongsToMany<ContactFieldLabel, ContactFieldContactFieldLabel>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 /// A `contact_field_contact_field_label` row. PHP reads no column of it, but attaching a label

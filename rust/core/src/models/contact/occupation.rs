@@ -2,6 +2,7 @@ use laravel::model::{BelongsTo, Column, model};
 use laravel::time::Timestamp;
 use laravel::time::civil::Date;
 
+use crate::models::Account;
 use crate::models::{Company, Contact};
 use crate::scoping::AccountScoped;
 
@@ -31,6 +32,9 @@ pub struct Occupation {
     pub contact: BelongsTo<Contact>,
     #[belongs_to]
     pub company: BelongsTo<Company>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl Occupation {

@@ -15,14 +15,42 @@
 //!
 //! A relation is declared only when the model on its other side is ported. The task that ports
 //! that model adds the relation.
+//!
+//! - [`account`]: [`Account`] and the `populate*` default data a new account gets, [`Company`]
+//!   and [`Place`].
+//! - [`contact`]: [`Contact`] and the models of its sheet.
+//! - [`instance`]: the instance-wide models ([`Instance`], [`AuditLog`], [`SpecialDate`],
+//!   [`Statistic`], the emotions) and the product [`changelog`](instance::changelog).
+//! - [`settings`]: [`Currency`] and [`Term`].
+//! - [`user`]: [`User`], [`Module`] and [`RecoveryCode`].
 
 pub mod account;
 pub mod contact;
+pub mod instance;
+pub mod settings;
+pub mod user;
+
+#[cfg(test)]
+mod account_user_tests;
 #[cfg(test)]
 mod tests;
 
-pub use self::account::{Company, Place};
+pub use self::account::{Account, Company, GENDER_TRANSLATION_KEYS, Place};
 pub use self::contact::{
     Address, AddressContactFieldLabel, Contact, ContactField, ContactFieldContactFieldLabel,
     ContactFieldLabel, ContactFieldType, ContactTag, Gender, Occupation, Tag,
 };
+pub use self::instance::{
+    AuditLog, Emotion, Instance, PrimaryEmotion, SecondaryEmotion, SpecialDate, Statistic,
+};
+pub use self::settings::{Currency, Term, TermUser};
+pub use self::user::{Module, NAMES_ORDER, RecoveryCode, User};
+
+use laravel::time::Timestamp;
+
+/// The current time to the whole second, as PHP writes `created_at` and `updated_at`, for rows
+/// written with `db::table` (model writes truncate by themselves).
+pub(crate) fn now() -> Timestamp {
+    Timestamp::from_second(laravel::now().timestamp().as_second())
+        .unwrap_or_else(|_| laravel::now().timestamp())
+}

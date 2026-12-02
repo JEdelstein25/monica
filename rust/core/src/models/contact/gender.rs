@@ -1,15 +1,13 @@
-use laravel::model::{Column, HasMany, model};
+use laravel::model::{BelongsTo, Column, HasMany, model};
 use laravel::time::Timestamp;
 
 use crate::binding::RouteBinding;
 use crate::db::HasUuid;
+use crate::models::Account;
 use crate::models::Contact;
 use crate::scoping::AccountScoped;
 
 /// PHP's `App\Models\Contact\Gender`: one of an account's genders.
-///
-/// Not yet ported: `account` (`Account`), and `isDefault()`, which reads the account's
-/// `default_gender_id`.
 #[model(table = "genders")]
 pub struct Gender {
     pub id: i64,
@@ -24,9 +22,30 @@ pub struct Gender {
     /// The contacts of this gender. Add `Contact::not_trashed()` as for every contact query.
     #[has_many]
     pub contacts: HasMany<Contact>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl Gender {
+    /// Whether this is the account's default gender (`accounts.default_gender_id`): PHP's
+    /// `isDefault()`. Uses the loaded `account` when there is one, else reads it.
+    ///
+    /// # Errors
+    ///
+    /// Fails when the account query fails or the account doesn't exist.
+    pub async fn is_default(&self) -> laravel::Result<bool> {
+        let default_gender_id = match self.account.try_loaded() {
+            Some(account) => account.default_gender_id,
+            None => {
+                Account::find_or_fail(self.account_id)
+                    .await?
+                    .default_gender_id
+            }
+        };
+        Ok(default_gender_id == Some(self.id))
+    }
+
     pub const MALE: &str = "M";
     pub const FEMALE: &str = "F";
     pub const OTHER: &str = "O";

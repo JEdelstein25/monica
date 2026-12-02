@@ -1,6 +1,7 @@
-use laravel::model::{Column, HasMany, model};
+use laravel::model::{BelongsTo, Column, HasMany, model};
 use laravel::time::Timestamp;
 
+use crate::models::Account;
 use crate::models::Occupation;
 use crate::scoping::AccountScoped;
 
@@ -20,6 +21,9 @@ pub struct Company {
     /// The jobs held at this company.
     #[has_many]
     pub occupations: HasMany<Occupation>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 impl AccountScoped for Company {

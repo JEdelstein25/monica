@@ -1,9 +1,10 @@
 use laravel::db::{self, col};
-use laravel::model::{BelongsToMany, Column, join_row, model};
+use laravel::model::{BelongsTo, BelongsToMany, Column, join_row, model};
 use laravel::time::Timestamp;
 use serde::Serialize;
 
 use crate::helpers::collection::sort_by_collator;
+use crate::models::Account;
 use crate::models::Contact;
 use crate::scoping::AccountScoped;
 
@@ -24,6 +25,9 @@ pub struct Tag {
     /// every contact query.
     #[belongs_to_many]
     pub contacts: BelongsToMany<Contact, ContactTag>,
+
+    #[belongs_to]
+    pub account: BelongsTo<Account>,
 }
 
 /// A `contact_tag` row: PHP's `withPivot('account_id')->withTimestamps()`. Attaching a tag
