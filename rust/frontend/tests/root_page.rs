@@ -33,6 +33,10 @@ fn app_as(user: Option<SharedUser>) -> Application {
 }
 
 fn user(locale: &str, timezone: Option<&str>) -> SharedUser {
+    user_with_name_order(locale, timezone, "firstname_lastname")
+}
+
+fn user_with_name_order(locale: &str, timezone: Option<&str>, name_order: &str) -> SharedUser {
     SharedUser {
         id: 42,
         account_id: 7,
@@ -40,6 +44,7 @@ fn user(locale: &str, timezone: Option<&str>) -> SharedUser {
         locale: locale.to_owned(),
         timezone: timezone.map(str::to_owned),
         profile_active_tab: "notes".to_owned(),
+        name_order: name_order.to_owned(),
     }
 }
 
@@ -72,12 +77,15 @@ async fn the_root_page_shares_the_signed_in_users_props(app: Application) {
                     .equals("name", "Layla Haddad")
                     .equals("timezone", "Asia/Riyadh")
                     .equals("profile_active_tab", "notes")
+                    .equals("form_name_order", "firstname")
             })
         })
         .equals("locale", "ar_SA")
         .equals("htmldir", "rtl")
         .equals("env", "testing")
         .has("version")
+        .equals("support_email_address", "support@monicahq.com")
+        .equals("new_version", serde_json::Value::Null)
         .scope("flash", |flash| flash.has("success").has("status"))
         .has("errors");
 }
@@ -119,4 +127,50 @@ fn html_dir_matches_locale_helper() {
     ] {
         assert_eq!(monica_frontend::html_dir(locale), dir, "{locale}");
     }
+}
+
+/// An Arabic user who writes the last name first, like `lastname_firstname` in Monica 4.x.
+fn arabic_lastname_first_user() -> Application {
+    app_as(Some(user_with_name_order(
+        "ar",
+        None,
+        "nickname_lastname_firstname",
+    )))
+}
+
+#[laravel::test(app = english_user)]
+async fn the_stub_page_renders_for_an_english_user(app: Application) {
+    let response = app.get("/shell/stub").await;
+    assert!(response.text().contains(r#"<html lang="en" dir="ltr">"#));
+    response
+        .assert_inertia()
+        .component("Shell/Stub")
+        .equals("locale", "en")
+        .equals("auth.user.form_name_order", "firstname");
+}
+
+#[laravel::test(app = arabic_lastname_first_user)]
+async fn the_stub_page_is_right_to_left_for_an_arabic_user(app: Application) {
+    let response = app.get("/shell/stub").await;
+    assert!(response.text().contains(r#"<html lang="ar" dir="rtl">"#));
+    response
+        .assert_inertia()
+        .component("Shell/Stub")
+        .equals("htmldir", "rtl")
+        .equals("auth.user.form_name_order", "lastname");
+}
+
+#[laravel::test(app = english_user)]
+async fn a_success_flash_shows_on_the_page_after_the_redirect_only(app: Application) {
+    let flashed = app.get("/shell/stub/flash").follow_redirects().await;
+    flashed.assert_inertia().component("Shell/Stub").equals(
+        "flash.success",
+        "This message was flashed before the redirect.",
+    );
+
+    app.get("/shell/stub")
+        .with_cookies_from(&flashed)
+        .await
+        .assert_inertia()
+        .equals("flash.success", serde_json::Value::Null);
 }

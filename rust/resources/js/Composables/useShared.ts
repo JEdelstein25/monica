@@ -7,6 +7,16 @@ export interface SharedUser {
   name: string
   timezone: string | null
   profile_active_tab: string
+  /** FormHelper::getNameOrderForForms: the name the contact forms ask for first. */
+  form_name_order: 'firstname' | 'lastname'
+}
+
+/** The newer release the footer offers (Monica 4.x's partials/check). */
+export interface NewVersion {
+  latest_version: string
+  releases_behind: number
+  /** HTML, from the `instances` row the version check writes. */
+  release_notes: string
 }
 
 /** The props monica-frontend's HandleInertiaRequests shares with every page. */
@@ -16,6 +26,8 @@ export interface SharedProps {
   htmldir: 'ltr' | 'rtl'
   env: string
   version: string
+  support_email_address: string
+  new_version: NewVersion | null
   flash: { success: string | null; status: string | null }
 }
 
@@ -42,6 +54,8 @@ export function useShared() {
     profileDefaultView: computed(() => page.props.auth.user?.profile_active_tab ?? null),
     env: computed(() => page.props.env),
     version: computed(() => page.props.version),
+    supportEmailAddress: computed(() => page.props.support_email_address),
+    newVersion: computed(() => page.props.new_version),
     flash: computed(() => page.props.flash),
     errors: computed(() => page.props.errors),
   }

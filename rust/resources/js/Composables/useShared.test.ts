@@ -18,11 +18,13 @@ function render(props: SharedProps) {
 }
 
 const shared: SharedProps = {
-  auth: { user: { id: 7, name: 'Layla', timezone: 'Asia/Riyadh', profile_active_tab: 'notes' }, account_id: 3 },
+  auth: { user: { id: 7, name: 'Layla', timezone: 'Asia/Riyadh', profile_active_tab: 'notes', form_name_order: 'firstname' }, account_id: 3 },
   locale: 'ar',
   htmldir: 'rtl',
   env: 'testing',
   version: '4.1.2',
+  support_email_address: 'support@monicahq.com',
+  new_version: null,
   flash: { success: null, status: null },
 }
 
