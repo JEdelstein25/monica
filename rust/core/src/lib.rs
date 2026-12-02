@@ -1,5 +1,6 @@
 //! Shared code for every Monica section, and the `core` section itself.
 //!
+//! - [`helpers`]: ports of PHP's `app/Helpers` (dates, timezones, collation, locale).
 //! - [`db`]: the MySQL connection from Monica's `DB_*` variables, soft deletes, pruning, lazily
 //!   written uuids, and the conventions for eager loads.
 //! - [`mail`]: the SMTP mail transport.
@@ -7,6 +8,7 @@
 //! - [`schedule`]: scheduled entries and the gate they pass through.
 
 pub mod db;
+pub mod helpers;
 pub mod mail;
 pub mod schedule;
 pub mod schema;

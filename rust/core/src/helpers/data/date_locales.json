@@ -1,0 +1,6996 @@
+{
+    "ar": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "أحد",
+                    "اثنين",
+                    "ثلاثاء",
+                    "أربعاء",
+                    "خميس",
+                    "جمعة",
+                    "سبت"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "يناير",
+                    "فبراير",
+                    "مارس",
+                    "أبريل",
+                    "مايو",
+                    "يونيو",
+                    "يوليو",
+                    "أغسطس",
+                    "سبتمبر",
+                    "أكتوبر",
+                    "نوفمبر",
+                    "ديسمبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "ص"
+                    ],
+                    [
+                        720,
+                        "م"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "يناير",
+            "فبراير",
+            "مارس",
+            "أبريل",
+            "مايو",
+            "يونيو",
+            "يوليو",
+            "أغسطس",
+            "سبتمبر",
+            "أكتوبر",
+            "نوفمبر",
+            "ديسمبر"
+        ]
+    },
+    "cs": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "led",
+                    "úno",
+                    "bře",
+                    "dub",
+                    "kvě",
+                    "čvn",
+                    "čvc",
+                    "srp",
+                    "zář",
+                    "říj",
+                    "lis",
+                    "pro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "led",
+                    "úno",
+                    "bře",
+                    "dub",
+                    "kvě",
+                    "čvn",
+                    "čvc",
+                    "srp",
+                    "zář",
+                    "říj",
+                    "lis",
+                    "pro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "led",
+                    "úno",
+                    "bře",
+                    "dub",
+                    "kvě",
+                    "čvn",
+                    "čvc",
+                    "srp",
+                    "zář",
+                    "říj",
+                    "lis",
+                    "pro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "led",
+                    "úno",
+                    "bře",
+                    "dub",
+                    "kvě",
+                    "čvn",
+                    "čvc",
+                    "srp",
+                    "zář",
+                    "říj",
+                    "lis",
+                    "pro"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "led",
+                    "úno",
+                    "bře",
+                    "dub",
+                    "kvě",
+                    "čvn",
+                    "čvc",
+                    "srp",
+                    "zář",
+                    "říj",
+                    "lis",
+                    "pro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "ned",
+                    "pon",
+                    "úte",
+                    "stř",
+                    "čtv",
+                    "pát",
+                    "sob"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "ledna",
+                    "února",
+                    "března",
+                    "dubna",
+                    "května",
+                    "června",
+                    "července",
+                    "srpna",
+                    "září",
+                    "října",
+                    "listopadu",
+                    "prosince"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "ledna",
+                    "února",
+                    "března",
+                    "dubna",
+                    "května",
+                    "června",
+                    "července",
+                    "srpna",
+                    "září",
+                    "října",
+                    "listopadu",
+                    "prosince"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "ledna",
+                    "února",
+                    "března",
+                    "dubna",
+                    "května",
+                    "června",
+                    "července",
+                    "srpna",
+                    "září",
+                    "října",
+                    "listopadu",
+                    "prosince"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "dopoledne"
+                    ],
+                    [
+                        720,
+                        "odpoledne"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Ledna",
+            "Února",
+            "Března",
+            "Dubna",
+            "Května",
+            "Června",
+            "Července",
+            "Srpna",
+            "Září",
+            "Října",
+            "Listopadu",
+            "Prosince"
+        ]
+    },
+    "da": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mar.",
+                    "apr.",
+                    "maj.",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mar.",
+                    "apr.",
+                    "maj.",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mar.",
+                    "apr.",
+                    "maj.",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mar.",
+                    "apr.",
+                    "maj.",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mar.",
+                    "apr.",
+                    "maj.",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "søn.",
+                    "man.",
+                    "tir.",
+                    "ons.",
+                    "tor.",
+                    "fre.",
+                    "lør."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "marts",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "marts",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "marts",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Januar",
+            "Februar",
+            "Marts",
+            "April",
+            "Maj",
+            "Juni",
+            "Juli",
+            "August",
+            "September",
+            "Oktober",
+            "November",
+            "December"
+        ]
+    },
+    "de": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mär",
+                    "Apr",
+                    "Mai",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mär",
+                    "Apr",
+                    "Mai",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mär",
+                    "Apr",
+                    "Mai",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Dez"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mär",
+                    "Apr",
+                    "Mai",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Dez"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mär",
+                    "Apr",
+                    "Mai",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "So.",
+                    "Mo.",
+                    "Di.",
+                    "Mi.",
+                    "Do.",
+                    "Fr.",
+                    "Sa."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": ". "
+            },
+            {
+                "month": [
+                    "Januar",
+                    "Februar",
+                    "März",
+                    "April",
+                    "Mai",
+                    "Juni",
+                    "Juli",
+                    "August",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Dezember"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "Januar",
+                    "Februar",
+                    "März",
+                    "April",
+                    "Mai",
+                    "Juni",
+                    "Juli",
+                    "August",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Dezember"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "Januar",
+                    "Februar",
+                    "März",
+                    "April",
+                    "Mai",
+                    "Juni",
+                    "Juli",
+                    "August",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Dezember"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Januar",
+            "Februar",
+            "März",
+            "April",
+            "Mai",
+            "Juni",
+            "Juli",
+            "August",
+            "September",
+            "Oktober",
+            "November",
+            "Dezember"
+        ]
+    },
+    "el": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "Ιαν",
+                    "Φεβ",
+                    "Μαρ",
+                    "Απρ",
+                    "Μαϊ",
+                    "Ιουν",
+                    "Ιουλ",
+                    "Αυγ",
+                    "Σεπ",
+                    "Οκτ",
+                    "Νοε",
+                    "Δεκ"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "Ιαν",
+                    "Φεβ",
+                    "Μαρ",
+                    "Απρ",
+                    "Μαϊ",
+                    "Ιουν",
+                    "Ιουλ",
+                    "Αυγ",
+                    "Σεπ",
+                    "Οκτ",
+                    "Νοε",
+                    "Δεκ"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "Ιαν",
+                    "Φεβ",
+                    "Μαρ",
+                    "Απρ",
+                    "Μαϊ",
+                    "Ιουν",
+                    "Ιουλ",
+                    "Αυγ",
+                    "Σεπ",
+                    "Οκτ",
+                    "Νοε",
+                    "Δεκ"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Ιαν",
+                    "Φεβ",
+                    "Μαρ",
+                    "Απρ",
+                    "Μαϊ",
+                    "Ιουν",
+                    "Ιουλ",
+                    "Αυγ",
+                    "Σεπ",
+                    "Οκτ",
+                    "Νοε",
+                    "Δεκ"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Ιαν",
+                    "Φεβ",
+                    "Μαρ",
+                    "Απρ",
+                    "Μαϊ",
+                    "Ιουν",
+                    "Ιουλ",
+                    "Αυγ",
+                    "Σεπ",
+                    "Οκτ",
+                    "Νοε",
+                    "Δεκ"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "Κυρ",
+                    "Δευ",
+                    "Τρι",
+                    "Τετ",
+                    "Πεμ",
+                    "Παρ",
+                    "Σαβ"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "Ιανουάριος",
+                    "Φεβρουάριος",
+                    "Μάρτιος",
+                    "Απρίλιος",
+                    "Μάιος",
+                    "Ιούνιος",
+                    "Ιούλιος",
+                    "Αύγουστος",
+                    "Σεπτέμβριος",
+                    "Οκτώβριος",
+                    "Νοέμβριος",
+                    "Δεκέμβριος"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "Ιανουάριος",
+                    "Φεβρουάριος",
+                    "Μάρτιος",
+                    "Απρίλιος",
+                    "Μάιος",
+                    "Ιούνιος",
+                    "Ιούλιος",
+                    "Αύγουστος",
+                    "Σεπτέμβριος",
+                    "Οκτώβριος",
+                    "Νοέμβριος",
+                    "Δεκέμβριος"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "Ιανουάριος",
+                    "Φεβρουάριος",
+                    "Μάρτιος",
+                    "Απρίλιος",
+                    "Μάιος",
+                    "Ιούνιος",
+                    "Ιούλιος",
+                    "Αύγουστος",
+                    "Σεπτέμβριος",
+                    "Οκτώβριος",
+                    "Νοέμβριος",
+                    "Δεκέμβριος"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "ΠΜ"
+                    ],
+                    [
+                        720,
+                        "ΜΜ"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Ιανουάριος",
+            "Φεβρουάριος",
+            "Μάρτιος",
+            "Απρίλιος",
+            "Μάιος",
+            "Ιούνιος",
+            "Ιούλιος",
+            "Αύγουστος",
+            "Σεπτέμβριος",
+            "Οκτώβριος",
+            "Νοέμβριος",
+            "Δεκέμβριος"
+        ]
+    },
+    "en": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "Sun",
+                    "Mon",
+                    "Tue",
+                    "Wed",
+                    "Thu",
+                    "Fri",
+                    "Sat"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "AM"
+                    ],
+                    [
+                        720,
+                        "PM"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ]
+    },
+    "en-GB": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "May",
+                    "Jun",
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "Sun",
+                    "Mon",
+                    "Tue",
+                    "Wed",
+                    "Thu",
+                    "Fri",
+                    "Sat"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "January",
+                    "February",
+                    "March",
+                    "April",
+                    "May",
+                    "June",
+                    "July",
+                    "August",
+                    "September",
+                    "October",
+                    "November",
+                    "December"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "AM"
+                    ],
+                    [
+                        720,
+                        "PM"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ]
+    },
+    "es": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "ene.",
+                    "feb.",
+                    "mar.",
+                    "abr.",
+                    "may.",
+                    "jun.",
+                    "jul.",
+                    "ago.",
+                    "sep.",
+                    "oct.",
+                    "nov.",
+                    "dic."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "j"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "ene.",
+                    "feb.",
+                    "mar.",
+                    "abr.",
+                    "may.",
+                    "jun.",
+                    "jul.",
+                    "ago.",
+                    "sep.",
+                    "oct.",
+                    "nov.",
+                    "dic."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "j"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "ene.",
+                    "feb.",
+                    "mar.",
+                    "abr.",
+                    "may.",
+                    "jun.",
+                    "jul.",
+                    "ago.",
+                    "sep.",
+                    "oct.",
+                    "nov.",
+                    "dic."
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "ene.",
+                    "feb.",
+                    "mar.",
+                    "abr.",
+                    "may.",
+                    "jun.",
+                    "jul.",
+                    "ago.",
+                    "sep.",
+                    "oct.",
+                    "nov.",
+                    "dic."
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "ene.",
+                    "feb.",
+                    "mar.",
+                    "abr.",
+                    "may.",
+                    "jun.",
+                    "jul.",
+                    "ago.",
+                    "sep.",
+                    "oct.",
+                    "nov.",
+                    "dic."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "dom.",
+                    "lun.",
+                    "mar.",
+                    "mié.",
+                    "jue.",
+                    "vie.",
+                    "sáb."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "enero",
+                    "febrero",
+                    "marzo",
+                    "abril",
+                    "mayo",
+                    "junio",
+                    "julio",
+                    "agosto",
+                    "septiembre",
+                    "octubre",
+                    "noviembre",
+                    "diciembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "enero",
+                    "febrero",
+                    "marzo",
+                    "abril",
+                    "mayo",
+                    "junio",
+                    "julio",
+                    "agosto",
+                    "septiembre",
+                    "octubre",
+                    "noviembre",
+                    "diciembre"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "enero",
+                    "febrero",
+                    "marzo",
+                    "abril",
+                    "mayo",
+                    "junio",
+                    "julio",
+                    "agosto",
+                    "septiembre",
+                    "octubre",
+                    "noviembre",
+                    "diciembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "a. m."
+                    ],
+                    [
+                        720,
+                        "p. m."
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Enero",
+            "Febrero",
+            "Marzo",
+            "Abril",
+            "Mayo",
+            "Junio",
+            "Julio",
+            "Agosto",
+            "Septiembre",
+            "Octubre",
+            "Noviembre",
+            "Diciembre"
+        ]
+    },
+    "fa": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "یکشنبه",
+                    "دوشنبه",
+                    "سه‌شنبه",
+                    "چهارشنبه",
+                    "پنجشنبه",
+                    "جمعه",
+                    "شنبه"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "ژانویه",
+                    "فوریه",
+                    "مارس",
+                    "آوریل",
+                    "مه",
+                    "ژوئن",
+                    "ژوئیه",
+                    "اوت",
+                    "سپتامبر",
+                    "اکتبر",
+                    "نوامبر",
+                    "دسامبر"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "قبل از ظهر"
+                    ],
+                    [
+                        720,
+                        "بعد از ظهر"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "ژانویه",
+            "فوریه",
+            "مارس",
+            "آوریل",
+            "مه",
+            "ژوئن",
+            "ژوئیه",
+            "اوت",
+            "سپتامبر",
+            "اکتبر",
+            "نوامبر",
+            "دسامبر"
+        ]
+    },
+    "fi": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "tammi",
+                    "helmi",
+                    "maalis",
+                    "huhti",
+                    "touko",
+                    "kesä",
+                    "heinä",
+                    "elo",
+                    "syys",
+                    "loka",
+                    "marras",
+                    "joulu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "tammi",
+                    "helmi",
+                    "maalis",
+                    "huhti",
+                    "touko",
+                    "kesä",
+                    "heinä",
+                    "elo",
+                    "syys",
+                    "loka",
+                    "marras",
+                    "joulu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "tammi",
+                    "helmi",
+                    "maalis",
+                    "huhti",
+                    "touko",
+                    "kesä",
+                    "heinä",
+                    "elo",
+                    "syys",
+                    "loka",
+                    "marras",
+                    "joulu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "tammi",
+                    "helmi",
+                    "maalis",
+                    "huhti",
+                    "touko",
+                    "kesä",
+                    "heinä",
+                    "elo",
+                    "syys",
+                    "loka",
+                    "marras",
+                    "joulu"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "tammi",
+                    "helmi",
+                    "maalis",
+                    "huhti",
+                    "touko",
+                    "kesä",
+                    "heinä",
+                    "elo",
+                    "syys",
+                    "loka",
+                    "marras",
+                    "joulu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "su",
+                    "ma",
+                    "ti",
+                    "ke",
+                    "to",
+                    "pe",
+                    "la"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "tammikuu",
+                    "helmikuu",
+                    "maaliskuu",
+                    "huhtikuu",
+                    "toukokuu",
+                    "kesäkuu",
+                    "heinäkuu",
+                    "elokuu",
+                    "syyskuu",
+                    "lokakuu",
+                    "marraskuu",
+                    "joulukuu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "tammikuu",
+                    "helmikuu",
+                    "maaliskuu",
+                    "huhtikuu",
+                    "toukokuu",
+                    "kesäkuu",
+                    "heinäkuu",
+                    "elokuu",
+                    "syyskuu",
+                    "lokakuu",
+                    "marraskuu",
+                    "joulukuu"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "tammikuu",
+                    "helmikuu",
+                    "maaliskuu",
+                    "huhtikuu",
+                    "toukokuu",
+                    "kesäkuu",
+                    "heinäkuu",
+                    "elokuu",
+                    "syyskuu",
+                    "lokakuu",
+                    "marraskuu",
+                    "joulukuu"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "aamupäivä"
+                    ],
+                    [
+                        720,
+                        "iltapäivä"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Tammikuu",
+            "Helmikuu",
+            "Maaliskuu",
+            "Huhtikuu",
+            "Toukokuu",
+            "Kesäkuu",
+            "Heinäkuu",
+            "Elokuu",
+            "Syyskuu",
+            "Lokakuu",
+            "Marraskuu",
+            "Joulukuu"
+        ]
+    },
+    "fr": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "janv.",
+                    "févr.",
+                    "mars",
+                    "avr.",
+                    "mai",
+                    "juin",
+                    "juil.",
+                    "août",
+                    "sept.",
+                    "oct.",
+                    "nov.",
+                    "déc."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "janv.",
+                    "févr.",
+                    "mars",
+                    "avr.",
+                    "mai",
+                    "juin",
+                    "juil.",
+                    "août",
+                    "sept.",
+                    "oct.",
+                    "nov.",
+                    "déc."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "janv.",
+                    "févr.",
+                    "mars",
+                    "avr.",
+                    "mai",
+                    "juin",
+                    "juil.",
+                    "août",
+                    "sept.",
+                    "oct.",
+                    "nov.",
+                    "déc."
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "janv.",
+                    "févr.",
+                    "mars",
+                    "avr.",
+                    "mai",
+                    "juin",
+                    "juil.",
+                    "août",
+                    "sept.",
+                    "oct.",
+                    "nov.",
+                    "déc."
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "janv.",
+                    "févr.",
+                    "mars",
+                    "avr.",
+                    "mai",
+                    "juin",
+                    "juil.",
+                    "août",
+                    "sept.",
+                    "oct.",
+                    "nov.",
+                    "déc."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "dim.",
+                    "lun.",
+                    "mar.",
+                    "mer.",
+                    "jeu.",
+                    "ven.",
+                    "sam."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "janvier",
+                    "février",
+                    "mars",
+                    "avril",
+                    "mai",
+                    "juin",
+                    "juillet",
+                    "août",
+                    "septembre",
+                    "octobre",
+                    "novembre",
+                    "décembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "janvier",
+                    "février",
+                    "mars",
+                    "avril",
+                    "mai",
+                    "juin",
+                    "juillet",
+                    "août",
+                    "septembre",
+                    "octobre",
+                    "novembre",
+                    "décembre"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "janvier",
+                    "février",
+                    "mars",
+                    "avril",
+                    "mai",
+                    "juin",
+                    "juillet",
+                    "août",
+                    "septembre",
+                    "octobre",
+                    "novembre",
+                    "décembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Janvier",
+            "Février",
+            "Mars",
+            "Avril",
+            "Mai",
+            "Juin",
+            "Juillet",
+            "Août",
+            "Septembre",
+            "Octobre",
+            "Novembre",
+            "Décembre"
+        ]
+    },
+    "he": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " ב"
+            },
+            {
+                "month": [
+                    "ינו׳",
+                    "פבר׳",
+                    "מרץ",
+                    "אפר׳",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוג׳",
+                    "ספט׳",
+                    "אוק׳",
+                    "נוב׳",
+                    "דצמ׳"
+                ]
+            },
+            {
+                "lit": ",‏ "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " ב"
+            },
+            {
+                "month": [
+                    "ינו׳",
+                    "פבר׳",
+                    "מרץ",
+                    "אפר׳",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוג׳",
+                    "ספט׳",
+                    "אוק׳",
+                    "נוב׳",
+                    "דצמ׳"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " ב"
+            },
+            {
+                "month": [
+                    "ינו׳",
+                    "פבר׳",
+                    "מרץ",
+                    "אפר׳",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוג׳",
+                    "ספט׳",
+                    "אוק׳",
+                    "נוב׳",
+                    "דצמ׳"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "ינו׳",
+                    "פבר׳",
+                    "מרץ",
+                    "אפר׳",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוג׳",
+                    "ספט׳",
+                    "אוק׳",
+                    "נוב׳",
+                    "דצמ׳"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "ינו׳",
+                    "פבר׳",
+                    "מרץ",
+                    "אפר׳",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוג׳",
+                    "ספט׳",
+                    "אוק׳",
+                    "נוב׳",
+                    "דצמ׳"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "א׳",
+                    "ב׳",
+                    "ג׳",
+                    "ד׳",
+                    "ה׳",
+                    "ו׳",
+                    "ש׳"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " ב"
+            },
+            {
+                "month": [
+                    "ינואר",
+                    "פברואר",
+                    "מרץ",
+                    "אפריל",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוגוסט",
+                    "ספטמבר",
+                    "אוקטובר",
+                    "נובמבר",
+                    "דצמבר"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "ינואר",
+                    "פברואר",
+                    "מרץ",
+                    "אפריל",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוגוסט",
+                    "ספטמבר",
+                    "אוקטובר",
+                    "נובמבר",
+                    "דצמבר"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "ינואר",
+                    "פברואר",
+                    "מרץ",
+                    "אפריל",
+                    "מאי",
+                    "יוני",
+                    "יולי",
+                    "אוגוסט",
+                    "ספטמבר",
+                    "אוקטובר",
+                    "נובמבר",
+                    "דצמבר"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "ינואר",
+            "פברואר",
+            "מרץ",
+            "אפריל",
+            "מאי",
+            "יוני",
+            "יולי",
+            "אוגוסט",
+            "ספטמבר",
+            "אוקטובר",
+            "נובמבר",
+            "דצמבר"
+        ]
+    },
+    "hr": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "sij.",
+                    "velj.",
+                    "ožu.",
+                    "tra.",
+                    "svi.",
+                    "lip.",
+                    "srp.",
+                    "kol.",
+                    "ruj.",
+                    "lis.",
+                    "stu.",
+                    "pro."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "sij.",
+                    "velj.",
+                    "ožu.",
+                    "tra.",
+                    "svi.",
+                    "lip.",
+                    "srp.",
+                    "kol.",
+                    "ruj.",
+                    "lis.",
+                    "stu.",
+                    "pro."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "sij.",
+                    "velj.",
+                    "ožu.",
+                    "tra.",
+                    "svi.",
+                    "lip.",
+                    "srp.",
+                    "kol.",
+                    "ruj.",
+                    "lis.",
+                    "stu.",
+                    "pro."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "sij.",
+                    "velj.",
+                    "ožu.",
+                    "tra.",
+                    "svi.",
+                    "lip.",
+                    "srp.",
+                    "kol.",
+                    "ruj.",
+                    "lis.",
+                    "stu.",
+                    "pro."
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "sij.",
+                    "velj.",
+                    "ožu.",
+                    "tra.",
+                    "svi.",
+                    "lip.",
+                    "srp.",
+                    "kol.",
+                    "ruj.",
+                    "lis.",
+                    "stu.",
+                    "pro."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "ned.",
+                    "pon.",
+                    "uto.",
+                    "sri.",
+                    "čet.",
+                    "pet.",
+                    "sub."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "siječanj",
+                    "veljača",
+                    "ožujak",
+                    "travanj",
+                    "svibanj",
+                    "lipanj",
+                    "srpanj",
+                    "kolovoz",
+                    "rujan",
+                    "listopad",
+                    "studeni",
+                    "prosinac"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "siječanj",
+                    "veljača",
+                    "ožujak",
+                    "travanj",
+                    "svibanj",
+                    "lipanj",
+                    "srpanj",
+                    "kolovoz",
+                    "rujan",
+                    "listopad",
+                    "studeni",
+                    "prosinac"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "siječanj",
+                    "veljača",
+                    "ožujak",
+                    "travanj",
+                    "svibanj",
+                    "lipanj",
+                    "srpanj",
+                    "kolovoz",
+                    "rujan",
+                    "listopad",
+                    "studeni",
+                    "prosinac"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "AM"
+                    ],
+                    [
+                        720,
+                        "PM"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Siječanj",
+            "Veljača",
+            "Ožujak",
+            "Travanj",
+            "Svibanj",
+            "Lipanj",
+            "Srpanj",
+            "Kolovoz",
+            "Rujan",
+            "Listopad",
+            "Studeni",
+            "Prosinac"
+        ]
+    },
+    "id": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "Mei",
+                    "Jun",
+                    "Jul",
+                    "Agt",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Des"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "Mei",
+                    "Jun",
+                    "Jul",
+                    "Agt",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Des"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "Mei",
+                    "Jun",
+                    "Jul",
+                    "Agt",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Des"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "Mei",
+                    "Jun",
+                    "Jul",
+                    "Agt",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Des"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Jan",
+                    "Feb",
+                    "Mar",
+                    "Apr",
+                    "Mei",
+                    "Jun",
+                    "Jul",
+                    "Agt",
+                    "Sep",
+                    "Okt",
+                    "Nov",
+                    "Des"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "Min",
+                    "Sen",
+                    "Sel",
+                    "Rab",
+                    "Kam",
+                    "Jum",
+                    "Sab"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Januari",
+                    "Februari",
+                    "Maret",
+                    "April",
+                    "Mei",
+                    "Juni",
+                    "Juli",
+                    "Agustus",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Desember"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "Januari",
+                    "Februari",
+                    "Maret",
+                    "April",
+                    "Mei",
+                    "Juni",
+                    "Juli",
+                    "Agustus",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Desember"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "Januari",
+                    "Februari",
+                    "Maret",
+                    "April",
+                    "Mei",
+                    "Juni",
+                    "Juli",
+                    "Agustus",
+                    "September",
+                    "Oktober",
+                    "November",
+                    "Desember"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "pagi"
+                    ],
+                    [
+                        660,
+                        "siang"
+                    ],
+                    [
+                        900,
+                        "sore"
+                    ],
+                    [
+                        1140,
+                        "malam"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Januari",
+            "Februari",
+            "Maret",
+            "April",
+            "Mei",
+            "Juni",
+            "Juli",
+            "Agustus",
+            "September",
+            "Oktober",
+            "November",
+            "Desember"
+        ]
+    },
+    "it": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "gen",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "mag",
+                    "giu",
+                    "lug",
+                    "ago",
+                    "set",
+                    "ott",
+                    "nov",
+                    "dic"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "gen",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "mag",
+                    "giu",
+                    "lug",
+                    "ago",
+                    "set",
+                    "ott",
+                    "nov",
+                    "dic"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "gen",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "mag",
+                    "giu",
+                    "lug",
+                    "ago",
+                    "set",
+                    "ott",
+                    "nov",
+                    "dic"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "gen",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "mag",
+                    "giu",
+                    "lug",
+                    "ago",
+                    "set",
+                    "ott",
+                    "nov",
+                    "dic"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "gen",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "mag",
+                    "giu",
+                    "lug",
+                    "ago",
+                    "set",
+                    "ott",
+                    "nov",
+                    "dic"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "dom",
+                    "lun",
+                    "mar",
+                    "mer",
+                    "gio",
+                    "ven",
+                    "sab"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "gennaio",
+                    "febbraio",
+                    "marzo",
+                    "aprile",
+                    "maggio",
+                    "giugno",
+                    "luglio",
+                    "agosto",
+                    "settembre",
+                    "ottobre",
+                    "novembre",
+                    "dicembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "gennaio",
+                    "febbraio",
+                    "marzo",
+                    "aprile",
+                    "maggio",
+                    "giugno",
+                    "luglio",
+                    "agosto",
+                    "settembre",
+                    "ottobre",
+                    "novembre",
+                    "dicembre"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "gennaio",
+                    "febbraio",
+                    "marzo",
+                    "aprile",
+                    "maggio",
+                    "giugno",
+                    "luglio",
+                    "agosto",
+                    "settembre",
+                    "ottobre",
+                    "novembre",
+                    "dicembre"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "AM"
+                    ],
+                    [
+                        720,
+                        "PM"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Gennaio",
+            "Febbraio",
+            "Marzo",
+            "Aprile",
+            "Maggio",
+            "Giugno",
+            "Luglio",
+            "Agosto",
+            "Settembre",
+            "Ottobre",
+            "Novembre",
+            "Dicembre"
+        ]
+    },
+    "ja": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "日",
+                    "月",
+                    "火",
+                    "水",
+                    "木",
+                    "金",
+                    "土"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "午前"
+                    ],
+                    [
+                        720,
+                        "午後"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "1月",
+            "2月",
+            "3月",
+            "4月",
+            "5月",
+            "6月",
+            "7月",
+            "8月",
+            "9月",
+            "10月",
+            "11月",
+            "12月"
+        ]
+    },
+    "nl": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "zo.",
+                    "ma.",
+                    "di.",
+                    "wo.",
+                    "do.",
+                    "vr.",
+                    "za."
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan.",
+                    "feb.",
+                    "mrt.",
+                    "apr.",
+                    "mei",
+                    "jun.",
+                    "jul.",
+                    "aug.",
+                    "sep.",
+                    "okt.",
+                    "nov.",
+                    "dec."
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "januari",
+                    "februari",
+                    "maart",
+                    "april",
+                    "mei",
+                    "juni",
+                    "juli",
+                    "augustus",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "januari",
+                    "februari",
+                    "maart",
+                    "april",
+                    "mei",
+                    "juni",
+                    "juli",
+                    "augustus",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Januari",
+            "Februari",
+            "Maart",
+            "April",
+            "Mei",
+            "Juni",
+            "Juli",
+            "Augustus",
+            "September",
+            "Oktober",
+            "November",
+            "December"
+        ]
+    },
+    "no": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "m"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "m"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "m"
+            }
+        ],
+        "short_month": [
+            {
+                "num": "m"
+            }
+        ],
+        "short_month_year": [
+            {
+                "num": "m"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "søn",
+                    "man",
+                    "tir",
+                    "ons",
+                    "tor",
+                    "fre",
+                    "lør"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "mars",
+                    "april",
+                    "mai",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "desember"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "mars",
+                    "april",
+                    "mai",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "desember"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "januar",
+                    "februar",
+                    "mars",
+                    "april",
+                    "mai",
+                    "juni",
+                    "juli",
+                    "august",
+                    "september",
+                    "oktober",
+                    "november",
+                    "desember"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "a.m."
+                    ],
+                    [
+                        720,
+                        "p.m."
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Januar",
+            "Februar",
+            "Mars",
+            "April",
+            "Mai",
+            "Juni",
+            "Juli",
+            "August",
+            "September",
+            "Oktober",
+            "November",
+            "Desember"
+        ]
+    },
+    "pt": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "dom",
+                    "seg",
+                    "ter",
+                    "qua",
+                    "qui",
+                    "sex",
+                    "sáb"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "janeiro",
+                    "fevereiro",
+                    "março",
+                    "abril",
+                    "maio",
+                    "junho",
+                    "julho",
+                    "agosto",
+                    "setembro",
+                    "outubro",
+                    "novembro",
+                    "dezembro"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "janeiro",
+                    "fevereiro",
+                    "março",
+                    "abril",
+                    "maio",
+                    "junho",
+                    "julho",
+                    "agosto",
+                    "setembro",
+                    "outubro",
+                    "novembro",
+                    "dezembro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Janeiro",
+            "Fevereiro",
+            "Março",
+            "Abril",
+            "Maio",
+            "Junho",
+            "Julho",
+            "Agosto",
+            "Setembro",
+            "Outubro",
+            "Novembro",
+            "Dezembro"
+        ]
+    },
+    "pt-BR": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "jan",
+                    "fev",
+                    "mar",
+                    "abr",
+                    "mai",
+                    "jun",
+                    "jul",
+                    "ago",
+                    "set",
+                    "out",
+                    "nov",
+                    "dez"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "dom",
+                    "seg",
+                    "ter",
+                    "qua",
+                    "qui",
+                    "sex",
+                    "sáb"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "janeiro",
+                    "fevereiro",
+                    "março",
+                    "abril",
+                    "maio",
+                    "junho",
+                    "julho",
+                    "agosto",
+                    "setembro",
+                    "outubro",
+                    "novembro",
+                    "dezembro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "janeiro",
+                    "fevereiro",
+                    "março",
+                    "abril",
+                    "maio",
+                    "junho",
+                    "julho",
+                    "agosto",
+                    "setembro",
+                    "outubro",
+                    "novembro",
+                    "dezembro"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "janeiro",
+                    "fevereiro",
+                    "março",
+                    "abril",
+                    "maio",
+                    "junho",
+                    "julho",
+                    "agosto",
+                    "setembro",
+                    "outubro",
+                    "novembro",
+                    "dezembro"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "AM"
+                    ],
+                    [
+                        720,
+                        "PM"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Janeiro",
+            "Fevereiro",
+            "Março",
+            "Abril",
+            "Maio",
+            "Junho",
+            "Julho",
+            "Agosto",
+            "Setembro",
+            "Outubro",
+            "Novembro",
+            "Dezembro"
+        ]
+    },
+    "ru": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "янв",
+                    "фев",
+                    "мар",
+                    "апр",
+                    "мая",
+                    "июн",
+                    "июл",
+                    "авг",
+                    "сен",
+                    "окт",
+                    "ноя",
+                    "дек"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "янв",
+                    "фев",
+                    "мар",
+                    "апр",
+                    "мая",
+                    "июн",
+                    "июл",
+                    "авг",
+                    "сен",
+                    "окт",
+                    "ноя",
+                    "дек"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "янв",
+                    "фев",
+                    "мар",
+                    "апр",
+                    "мая",
+                    "июн",
+                    "июл",
+                    "авг",
+                    "сен",
+                    "окт",
+                    "ноя",
+                    "дек"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "янв",
+                    "фев",
+                    "мар",
+                    "апр",
+                    "май",
+                    "июн",
+                    "июл",
+                    "авг",
+                    "сен",
+                    "окт",
+                    "ноя",
+                    "дек"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "янв",
+                    "фев",
+                    "мар",
+                    "апр",
+                    "май",
+                    "июн",
+                    "июл",
+                    "авг",
+                    "сен",
+                    "окт",
+                    "ноя",
+                    "дек"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "вск",
+                    "пнд",
+                    "втр",
+                    "срд",
+                    "чтв",
+                    "птн",
+                    "сбт"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "января",
+                    "февраля",
+                    "марта",
+                    "апреля",
+                    "мая",
+                    "июня",
+                    "июля",
+                    "августа",
+                    "сентября",
+                    "октября",
+                    "ноября",
+                    "декабря"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "январь",
+                    "февраль",
+                    "март",
+                    "апрель",
+                    "май",
+                    "июнь",
+                    "июль",
+                    "август",
+                    "сентябрь",
+                    "октябрь",
+                    "ноябрь",
+                    "декабрь"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "январь",
+                    "февраль",
+                    "март",
+                    "апрель",
+                    "май",
+                    "июнь",
+                    "июль",
+                    "август",
+                    "сентябрь",
+                    "октябрь",
+                    "ноябрь",
+                    "декабрь"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "month_names": [
+            "Январь",
+            "Февраль",
+            "Март",
+            "Апрель",
+            "Май",
+            "Июнь",
+            "Июль",
+            "Август",
+            "Сентябрь",
+            "Октябрь",
+            "Ноябрь",
+            "Декабрь"
+        ]
+    },
+    "sv": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "maj",
+                    "jun",
+                    "jul",
+                    "aug",
+                    "sep",
+                    "okt",
+                    "nov",
+                    "dec"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "maj",
+                    "jun",
+                    "jul",
+                    "aug",
+                    "sep",
+                    "okt",
+                    "nov",
+                    "dec"
+                ]
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "jan",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "maj",
+                    "jun",
+                    "jul",
+                    "aug",
+                    "sep",
+                    "okt",
+                    "nov",
+                    "dec"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "jan",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "maj",
+                    "jun",
+                    "jul",
+                    "aug",
+                    "sep",
+                    "okt",
+                    "nov",
+                    "dec"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "jan",
+                    "feb",
+                    "mar",
+                    "apr",
+                    "maj",
+                    "jun",
+                    "jul",
+                    "aug",
+                    "sep",
+                    "okt",
+                    "nov",
+                    "dec"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "sön",
+                    "mån",
+                    "tis",
+                    "ons",
+                    "tors",
+                    "fre",
+                    "lör"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "januari",
+                    "februari",
+                    "mars",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "augusti",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "januari",
+                    "februari",
+                    "mars",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "augusti",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "januari",
+                    "februari",
+                    "mars",
+                    "april",
+                    "maj",
+                    "juni",
+                    "juli",
+                    "augusti",
+                    "september",
+                    "oktober",
+                    "november",
+                    "december"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "fm"
+                    ],
+                    [
+                        720,
+                        "em"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Januari",
+            "Februari",
+            "Mars",
+            "April",
+            "Maj",
+            "Juni",
+            "Juli",
+            "Augusti",
+            "September",
+            "Oktober",
+            "November",
+            "December"
+        ]
+    },
+    "tr": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Oca",
+                    "Şub",
+                    "Mar",
+                    "Nis",
+                    "May",
+                    "Haz",
+                    "Tem",
+                    "Ağu",
+                    "Eyl",
+                    "Eki",
+                    "Kas",
+                    "Ara"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Oca",
+                    "Şub",
+                    "Mar",
+                    "Nis",
+                    "May",
+                    "Haz",
+                    "Tem",
+                    "Ağu",
+                    "Eyl",
+                    "Eki",
+                    "Kas",
+                    "Ara"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Oca",
+                    "Şub",
+                    "Mar",
+                    "Nis",
+                    "May",
+                    "Haz",
+                    "Tem",
+                    "Ağu",
+                    "Eyl",
+                    "Eki",
+                    "Kas",
+                    "Ara"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Oca",
+                    "Şub",
+                    "Mar",
+                    "Nis",
+                    "May",
+                    "Haz",
+                    "Tem",
+                    "Ağu",
+                    "Eyl",
+                    "Eki",
+                    "Kas",
+                    "Ara"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Oca",
+                    "Şub",
+                    "Mar",
+                    "Nis",
+                    "May",
+                    "Haz",
+                    "Tem",
+                    "Ağu",
+                    "Eyl",
+                    "Eki",
+                    "Kas",
+                    "Ara"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "Paz",
+                    "Pts",
+                    "Sal",
+                    "Çar",
+                    "Per",
+                    "Cum",
+                    "Cts"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Ocak",
+                    "Şubat",
+                    "Mart",
+                    "Nisan",
+                    "Mayıs",
+                    "Haziran",
+                    "Temmuz",
+                    "Ağustos",
+                    "Eylül",
+                    "Ekim",
+                    "Kasım",
+                    "Aralık"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "Ocak",
+                    "Şubat",
+                    "Mart",
+                    "Nisan",
+                    "Mayıs",
+                    "Haziran",
+                    "Temmuz",
+                    "Ağustos",
+                    "Eylül",
+                    "Ekim",
+                    "Kasım",
+                    "Aralık"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "Ocak",
+                    "Şubat",
+                    "Mart",
+                    "Nisan",
+                    "Mayıs",
+                    "Haziran",
+                    "Temmuz",
+                    "Ağustos",
+                    "Eylül",
+                    "Ekim",
+                    "Kasım",
+                    "Aralık"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "ÖÖ"
+                    ],
+                    [
+                        720,
+                        "ÖS"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Ocak",
+            "Şubat",
+            "Mart",
+            "Nisan",
+            "Mayıs",
+            "Haziran",
+            "Temmuz",
+            "Ağustos",
+            "Eylül",
+            "Ekim",
+            "Kasım",
+            "Aralık"
+        ]
+    },
+    "uk": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "січ",
+                    "лют",
+                    "бер",
+                    "кві",
+                    "тра",
+                    "чер",
+                    "лип",
+                    "сер",
+                    "вер",
+                    "жов",
+                    "лис",
+                    "гру"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "січ",
+                    "лют",
+                    "бер",
+                    "кві",
+                    "тра",
+                    "чер",
+                    "лип",
+                    "сер",
+                    "вер",
+                    "жов",
+                    "лис",
+                    "гру"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "січ",
+                    "лют",
+                    "бер",
+                    "кві",
+                    "тра",
+                    "чер",
+                    "лип",
+                    "сер",
+                    "вер",
+                    "жов",
+                    "лис",
+                    "гру"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "січ",
+                    "лют",
+                    "бер",
+                    "кві",
+                    "тра",
+                    "чер",
+                    "лип",
+                    "сер",
+                    "вер",
+                    "жов",
+                    "лис",
+                    "гру"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "січ",
+                    "лют",
+                    "бер",
+                    "кві",
+                    "тра",
+                    "чер",
+                    "лип",
+                    "сер",
+                    "вер",
+                    "жов",
+                    "лис",
+                    "гру"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "нд",
+                    "пн",
+                    "вт",
+                    "ср",
+                    "чт",
+                    "пт",
+                    "сб"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "січень",
+                    "лютий",
+                    "березень",
+                    "квітень",
+                    "травень",
+                    "червень",
+                    "липень",
+                    "серпень",
+                    "вересень",
+                    "жовтень",
+                    "листопад",
+                    "грудень"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "січень",
+                    "лютий",
+                    "березень",
+                    "квітень",
+                    "травень",
+                    "червень",
+                    "липень",
+                    "серпень",
+                    "вересень",
+                    "жовтень",
+                    "листопад",
+                    "грудень"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "січень",
+                    "лютий",
+                    "березень",
+                    "квітень",
+                    "травень",
+                    "червень",
+                    "липень",
+                    "серпень",
+                    "вересень",
+                    "жовтень",
+                    "листопад",
+                    "грудень"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "ночі"
+                    ],
+                    [
+                        240,
+                        "ранку"
+                    ],
+                    [
+                        720,
+                        "дня"
+                    ],
+                    [
+                        1020,
+                        "вечора"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Січень",
+            "Лютий",
+            "Березень",
+            "Квітень",
+            "Травень",
+            "Червень",
+            "Липень",
+            "Серпень",
+            "Вересень",
+            "Жовтень",
+            "Листопад",
+            "Грудень"
+        ]
+    },
+    "vi": {
+        "short_date_year_time": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "m"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "m"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "Th01",
+                    "Th02",
+                    "Th03",
+                    "Th04",
+                    "Th05",
+                    "Th06",
+                    "Th07",
+                    "Th08",
+                    "Th09",
+                    "Th10",
+                    "Th11",
+                    "Th12"
+                ]
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "Th01",
+                    "Th02",
+                    "Th03",
+                    "Th04",
+                    "Th05",
+                    "Th06",
+                    "Th07",
+                    "Th08",
+                    "Th09",
+                    "Th10",
+                    "Th11",
+                    "Th12"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "Th01",
+                    "Th02",
+                    "Th03",
+                    "Th04",
+                    "Th05",
+                    "Th06",
+                    "Th07",
+                    "Th08",
+                    "Th09",
+                    "Th10",
+                    "Th11",
+                    "Th12"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "CN",
+                    "T2",
+                    "T3",
+                    "T4",
+                    "T5",
+                    "T6",
+                    "T7"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "d"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "m"
+            },
+            {
+                "lit": "/"
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "tháng 1",
+                    "tháng 2",
+                    "tháng 3",
+                    "tháng 4",
+                    "tháng 5",
+                    "tháng 6",
+                    "tháng 7",
+                    "tháng 8",
+                    "tháng 9",
+                    "tháng 10",
+                    "tháng 11",
+                    "tháng 12"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "tháng 1",
+                    "tháng 2",
+                    "tháng 3",
+                    "tháng 4",
+                    "tháng 5",
+                    "tháng 6",
+                    "tháng 7",
+                    "tháng 8",
+                    "tháng 9",
+                    "tháng 10",
+                    "tháng 11",
+                    "tháng 12"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "SA"
+                    ],
+                    [
+                        720,
+                        "CH"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "Tháng 1",
+            "Tháng 2",
+            "Tháng 3",
+            "Tháng 4",
+            "Tháng 5",
+            "Tháng 6",
+            "Tháng 7",
+            "Tháng 8",
+            "Tháng 9",
+            "Tháng 10",
+            "Tháng 11",
+            "Tháng 12"
+        ]
+    },
+    "zh": {
+        "short_date_year_time": [
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "周日",
+                    "周一",
+                    "周二",
+                    "周三",
+                    "周四",
+                    "周五",
+                    "周六"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "凌晨"
+                    ],
+                    [
+                        360,
+                        "早上"
+                    ],
+                    [
+                        540,
+                        "上午"
+                    ],
+                    [
+                        690,
+                        "中午"
+                    ],
+                    [
+                        750,
+                        "下午"
+                    ],
+                    [
+                        1080,
+                        "晚上"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "一月",
+            "二月",
+            "三月",
+            "四月",
+            "五月",
+            "六月",
+            "七月",
+            "八月",
+            "九月",
+            "十月",
+            "十一月",
+            "十二月"
+        ]
+    },
+    "zh-TW": {
+        "short_date_year_time": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "H"
+            },
+            {
+                "lit": ":"
+            },
+            {
+                "num": "i"
+            }
+        ],
+        "short_date_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_date": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            }
+        ],
+        "short_month": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            }
+        ],
+        "short_month_year": [
+            {
+                "month": [
+                    "1月",
+                    "2月",
+                    "3月",
+                    "4月",
+                    "5月",
+                    "6月",
+                    "7月",
+                    "8月",
+                    "9月",
+                    "10月",
+                    "11月",
+                    "12月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "short_day": [
+            {
+                "weekday": [
+                    "週日",
+                    "週一",
+                    "週二",
+                    "週三",
+                    "週四",
+                    "週五",
+                    "週六"
+                ]
+            }
+        ],
+        "full_date_year": [
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "d"
+            },
+            {
+                "lit": ", "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_month": [
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            }
+        ],
+        "full_month_year": [
+            {
+                "month": [
+                    "一月",
+                    "二月",
+                    "三月",
+                    "四月",
+                    "五月",
+                    "六月",
+                    "七月",
+                    "八月",
+                    "九月",
+                    "十月",
+                    "十一月",
+                    "十二月"
+                ]
+            },
+            {
+                "lit": " "
+            },
+            {
+                "num": "Y"
+            }
+        ],
+        "full_hour": [
+            {
+                "num": "h"
+            },
+            {
+                "lit": "."
+            },
+            {
+                "num": "i"
+            },
+            {
+                "lit": " "
+            },
+            {
+                "meridiem": [
+                    [
+                        0,
+                        "凌晨"
+                    ],
+                    [
+                        360,
+                        "早上"
+                    ],
+                    [
+                        540,
+                        "上午"
+                    ],
+                    [
+                        690,
+                        "中午"
+                    ],
+                    [
+                        750,
+                        "下午"
+                    ],
+                    [
+                        1080,
+                        "晚上"
+                    ]
+                ]
+            }
+        ],
+        "month_names": [
+            "一月",
+            "二月",
+            "三月",
+            "四月",
+            "五月",
+            "六月",
+            "七月",
+            "八月",
+            "九月",
+            "十月",
+            "十一月",
+            "十二月"
+        ]
+    }
+}

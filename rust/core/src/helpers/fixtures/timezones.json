@@ -1,0 +1,4202 @@
+[
+    {
+        "now": "2026-01-15 12:00:00",
+        "list": [
+            {
+                "id": -1100,
+                "timezone": "Pacific/Midway",
+                "name": "(UTC -11:00) Midway Islands (Midway)"
+            },
+            {
+                "id": -1100,
+                "timezone": "Pacific/Niue",
+                "name": "(UTC -11:00) Niue"
+            },
+            {
+                "id": -1100,
+                "timezone": "Pacific/Pago_Pago",
+                "name": "(UTC -11:00) Pago Pago"
+            },
+            {
+                "id": -1000,
+                "timezone": "America/Adak",
+                "name": "(UTC -10:00) Alaska - western Aleutians (Adak)"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Honolulu",
+                "name": "(UTC -10:00) Hawaii (Honolulu)"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Rarotonga",
+                "name": "(UTC -10:00) Rarotonga"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Tahiti",
+                "name": "(UTC -10:00) Society Islands (Tahiti)"
+            },
+            {
+                "id": -930,
+                "timezone": "Pacific/Marquesas",
+                "name": "(UTC -09:30) Marquesas Islands (Marquesas)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Metlakatla",
+                "name": "(UTC -09:00) Alaska - Annette Island (Metlakatla)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Juneau",
+                "name": "(UTC -09:00) Alaska - Juneau area (Juneau)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Sitka",
+                "name": "(UTC -09:00) Alaska - Sitka area (Sitka)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Yakutat",
+                "name": "(UTC -09:00) Alaska - Yakutat (Yakutat)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Anchorage",
+                "name": "(UTC -09:00) Alaska (most areas) (Anchorage)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Nome",
+                "name": "(UTC -09:00) Alaska (west) (Nome)"
+            },
+            {
+                "id": -900,
+                "timezone": "Pacific/Gambier",
+                "name": "(UTC -09:00) Gambier Islands (Gambier)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Tijuana",
+                "name": "(UTC -08:00) Baja California (Tijuana)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Vancouver",
+                "name": "(UTC -08:00) MST - BC (most areas) (Vancouver)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Los_Angeles",
+                "name": "(UTC -08:00) Pacific (Los Angeles)"
+            },
+            {
+                "id": -800,
+                "timezone": "Pacific/Pitcairn",
+                "name": "(UTC -08:00) Pitcairn"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Mazatlan",
+                "name": "(UTC -07:00) Baja California Sur, Nayarit (most areas), Sinaloa (Mazatlan)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Ciudad_Juarez",
+                "name": "(UTC -07:00) Chihuahua (US border - west) (Ciudad Juarez)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Edmonton",
+                "name": "(UTC -07:00) CST - AB, BC(E), NT(E), SK(W) (Edmonton)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Inuvik",
+                "name": "(UTC -07:00) CST - NT (west) (Inuvik)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Boise",
+                "name": "(UTC -07:00) Mountain - ID (south), OR (east) (Boise)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Cambridge_Bay",
+                "name": "(UTC -07:00) Mountain - NU (west) (Cambridge Bay)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Denver",
+                "name": "(UTC -07:00) Mountain (most areas) (Denver)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Phoenix",
+                "name": "(UTC -07:00) MST - AZ (except Navajo) (Phoenix)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Creston",
+                "name": "(UTC -07:00) MST - BC (Creston) (Creston)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Dawson_Creek",
+                "name": "(UTC -07:00) MST - BC (Dawson Cr, Ft St John) (Dawson Creek)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Fort_Nelson",
+                "name": "(UTC -07:00) MST - BC (Ft Nelson) (Fort Nelson)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Whitehorse",
+                "name": "(UTC -07:00) MST - Yukon (east) (Whitehorse)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Dawson",
+                "name": "(UTC -07:00) MST - Yukon (west) (Dawson)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Hermosillo",
+                "name": "(UTC -07:00) Sonora (Hermosillo)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Bahia_Banderas",
+                "name": "(UTC -06:00) Bahia de Banderas (Bahia Banderas)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Belize",
+                "name": "(UTC -06:00) Belize"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Merida",
+                "name": "(UTC -06:00) Campeche, Yucatan (Merida)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Indiana/Tell_City",
+                "name": "(UTC -06:00) Central - IN (Perry) (Indiana, Tell City)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Indiana/Knox",
+                "name": "(UTC -06:00) Central - IN (Starke) (Indiana, Knox)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Menominee",
+                "name": "(UTC -06:00) Central - MI (Wisconsin border) (Menominee)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/North_Dakota/Beulah",
+                "name": "(UTC -06:00) Central - ND (Mercer) (North Dakota, Beulah)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/North_Dakota/New_Salem",
+                "name": "(UTC -06:00) Central - ND (Morton rural) (North Dakota, New Salem)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/North_Dakota/Center",
+                "name": "(UTC -06:00) Central - ND (Oliver) (North Dakota, Center)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Rankin_Inlet",
+                "name": "(UTC -06:00) Central - NU (central) (Rankin Inlet)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Resolute",
+                "name": "(UTC -06:00) Central - NU (Resolute) (Resolute)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Chicago",
+                "name": "(UTC -06:00) Central (most areas) (Chicago)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Mexico_City",
+                "name": "(UTC -06:00) Central Mexico (Mexico City)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Chihuahua",
+                "name": "(UTC -06:00) Chihuahua (most areas) (Chihuahua)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Ojinaga",
+                "name": "(UTC -06:00) Chihuahua (US border - east) (Ojinaga)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Matamoros",
+                "name": "(UTC -06:00) Coahuila, Nuevo Leon, Tamaulipas (US border) (Matamoros)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Costa_Rica",
+                "name": "(UTC -06:00) Costa Rica"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Swift_Current",
+                "name": "(UTC -06:00) CST - SK (midwest) (Swift Current)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Regina",
+                "name": "(UTC -06:00) CST - SK (most areas) (Regina)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Monterrey",
+                "name": "(UTC -06:00) Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas) (Monterrey)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/El_Salvador",
+                "name": "(UTC -06:00) El Salvador"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Winnipeg",
+                "name": "(UTC -06:00) EST - Manitoba, ON (northwest) (Winnipeg)"
+            },
+            {
+                "id": -600,
+                "timezone": "Pacific/Galapagos",
+                "name": "(UTC -06:00) Galapagos Islands (Galapagos)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Guatemala",
+                "name": "(UTC -06:00) Guatemala"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Managua",
+                "name": "(UTC -06:00) Managua"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Tegucigalpa",
+                "name": "(UTC -06:00) Tegucigalpa"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Rio_Branco",
+                "name": "(UTC -05:00) Acre (Rio Branco)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Eirunepe",
+                "name": "(UTC -05:00) Amazonas (west) (Eirunepe)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Bogota",
+                "name": "(UTC -05:00) Bogota"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Cayman",
+                "name": "(UTC -05:00) Cayman"
+            },
+            {
+                "id": -500,
+                "timezone": "Pacific/Easter",
+                "name": "(UTC -05:00) Easter Island (Easter)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Marengo",
+                "name": "(UTC -05:00) Eastern - IN (Crawford) (Indiana, Marengo)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Vincennes",
+                "name": "(UTC -05:00) Eastern - IN (Da, Du, K, Mn) (Indiana, Vincennes)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Indianapolis",
+                "name": "(UTC -05:00) Eastern - IN (most areas) (Indiana, Indianapolis)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Petersburg",
+                "name": "(UTC -05:00) Eastern - IN (Pike) (Indiana, Petersburg)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Winamac",
+                "name": "(UTC -05:00) Eastern - IN (Pulaski) (Indiana, Winamac)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Vevay",
+                "name": "(UTC -05:00) Eastern - IN (Switzerland) (Indiana, Vevay)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Kentucky/Louisville",
+                "name": "(UTC -05:00) Eastern - KY (Louisville area) (Kentucky, Louisville)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Kentucky/Monticello",
+                "name": "(UTC -05:00) Eastern - KY (Wayne) (Kentucky, Monticello)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Detroit",
+                "name": "(UTC -05:00) Eastern - MI (most areas) (Detroit)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Iqaluit",
+                "name": "(UTC -05:00) Eastern - NU (most areas) (Iqaluit)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Toronto",
+                "name": "(UTC -05:00) Eastern - ON & QC (most areas) (Toronto)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/New_York",
+                "name": "(UTC -05:00) Eastern (most areas) (New York)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Guayaquil",
+                "name": "(UTC -05:00) Ecuador (mainland) (Guayaquil)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Atikokan",
+                "name": "(UTC -05:00) EST - ON (Atikokan), NU (Coral H) (Atikokan)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Grand_Turk",
+                "name": "(UTC -05:00) Grand Turk"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Havana",
+                "name": "(UTC -05:00) Havana"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Jamaica",
+                "name": "(UTC -05:00) Jamaica"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Lima",
+                "name": "(UTC -05:00) Lima"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Nassau",
+                "name": "(UTC -05:00) Nassau"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Panama",
+                "name": "(UTC -05:00) Panama"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Port-au-Prince",
+                "name": "(UTC -05:00) Port-au-Prince"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Cancun",
+                "name": "(UTC -05:00) Quintana Roo (Cancun)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Manaus",
+                "name": "(UTC -04:00) Amazonas (east) (Manaus)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Anguilla",
+                "name": "(UTC -04:00) Anguilla"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Antigua",
+                "name": "(UTC -04:00) Antigua"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Aruba",
+                "name": "(UTC -04:00) Aruba"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Blanc-Sablon",
+                "name": "(UTC -04:00) AST - QC (Lower North Shore) (Blanc-Sablon)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Goose_Bay",
+                "name": "(UTC -04:00) Atlantic - Labrador (most areas) (Goose Bay)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Moncton",
+                "name": "(UTC -04:00) Atlantic - New Brunswick (Moncton)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Glace_Bay",
+                "name": "(UTC -04:00) Atlantic - NS (Cape Breton) (Glace Bay)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Halifax",
+                "name": "(UTC -04:00) Atlantic - NS (most areas), PE (Halifax)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Barbados",
+                "name": "(UTC -04:00) Barbados"
+            },
+            {
+                "id": -400,
+                "timezone": "Atlantic/Bermuda",
+                "name": "(UTC -04:00) Bermuda"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Caracas",
+                "name": "(UTC -04:00) Caracas"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Curacao",
+                "name": "(UTC -04:00) Curacao"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Dominica",
+                "name": "(UTC -04:00) Dominica"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Grenada",
+                "name": "(UTC -04:00) Grenada"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Guadeloupe",
+                "name": "(UTC -04:00) Guadeloupe"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Guyana",
+                "name": "(UTC -04:00) Guyana"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Kralendijk",
+                "name": "(UTC -04:00) Kralendijk"
+            },
+            {
+                "id": -400,
+                "timezone": "America/La_Paz",
+                "name": "(UTC -04:00) La Paz"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Lower_Princes",
+                "name": "(UTC -04:00) Lower Princes"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Marigot",
+                "name": "(UTC -04:00) Marigot"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Martinique",
+                "name": "(UTC -04:00) Martinique"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Cuiaba",
+                "name": "(UTC -04:00) Mato Grosso (Cuiaba)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Campo_Grande",
+                "name": "(UTC -04:00) Mato Grosso do Sul (Campo Grande)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Montserrat",
+                "name": "(UTC -04:00) Montserrat"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Port_of_Spain",
+                "name": "(UTC -04:00) Port of Spain"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Puerto_Rico",
+                "name": "(UTC -04:00) Puerto Rico"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Porto_Velho",
+                "name": "(UTC -04:00) Rondonia (Porto Velho)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Boa_Vista",
+                "name": "(UTC -04:00) Roraima (Boa Vista)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Santo_Domingo",
+                "name": "(UTC -04:00) Santo Domingo"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Barthelemy",
+                "name": "(UTC -04:00) St. Barthelemy"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Kitts",
+                "name": "(UTC -04:00) St. Kitts"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Lucia",
+                "name": "(UTC -04:00) St. Lucia"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Thomas",
+                "name": "(UTC -04:00) St. Thomas"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Vincent",
+                "name": "(UTC -04:00) St. Vincent"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Thule",
+                "name": "(UTC -04:00) Thule/Pituffik (Thule)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Tortola",
+                "name": "(UTC -04:00) Tortola"
+            },
+            {
+                "id": -330,
+                "timezone": "America/St_Johns",
+                "name": "(UTC -03:30) Newfoundland, Labrador (SE) (St. Johns)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Maceio",
+                "name": "(UTC -03:00) Alagoas, Sergipe (Maceio)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Cordoba",
+                "name": "(UTC -03:00) Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF) (Argentina, Cordoba)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Asuncion",
+                "name": "(UTC -03:00) Asuncion"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Coyhaique",
+                "name": "(UTC -03:00) Aysen Region (Coyhaique)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Bahia",
+                "name": "(UTC -03:00) Bahia (Bahia)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Fortaleza",
+                "name": "(UTC -03:00) Brazil (northeast: MA, PI, CE, RN, PB) (Fortaleza)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Sao_Paulo",
+                "name": "(UTC -03:00) Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS) (Sao Paulo)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Buenos_Aires",
+                "name": "(UTC -03:00) Buenos Aires (BA, CF) (Argentina, Buenos Aires)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Catamarca",
+                "name": "(UTC -03:00) Catamarca (CT), Chubut (CH) (Argentina, Catamarca)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Cayenne",
+                "name": "(UTC -03:00) Cayenne"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Jujuy",
+                "name": "(UTC -03:00) Jujuy (JY) (Argentina, Jujuy)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/La_Rioja",
+                "name": "(UTC -03:00) La Rioja (LR) (Argentina, La Rioja)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Punta_Arenas",
+                "name": "(UTC -03:00) Magallanes Region (Punta Arenas)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Mendoza",
+                "name": "(UTC -03:00) Mendoza (MZ) (Argentina, Mendoza)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Miquelon",
+                "name": "(UTC -03:00) Miquelon"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Montevideo",
+                "name": "(UTC -03:00) Montevideo"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Santiago",
+                "name": "(UTC -03:00) most of Chile (Santiago)"
+            },
+            {
+                "id": -300,
+                "timezone": "Antarctica/Palmer",
+                "name": "(UTC -03:00) Palmer (Palmer)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Belem",
+                "name": "(UTC -03:00) Para (east), Amapa (Belem)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Santarem",
+                "name": "(UTC -03:00) Para (west) (Santarem)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Paramaribo",
+                "name": "(UTC -03:00) Paramaribo"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Recife",
+                "name": "(UTC -03:00) Pernambuco (Recife)"
+            },
+            {
+                "id": -300,
+                "timezone": "Antarctica/Rothera",
+                "name": "(UTC -03:00) Rothera (Rothera)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Salta",
+                "name": "(UTC -03:00) Salta (SA, LP, NQ, RN) (Argentina, Salta)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/San_Juan",
+                "name": "(UTC -03:00) San Juan (SJ) (Argentina, San Juan)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/San_Luis",
+                "name": "(UTC -03:00) San Luis (SL) (Argentina, San Luis)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Rio_Gallegos",
+                "name": "(UTC -03:00) Santa Cruz (SC) (Argentina, Rio Gallegos)"
+            },
+            {
+                "id": -300,
+                "timezone": "Atlantic/Stanley",
+                "name": "(UTC -03:00) Stanley"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Ushuaia",
+                "name": "(UTC -03:00) Tierra del Fuego (TF) (Argentina, Ushuaia)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Araguaina",
+                "name": "(UTC -03:00) Tocantins (Araguaina)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Tucuman",
+                "name": "(UTC -03:00) Tucuman (TM) (Argentina, Tucuman)"
+            },
+            {
+                "id": -200,
+                "timezone": "America/Noronha",
+                "name": "(UTC -02:00) Atlantic islands (Noronha)"
+            },
+            {
+                "id": -200,
+                "timezone": "America/Nuuk",
+                "name": "(UTC -02:00) most of Greenland (Nuuk)"
+            },
+            {
+                "id": -200,
+                "timezone": "America/Scoresbysund",
+                "name": "(UTC -02:00) Scoresbysund/Ittoqqortoormiit (Scoresbysund)"
+            },
+            {
+                "id": -200,
+                "timezone": "Atlantic/South_Georgia",
+                "name": "(UTC -02:00) South Georgia"
+            },
+            {
+                "id": -100,
+                "timezone": "Atlantic/Azores",
+                "name": "(UTC -01:00) Azores (Azores)"
+            },
+            {
+                "id": -100,
+                "timezone": "Atlantic/Cape_Verde",
+                "name": "(UTC -01:00) Cape Verde"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Abidjan",
+                "name": "(UTC +00:00) Abidjan"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Accra",
+                "name": "(UTC +00:00) Accra"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Bamako",
+                "name": "(UTC +00:00) Bamako"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Banjul",
+                "name": "(UTC +00:00) Banjul"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Bissau",
+                "name": "(UTC +00:00) Bissau"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Canary",
+                "name": "(UTC +00:00) Canary Islands (Canary)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Conakry",
+                "name": "(UTC +00:00) Conakry"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Dakar",
+                "name": "(UTC +00:00) Dakar"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/Dublin",
+                "name": "(UTC +00:00) Dublin"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Faroe",
+                "name": "(UTC +00:00) Faroe"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Freetown",
+                "name": "(UTC +00:00) Freetown"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/Guernsey",
+                "name": "(UTC +00:00) Guernsey"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/Isle_of_Man",
+                "name": "(UTC +00:00) Isle of Man"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/Jersey",
+                "name": "(UTC +00:00) Jersey"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Lome",
+                "name": "(UTC +00:00) Lome"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/London",
+                "name": "(UTC +00:00) London"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Madeira",
+                "name": "(UTC +00:00) Madeira Islands (Madeira)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Monrovia",
+                "name": "(UTC +00:00) Monrovia"
+            },
+            {
+                "id": 0,
+                "timezone": "America/Danmarkshavn",
+                "name": "(UTC +00:00) National Park (east coast) (Danmarkshavn)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Nouakchott",
+                "name": "(UTC +00:00) Nouakchott"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Ouagadougou",
+                "name": "(UTC +00:00) Ouagadougou"
+            },
+            {
+                "id": 0,
+                "timezone": "Europe/Lisbon",
+                "name": "(UTC +00:00) Portugal (mainland) (Lisbon)"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Reykjavik",
+                "name": "(UTC +00:00) Reykjavik"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Sao_Tome",
+                "name": "(UTC +00:00) Sao Tome"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/St_Helena",
+                "name": "(UTC +00:00) St. Helena"
+            },
+            {
+                "id": 0,
+                "timezone": "Antarctica/Troll",
+                "name": "(UTC +00:00) Troll (Troll)"
+            },
+            {
+                "id": 0,
+                "timezone": "UTC",
+                "name": "(UTC) Universal Time Coordinated"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Algiers",
+                "name": "(UTC +01:00) Algiers"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Amsterdam",
+                "name": "(UTC +01:00) Amsterdam"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Andorra",
+                "name": "(UTC +01:00) Andorra"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Bangui",
+                "name": "(UTC +01:00) Bangui"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Belgrade",
+                "name": "(UTC +01:00) Belgrade"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Bratislava",
+                "name": "(UTC +01:00) Bratislava"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Brazzaville",
+                "name": "(UTC +01:00) Brazzaville"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Brussels",
+                "name": "(UTC +01:00) Brussels"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Budapest",
+                "name": "(UTC +01:00) Budapest"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Busingen",
+                "name": "(UTC +01:00) Busingen (Busingen)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Casablanca",
+                "name": "(UTC +01:00) Casablanca"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Ceuta",
+                "name": "(UTC +01:00) Ceuta, Melilla (Ceuta)"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Copenhagen",
+                "name": "(UTC +01:00) Copenhagen"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Kinshasa",
+                "name": "(UTC +01:00) Dem. Rep. of Congo (west) (Kinshasa)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Douala",
+                "name": "(UTC +01:00) Douala"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/El_Aaiun",
+                "name": "(UTC +01:00) El Aaiun"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Gibraltar",
+                "name": "(UTC +01:00) Gibraltar"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Lagos",
+                "name": "(UTC +01:00) Lagos"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Libreville",
+                "name": "(UTC +01:00) Libreville"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Ljubljana",
+                "name": "(UTC +01:00) Ljubljana"
+            },
+            {
+                "id": 100,
+                "timezone": "Arctic/Longyearbyen",
+                "name": "(UTC +01:00) Longyearbyen"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Luanda",
+                "name": "(UTC +01:00) Luanda"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Luxembourg",
+                "name": "(UTC +01:00) Luxembourg"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Malabo",
+                "name": "(UTC +01:00) Malabo"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Malta",
+                "name": "(UTC +01:00) Malta"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Monaco",
+                "name": "(UTC +01:00) Monaco"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Berlin",
+                "name": "(UTC +01:00) most of Germany (Berlin)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Ndjamena",
+                "name": "(UTC +01:00) Ndjamena"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Niamey",
+                "name": "(UTC +01:00) Niamey"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Oslo",
+                "name": "(UTC +01:00) Oslo"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Paris",
+                "name": "(UTC +01:00) Paris"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Podgorica",
+                "name": "(UTC +01:00) Podgorica"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Porto-Novo",
+                "name": "(UTC +01:00) Porto-Novo"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Prague",
+                "name": "(UTC +01:00) Prague"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Rome",
+                "name": "(UTC +01:00) Rome"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/San_Marino",
+                "name": "(UTC +01:00) San Marino"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Sarajevo",
+                "name": "(UTC +01:00) Sarajevo"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Skopje",
+                "name": "(UTC +01:00) Skopje"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Madrid",
+                "name": "(UTC +01:00) Spain (mainland) (Madrid)"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Stockholm",
+                "name": "(UTC +01:00) Stockholm"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Tirane",
+                "name": "(UTC +01:00) Tirane"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Tunis",
+                "name": "(UTC +01:00) Tunis"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Vaduz",
+                "name": "(UTC +01:00) Vaduz"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Vatican",
+                "name": "(UTC +01:00) Vatican"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Vienna",
+                "name": "(UTC +01:00) Vienna"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Warsaw",
+                "name": "(UTC +01:00) Warsaw"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Zagreb",
+                "name": "(UTC +01:00) Zagreb"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Zurich",
+                "name": "(UTC +01:00) Zurich"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Athens",
+                "name": "(UTC +02:00) Athens"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Beirut",
+                "name": "(UTC +02:00) Beirut"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Blantyre",
+                "name": "(UTC +02:00) Blantyre"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Bucharest",
+                "name": "(UTC +02:00) Bucharest"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Bujumbura",
+                "name": "(UTC +02:00) Bujumbura"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Cairo",
+                "name": "(UTC +02:00) Cairo"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Chisinau",
+                "name": "(UTC +02:00) Chisinau"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Lubumbashi",
+                "name": "(UTC +02:00) Dem. Rep. of Congo (east) (Lubumbashi)"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Gaborone",
+                "name": "(UTC +02:00) Gaborone"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Gaza",
+                "name": "(UTC +02:00) Gaza Strip (Gaza)"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Harare",
+                "name": "(UTC +02:00) Harare"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Helsinki",
+                "name": "(UTC +02:00) Helsinki"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Jerusalem",
+                "name": "(UTC +02:00) Jerusalem"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Johannesburg",
+                "name": "(UTC +02:00) Johannesburg"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Juba",
+                "name": "(UTC +02:00) Juba"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Khartoum",
+                "name": "(UTC +02:00) Khartoum"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Kigali",
+                "name": "(UTC +02:00) Kigali"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Lusaka",
+                "name": "(UTC +02:00) Lusaka"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Maputo",
+                "name": "(UTC +02:00) Maputo"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Mariehamn",
+                "name": "(UTC +02:00) Mariehamn"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Maseru",
+                "name": "(UTC +02:00) Maseru"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Mbabane",
+                "name": "(UTC +02:00) Mbabane"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Nicosia",
+                "name": "(UTC +02:00) most of Cyprus (Nicosia)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Kyiv",
+                "name": "(UTC +02:00) most of Ukraine (Kyiv)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Kaliningrad",
+                "name": "(UTC +02:00) MSK-01 - Kaliningrad (Kaliningrad)"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Famagusta",
+                "name": "(UTC +02:00) Northern Cyprus (Famagusta)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Riga",
+                "name": "(UTC +02:00) Riga"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Sofia",
+                "name": "(UTC +02:00) Sofia"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Tallinn",
+                "name": "(UTC +02:00) Tallinn"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Tripoli",
+                "name": "(UTC +02:00) Tripoli"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Vilnius",
+                "name": "(UTC +02:00) Vilnius"
+            },
+            {
+                "id": 200,
+                "timezone": "Asia/Hebron",
+                "name": "(UTC +02:00) West Bank (Hebron)"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Windhoek",
+                "name": "(UTC +02:00) Windhoek"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Addis_Ababa",
+                "name": "(UTC +03:00) Addis Ababa"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Aden",
+                "name": "(UTC +03:00) Aden"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Amman",
+                "name": "(UTC +03:00) Amman"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Antananarivo",
+                "name": "(UTC +03:00) Antananarivo"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Asmara",
+                "name": "(UTC +03:00) Asmara"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Baghdad",
+                "name": "(UTC +03:00) Baghdad"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Bahrain",
+                "name": "(UTC +03:00) Bahrain"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Comoro",
+                "name": "(UTC +03:00) Comoro"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Simferopol",
+                "name": "(UTC +03:00) Crimea (Simferopol)"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Damascus",
+                "name": "(UTC +03:00) Damascus"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Dar_es_Salaam",
+                "name": "(UTC +03:00) Dar es Salaam"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Djibouti",
+                "name": "(UTC +03:00) Djibouti"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Istanbul",
+                "name": "(UTC +03:00) Istanbul"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Kampala",
+                "name": "(UTC +03:00) Kampala"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Kuwait",
+                "name": "(UTC +03:00) Kuwait"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Mayotte",
+                "name": "(UTC +03:00) Mayotte"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Minsk",
+                "name": "(UTC +03:00) Minsk"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Mogadishu",
+                "name": "(UTC +03:00) Mogadishu"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Kirov",
+                "name": "(UTC +03:00) MSK+00 - Kirov (Kirov)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Moscow",
+                "name": "(UTC +03:00) MSK+00 - Moscow area (Moscow)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Volgograd",
+                "name": "(UTC +03:00) MSK+00 - Volgograd (Volgograd)"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Nairobi",
+                "name": "(UTC +03:00) Nairobi"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Qatar",
+                "name": "(UTC +03:00) Qatar"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Riyadh",
+                "name": "(UTC +03:00) Riyadh"
+            },
+            {
+                "id": 300,
+                "timezone": "Antarctica/Syowa",
+                "name": "(UTC +03:00) Syowa (Syowa)"
+            },
+            {
+                "id": 330,
+                "timezone": "Asia/Tehran",
+                "name": "(UTC +03:30) Tehran"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Baku",
+                "name": "(UTC +04:00) Baku"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Dubai",
+                "name": "(UTC +04:00) Dubai"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Mahe",
+                "name": "(UTC +04:00) Mahe"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Mauritius",
+                "name": "(UTC +04:00) Mauritius"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Astrakhan",
+                "name": "(UTC +04:00) MSK+01 - Astrakhan (Astrakhan)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Samara",
+                "name": "(UTC +04:00) MSK+01 - Samara, Udmurtia (Samara)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Saratov",
+                "name": "(UTC +04:00) MSK+01 - Saratov (Saratov)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Ulyanovsk",
+                "name": "(UTC +04:00) MSK+01 - Ulyanovsk (Ulyanovsk)"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Muscat",
+                "name": "(UTC +04:00) Muscat"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Reunion",
+                "name": "(UTC +04:00) Reunion"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Tbilisi",
+                "name": "(UTC +04:00) Tbilisi"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Yerevan",
+                "name": "(UTC +04:00) Yerevan"
+            },
+            {
+                "id": 430,
+                "timezone": "Asia/Kabul",
+                "name": "(UTC +04:30) Kabul"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Aqtobe",
+                "name": "(UTC +05:00) Aqtobe/Aktobe (Aqtobe)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Ashgabat",
+                "name": "(UTC +05:00) Ashgabat"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Atyrau",
+                "name": "(UTC +05:00) Atyrau/Atirau/Gur'yev (Atyrau)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Dushanbe",
+                "name": "(UTC +05:00) Dushanbe"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Karachi",
+                "name": "(UTC +05:00) Karachi"
+            },
+            {
+                "id": 500,
+                "timezone": "Indian/Kerguelen",
+                "name": "(UTC +05:00) Kerguelen"
+            },
+            {
+                "id": 500,
+                "timezone": "Indian/Maldives",
+                "name": "(UTC +05:00) Maldives"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Aqtau",
+                "name": "(UTC +05:00) Mangghystau/Mankistau (Aqtau)"
+            },
+            {
+                "id": 500,
+                "timezone": "Antarctica/Mawson",
+                "name": "(UTC +05:00) Mawson (Mawson)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Almaty",
+                "name": "(UTC +05:00) most of Kazakhstan (Almaty)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Yekaterinburg",
+                "name": "(UTC +05:00) MSK+02 - Urals (Yekaterinburg)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Qostanay",
+                "name": "(UTC +05:00) Qostanay/Kostanay/Kustanay (Qostanay)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Qyzylorda",
+                "name": "(UTC +05:00) Qyzylorda/Kyzylorda/Kzyl-Orda (Qyzylorda)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Tashkent",
+                "name": "(UTC +05:00) Uzbekistan (east) (Tashkent)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Samarkand",
+                "name": "(UTC +05:00) Uzbekistan (west) (Samarkand)"
+            },
+            {
+                "id": 500,
+                "timezone": "Antarctica/Vostok",
+                "name": "(UTC +05:00) Vostok (Vostok)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Oral",
+                "name": "(UTC +05:00) West Kazakhstan (Oral)"
+            },
+            {
+                "id": 530,
+                "timezone": "Asia/Colombo",
+                "name": "(UTC +05:30) Colombo"
+            },
+            {
+                "id": 530,
+                "timezone": "Asia/Kolkata",
+                "name": "(UTC +05:30) Kolkata"
+            },
+            {
+                "id": 545,
+                "timezone": "Asia/Kathmandu",
+                "name": "(UTC +05:45) Kathmandu"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Bishkek",
+                "name": "(UTC +06:00) Bishkek"
+            },
+            {
+                "id": 600,
+                "timezone": "Indian/Chagos",
+                "name": "(UTC +06:00) Chagos"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Dhaka",
+                "name": "(UTC +06:00) Dhaka"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Omsk",
+                "name": "(UTC +06:00) MSK+03 - Omsk (Omsk)"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Thimphu",
+                "name": "(UTC +06:00) Thimphu"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Urumqi",
+                "name": "(UTC +06:00) Xinjiang Time (Urumqi)"
+            },
+            {
+                "id": 630,
+                "timezone": "Indian/Cocos",
+                "name": "(UTC +06:30) Cocos"
+            },
+            {
+                "id": 630,
+                "timezone": "Asia/Yangon",
+                "name": "(UTC +06:30) Yangon"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Bangkok",
+                "name": "(UTC +07:00) Bangkok"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Hovd",
+                "name": "(UTC +07:00) Bayan-Olgii, Hovd, Uvs (Hovd)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Pontianak",
+                "name": "(UTC +07:00) Borneo (west, central) (Pontianak)"
+            },
+            {
+                "id": 700,
+                "timezone": "Indian/Christmas",
+                "name": "(UTC +07:00) Christmas"
+            },
+            {
+                "id": 700,
+                "timezone": "Antarctica/Davis",
+                "name": "(UTC +07:00) Davis (Davis)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Ho_Chi_Minh",
+                "name": "(UTC +07:00) Ho Chi Minh"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Jakarta",
+                "name": "(UTC +07:00) Java, Sumatra (Jakarta)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Barnaul",
+                "name": "(UTC +07:00) MSK+04 - Altai (Barnaul)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Novokuznetsk",
+                "name": "(UTC +07:00) MSK+04 - Kemerovo (Novokuznetsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Krasnoyarsk",
+                "name": "(UTC +07:00) MSK+04 - Krasnoyarsk area (Krasnoyarsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Novosibirsk",
+                "name": "(UTC +07:00) MSK+04 - Novosibirsk (Novosibirsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Tomsk",
+                "name": "(UTC +07:00) MSK+04 - Tomsk (Tomsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Phnom_Penh",
+                "name": "(UTC +07:00) Phnom Penh"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Vientiane",
+                "name": "(UTC +07:00) Vientiane"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Shanghai",
+                "name": "(UTC +08:00) Beijing Time (Shanghai)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Makassar",
+                "name": "(UTC +08:00) Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west) (Makassar)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Brunei",
+                "name": "(UTC +08:00) Brunei"
+            },
+            {
+                "id": 800,
+                "timezone": "Antarctica/Casey",
+                "name": "(UTC +08:00) Casey (Casey)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Hong_Kong",
+                "name": "(UTC +08:00) Hong Kong"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Macau",
+                "name": "(UTC +08:00) Macau"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Kuala_Lumpur",
+                "name": "(UTC +08:00) Malaysia (peninsula) (Kuala Lumpur)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Manila",
+                "name": "(UTC +08:00) Manila"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Ulaanbaatar",
+                "name": "(UTC +08:00) most of Mongolia (Ulaanbaatar)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Irkutsk",
+                "name": "(UTC +08:00) MSK+05 - Irkutsk, Buryatia (Irkutsk)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Kuching",
+                "name": "(UTC +08:00) Sabah, Sarawak (Kuching)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Singapore",
+                "name": "(UTC +08:00) Singapore"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Taipei",
+                "name": "(UTC +08:00) Taipei"
+            },
+            {
+                "id": 800,
+                "timezone": "Australia/Perth",
+                "name": "(UTC +08:00) Western Australia (most areas) (Perth)"
+            },
+            {
+                "id": 845,
+                "timezone": "Australia/Eucla",
+                "name": "(UTC +08:45) Western Australia (Eucla) (Eucla)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Dili",
+                "name": "(UTC +09:00) Dili"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Yakutsk",
+                "name": "(UTC +09:00) MSK+06 - Lena River (Yakutsk)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Khandyga",
+                "name": "(UTC +09:00) MSK+06 - Tomponsky, Ust-Maysky (Khandyga)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Chita",
+                "name": "(UTC +09:00) MSK+06 - Zabaykalsky (Chita)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Jayapura",
+                "name": "(UTC +09:00) New Guinea (West Papua / Irian Jaya), Malukus/Moluccas (Jayapura)"
+            },
+            {
+                "id": 900,
+                "timezone": "Pacific/Palau",
+                "name": "(UTC +09:00) Palau"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Pyongyang",
+                "name": "(UTC +09:00) Pyongyang"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Seoul",
+                "name": "(UTC +09:00) Seoul"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Tokyo",
+                "name": "(UTC +09:00) Tokyo"
+            },
+            {
+                "id": 930,
+                "timezone": "Australia/Darwin",
+                "name": "(UTC +09:30) Northern Territory (Darwin)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Chuuk",
+                "name": "(UTC +10:00) Chuuk/Truk, Yap (Chuuk)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Antarctica/DumontDUrville",
+                "name": "(UTC +10:00) Dumont-d'Urville (DumontDUrville)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Guam",
+                "name": "(UTC +10:00) Guam"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Port_Moresby",
+                "name": "(UTC +10:00) most of Papua New Guinea (Port Moresby)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Asia/Vladivostok",
+                "name": "(UTC +10:00) MSK+07 - Amur River (Vladivostok)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Asia/Ust-Nera",
+                "name": "(UTC +10:00) MSK+07 - Oymyakonsky (Ust-Nera)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Brisbane",
+                "name": "(UTC +10:00) Queensland (most areas) (Brisbane)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Lindeman",
+                "name": "(UTC +10:00) Queensland (Whitsunday Islands) (Lindeman)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Saipan",
+                "name": "(UTC +10:00) Saipan"
+            },
+            {
+                "id": 1030,
+                "timezone": "Australia/Broken_Hill",
+                "name": "(UTC +10:30) New South Wales (Yancowinna) (Broken Hill)"
+            },
+            {
+                "id": 1030,
+                "timezone": "Australia/Adelaide",
+                "name": "(UTC +10:30) South Australia (Adelaide)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Bougainville",
+                "name": "(UTC +11:00) Bougainville (Bougainville)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Efate",
+                "name": "(UTC +11:00) Efate"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Guadalcanal",
+                "name": "(UTC +11:00) Guadalcanal"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Kosrae",
+                "name": "(UTC +11:00) Kosrae (Kosrae)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Australia/Lord_Howe",
+                "name": "(UTC +11:00) Lord Howe Island (Lord Howe)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Antarctica/Macquarie",
+                "name": "(UTC +11:00) Macquarie Island (Macquarie)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Magadan",
+                "name": "(UTC +11:00) MSK+08 - Magadan (Magadan)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Srednekolymsk",
+                "name": "(UTC +11:00) MSK+08 - Sakha (E), N Kuril Is (Srednekolymsk)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Sakhalin",
+                "name": "(UTC +11:00) MSK+08 - Sakhalin Island (Sakhalin)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Australia/Sydney",
+                "name": "(UTC +11:00) New South Wales (most areas) (Sydney)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Noumea",
+                "name": "(UTC +11:00) Noumea"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Pohnpei",
+                "name": "(UTC +11:00) Pohnpei/Ponape (Pohnpei)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Australia/Hobart",
+                "name": "(UTC +11:00) Tasmania (Hobart)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Australia/Melbourne",
+                "name": "(UTC +11:00) Victoria (Melbourne)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Fiji",
+                "name": "(UTC +12:00) Fiji"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Funafuti",
+                "name": "(UTC +12:00) Funafuti"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Tarawa",
+                "name": "(UTC +12:00) Gilbert Islands (Tarawa)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Kwajalein",
+                "name": "(UTC +12:00) Kwajalein (Kwajalein)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Majuro",
+                "name": "(UTC +12:00) most of Marshall Islands (Majuro)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Asia/Anadyr",
+                "name": "(UTC +12:00) MSK+09 - Bering Sea (Anadyr)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Asia/Kamchatka",
+                "name": "(UTC +12:00) MSK+09 - Kamchatka (Kamchatka)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Nauru",
+                "name": "(UTC +12:00) Nauru"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Norfolk",
+                "name": "(UTC +12:00) Norfolk"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Wake",
+                "name": "(UTC +12:00) Wake Island (Wake)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Wallis",
+                "name": "(UTC +12:00) Wallis"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Apia",
+                "name": "(UTC +13:00) Apia"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Fakaofo",
+                "name": "(UTC +13:00) Fakaofo"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Auckland",
+                "name": "(UTC +13:00) most of New Zealand (Auckland)"
+            },
+            {
+                "id": 1300,
+                "timezone": "Antarctica/McMurdo",
+                "name": "(UTC +13:00) New Zealand time - McMurdo, South Pole (McMurdo)"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Kanton",
+                "name": "(UTC +13:00) Phoenix Islands (Kanton)"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Tongatapu",
+                "name": "(UTC +13:00) Tongatapu"
+            },
+            {
+                "id": 1345,
+                "timezone": "Pacific/Chatham",
+                "name": "(UTC +13:45) Chatham Islands (Chatham)"
+            },
+            {
+                "id": 1400,
+                "timezone": "Pacific/Kiritimati",
+                "name": "(UTC +14:00) Line Islands (Kiritimati)"
+            }
+        ]
+    },
+    {
+        "now": "2026-07-15 12:00:00",
+        "list": [
+            {
+                "id": -1100,
+                "timezone": "Pacific/Midway",
+                "name": "(UTC -11:00) Midway Islands (Midway)"
+            },
+            {
+                "id": -1100,
+                "timezone": "Pacific/Niue",
+                "name": "(UTC -11:00) Niue"
+            },
+            {
+                "id": -1100,
+                "timezone": "Pacific/Pago_Pago",
+                "name": "(UTC -11:00) Pago Pago"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Honolulu",
+                "name": "(UTC -10:00) Hawaii (Honolulu)"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Rarotonga",
+                "name": "(UTC -10:00) Rarotonga"
+            },
+            {
+                "id": -1000,
+                "timezone": "Pacific/Tahiti",
+                "name": "(UTC -10:00) Society Islands (Tahiti)"
+            },
+            {
+                "id": -930,
+                "timezone": "Pacific/Marquesas",
+                "name": "(UTC -09:30) Marquesas Islands (Marquesas)"
+            },
+            {
+                "id": -900,
+                "timezone": "America/Adak",
+                "name": "(UTC -09:00) Alaska - western Aleutians (Adak)"
+            },
+            {
+                "id": -900,
+                "timezone": "Pacific/Gambier",
+                "name": "(UTC -09:00) Gambier Islands (Gambier)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Metlakatla",
+                "name": "(UTC -08:00) Alaska - Annette Island (Metlakatla)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Juneau",
+                "name": "(UTC -08:00) Alaska - Juneau area (Juneau)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Sitka",
+                "name": "(UTC -08:00) Alaska - Sitka area (Sitka)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Yakutat",
+                "name": "(UTC -08:00) Alaska - Yakutat (Yakutat)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Anchorage",
+                "name": "(UTC -08:00) Alaska (most areas) (Anchorage)"
+            },
+            {
+                "id": -800,
+                "timezone": "America/Nome",
+                "name": "(UTC -08:00) Alaska (west) (Nome)"
+            },
+            {
+                "id": -800,
+                "timezone": "Pacific/Pitcairn",
+                "name": "(UTC -08:00) Pitcairn"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Tijuana",
+                "name": "(UTC -07:00) Baja California (Tijuana)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Mazatlan",
+                "name": "(UTC -07:00) Baja California Sur, Nayarit (most areas), Sinaloa (Mazatlan)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Phoenix",
+                "name": "(UTC -07:00) MST - AZ (except Navajo) (Phoenix)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Creston",
+                "name": "(UTC -07:00) MST - BC (Creston) (Creston)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Dawson_Creek",
+                "name": "(UTC -07:00) MST - BC (Dawson Cr, Ft St John) (Dawson Creek)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Fort_Nelson",
+                "name": "(UTC -07:00) MST - BC (Ft Nelson) (Fort Nelson)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Vancouver",
+                "name": "(UTC -07:00) MST - BC (most areas) (Vancouver)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Whitehorse",
+                "name": "(UTC -07:00) MST - Yukon (east) (Whitehorse)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Dawson",
+                "name": "(UTC -07:00) MST - Yukon (west) (Dawson)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Los_Angeles",
+                "name": "(UTC -07:00) Pacific (Los Angeles)"
+            },
+            {
+                "id": -700,
+                "timezone": "America/Hermosillo",
+                "name": "(UTC -07:00) Sonora (Hermosillo)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Bahia_Banderas",
+                "name": "(UTC -06:00) Bahia de Banderas (Bahia Banderas)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Belize",
+                "name": "(UTC -06:00) Belize"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Merida",
+                "name": "(UTC -06:00) Campeche, Yucatan (Merida)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Mexico_City",
+                "name": "(UTC -06:00) Central Mexico (Mexico City)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Chihuahua",
+                "name": "(UTC -06:00) Chihuahua (most areas) (Chihuahua)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Ciudad_Juarez",
+                "name": "(UTC -06:00) Chihuahua (US border - west) (Ciudad Juarez)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Costa_Rica",
+                "name": "(UTC -06:00) Costa Rica"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Edmonton",
+                "name": "(UTC -06:00) CST - AB, BC(E), NT(E), SK(W) (Edmonton)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Inuvik",
+                "name": "(UTC -06:00) CST - NT (west) (Inuvik)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Swift_Current",
+                "name": "(UTC -06:00) CST - SK (midwest) (Swift Current)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Regina",
+                "name": "(UTC -06:00) CST - SK (most areas) (Regina)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Monterrey",
+                "name": "(UTC -06:00) Durango; Coahuila, Nuevo Leon, Tamaulipas (most areas) (Monterrey)"
+            },
+            {
+                "id": -600,
+                "timezone": "Pacific/Easter",
+                "name": "(UTC -06:00) Easter Island (Easter)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/El_Salvador",
+                "name": "(UTC -06:00) El Salvador"
+            },
+            {
+                "id": -600,
+                "timezone": "Pacific/Galapagos",
+                "name": "(UTC -06:00) Galapagos Islands (Galapagos)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Guatemala",
+                "name": "(UTC -06:00) Guatemala"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Managua",
+                "name": "(UTC -06:00) Managua"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Boise",
+                "name": "(UTC -06:00) Mountain - ID (south), OR (east) (Boise)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Cambridge_Bay",
+                "name": "(UTC -06:00) Mountain - NU (west) (Cambridge Bay)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Denver",
+                "name": "(UTC -06:00) Mountain (most areas) (Denver)"
+            },
+            {
+                "id": -600,
+                "timezone": "America/Tegucigalpa",
+                "name": "(UTC -06:00) Tegucigalpa"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Rio_Branco",
+                "name": "(UTC -05:00) Acre (Rio Branco)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Eirunepe",
+                "name": "(UTC -05:00) Amazonas (west) (Eirunepe)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Bogota",
+                "name": "(UTC -05:00) Bogota"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Cayman",
+                "name": "(UTC -05:00) Cayman"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Tell_City",
+                "name": "(UTC -05:00) Central - IN (Perry) (Indiana, Tell City)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Indiana/Knox",
+                "name": "(UTC -05:00) Central - IN (Starke) (Indiana, Knox)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Menominee",
+                "name": "(UTC -05:00) Central - MI (Wisconsin border) (Menominee)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/North_Dakota/Beulah",
+                "name": "(UTC -05:00) Central - ND (Mercer) (North Dakota, Beulah)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/North_Dakota/New_Salem",
+                "name": "(UTC -05:00) Central - ND (Morton rural) (North Dakota, New Salem)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/North_Dakota/Center",
+                "name": "(UTC -05:00) Central - ND (Oliver) (North Dakota, Center)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Rankin_Inlet",
+                "name": "(UTC -05:00) Central - NU (central) (Rankin Inlet)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Resolute",
+                "name": "(UTC -05:00) Central - NU (Resolute) (Resolute)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Chicago",
+                "name": "(UTC -05:00) Central (most areas) (Chicago)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Ojinaga",
+                "name": "(UTC -05:00) Chihuahua (US border - east) (Ojinaga)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Matamoros",
+                "name": "(UTC -05:00) Coahuila, Nuevo Leon, Tamaulipas (US border) (Matamoros)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Guayaquil",
+                "name": "(UTC -05:00) Ecuador (mainland) (Guayaquil)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Winnipeg",
+                "name": "(UTC -05:00) EST - Manitoba, ON (northwest) (Winnipeg)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Atikokan",
+                "name": "(UTC -05:00) EST - ON (Atikokan), NU (Coral H) (Atikokan)"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Jamaica",
+                "name": "(UTC -05:00) Jamaica"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Lima",
+                "name": "(UTC -05:00) Lima"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Panama",
+                "name": "(UTC -05:00) Panama"
+            },
+            {
+                "id": -500,
+                "timezone": "America/Cancun",
+                "name": "(UTC -05:00) Quintana Roo (Cancun)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Manaus",
+                "name": "(UTC -04:00) Amazonas (east) (Manaus)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Anguilla",
+                "name": "(UTC -04:00) Anguilla"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Antigua",
+                "name": "(UTC -04:00) Antigua"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Aruba",
+                "name": "(UTC -04:00) Aruba"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Blanc-Sablon",
+                "name": "(UTC -04:00) AST - QC (Lower North Shore) (Blanc-Sablon)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Barbados",
+                "name": "(UTC -04:00) Barbados"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Caracas",
+                "name": "(UTC -04:00) Caracas"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Curacao",
+                "name": "(UTC -04:00) Curacao"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Dominica",
+                "name": "(UTC -04:00) Dominica"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Marengo",
+                "name": "(UTC -04:00) Eastern - IN (Crawford) (Indiana, Marengo)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Vincennes",
+                "name": "(UTC -04:00) Eastern - IN (Da, Du, K, Mn) (Indiana, Vincennes)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Indianapolis",
+                "name": "(UTC -04:00) Eastern - IN (most areas) (Indiana, Indianapolis)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Petersburg",
+                "name": "(UTC -04:00) Eastern - IN (Pike) (Indiana, Petersburg)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Winamac",
+                "name": "(UTC -04:00) Eastern - IN (Pulaski) (Indiana, Winamac)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Indiana/Vevay",
+                "name": "(UTC -04:00) Eastern - IN (Switzerland) (Indiana, Vevay)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Kentucky/Louisville",
+                "name": "(UTC -04:00) Eastern - KY (Louisville area) (Kentucky, Louisville)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Kentucky/Monticello",
+                "name": "(UTC -04:00) Eastern - KY (Wayne) (Kentucky, Monticello)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Detroit",
+                "name": "(UTC -04:00) Eastern - MI (most areas) (Detroit)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Iqaluit",
+                "name": "(UTC -04:00) Eastern - NU (most areas) (Iqaluit)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Toronto",
+                "name": "(UTC -04:00) Eastern - ON & QC (most areas) (Toronto)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/New_York",
+                "name": "(UTC -04:00) Eastern (most areas) (New York)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Grand_Turk",
+                "name": "(UTC -04:00) Grand Turk"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Grenada",
+                "name": "(UTC -04:00) Grenada"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Guadeloupe",
+                "name": "(UTC -04:00) Guadeloupe"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Guyana",
+                "name": "(UTC -04:00) Guyana"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Havana",
+                "name": "(UTC -04:00) Havana"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Kralendijk",
+                "name": "(UTC -04:00) Kralendijk"
+            },
+            {
+                "id": -400,
+                "timezone": "America/La_Paz",
+                "name": "(UTC -04:00) La Paz"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Lower_Princes",
+                "name": "(UTC -04:00) Lower Princes"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Marigot",
+                "name": "(UTC -04:00) Marigot"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Martinique",
+                "name": "(UTC -04:00) Martinique"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Cuiaba",
+                "name": "(UTC -04:00) Mato Grosso (Cuiaba)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Campo_Grande",
+                "name": "(UTC -04:00) Mato Grosso do Sul (Campo Grande)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Montserrat",
+                "name": "(UTC -04:00) Montserrat"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Santiago",
+                "name": "(UTC -04:00) most of Chile (Santiago)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Nassau",
+                "name": "(UTC -04:00) Nassau"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Port_of_Spain",
+                "name": "(UTC -04:00) Port of Spain"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Port-au-Prince",
+                "name": "(UTC -04:00) Port-au-Prince"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Puerto_Rico",
+                "name": "(UTC -04:00) Puerto Rico"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Porto_Velho",
+                "name": "(UTC -04:00) Rondonia (Porto Velho)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Boa_Vista",
+                "name": "(UTC -04:00) Roraima (Boa Vista)"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Santo_Domingo",
+                "name": "(UTC -04:00) Santo Domingo"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Barthelemy",
+                "name": "(UTC -04:00) St. Barthelemy"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Kitts",
+                "name": "(UTC -04:00) St. Kitts"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Lucia",
+                "name": "(UTC -04:00) St. Lucia"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Thomas",
+                "name": "(UTC -04:00) St. Thomas"
+            },
+            {
+                "id": -400,
+                "timezone": "America/St_Vincent",
+                "name": "(UTC -04:00) St. Vincent"
+            },
+            {
+                "id": -400,
+                "timezone": "America/Tortola",
+                "name": "(UTC -04:00) Tortola"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Maceio",
+                "name": "(UTC -03:00) Alagoas, Sergipe (Maceio)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Cordoba",
+                "name": "(UTC -03:00) Argentina (most areas: CB, CC, CN, ER, FM, MN, SE, SF) (Argentina, Cordoba)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Asuncion",
+                "name": "(UTC -03:00) Asuncion"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Goose_Bay",
+                "name": "(UTC -03:00) Atlantic - Labrador (most areas) (Goose Bay)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Moncton",
+                "name": "(UTC -03:00) Atlantic - New Brunswick (Moncton)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Glace_Bay",
+                "name": "(UTC -03:00) Atlantic - NS (Cape Breton) (Glace Bay)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Halifax",
+                "name": "(UTC -03:00) Atlantic - NS (most areas), PE (Halifax)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Coyhaique",
+                "name": "(UTC -03:00) Aysen Region (Coyhaique)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Bahia",
+                "name": "(UTC -03:00) Bahia (Bahia)"
+            },
+            {
+                "id": -300,
+                "timezone": "Atlantic/Bermuda",
+                "name": "(UTC -03:00) Bermuda"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Fortaleza",
+                "name": "(UTC -03:00) Brazil (northeast: MA, PI, CE, RN, PB) (Fortaleza)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Sao_Paulo",
+                "name": "(UTC -03:00) Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS) (Sao Paulo)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Buenos_Aires",
+                "name": "(UTC -03:00) Buenos Aires (BA, CF) (Argentina, Buenos Aires)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Catamarca",
+                "name": "(UTC -03:00) Catamarca (CT), Chubut (CH) (Argentina, Catamarca)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Cayenne",
+                "name": "(UTC -03:00) Cayenne"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Jujuy",
+                "name": "(UTC -03:00) Jujuy (JY) (Argentina, Jujuy)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/La_Rioja",
+                "name": "(UTC -03:00) La Rioja (LR) (Argentina, La Rioja)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Punta_Arenas",
+                "name": "(UTC -03:00) Magallanes Region (Punta Arenas)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Mendoza",
+                "name": "(UTC -03:00) Mendoza (MZ) (Argentina, Mendoza)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Montevideo",
+                "name": "(UTC -03:00) Montevideo"
+            },
+            {
+                "id": -300,
+                "timezone": "Antarctica/Palmer",
+                "name": "(UTC -03:00) Palmer (Palmer)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Belem",
+                "name": "(UTC -03:00) Para (east), Amapa (Belem)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Santarem",
+                "name": "(UTC -03:00) Para (west) (Santarem)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Paramaribo",
+                "name": "(UTC -03:00) Paramaribo"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Recife",
+                "name": "(UTC -03:00) Pernambuco (Recife)"
+            },
+            {
+                "id": -300,
+                "timezone": "Antarctica/Rothera",
+                "name": "(UTC -03:00) Rothera (Rothera)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Salta",
+                "name": "(UTC -03:00) Salta (SA, LP, NQ, RN) (Argentina, Salta)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/San_Juan",
+                "name": "(UTC -03:00) San Juan (SJ) (Argentina, San Juan)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/San_Luis",
+                "name": "(UTC -03:00) San Luis (SL) (Argentina, San Luis)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Rio_Gallegos",
+                "name": "(UTC -03:00) Santa Cruz (SC) (Argentina, Rio Gallegos)"
+            },
+            {
+                "id": -300,
+                "timezone": "Atlantic/Stanley",
+                "name": "(UTC -03:00) Stanley"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Thule",
+                "name": "(UTC -03:00) Thule/Pituffik (Thule)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Ushuaia",
+                "name": "(UTC -03:00) Tierra del Fuego (TF) (Argentina, Ushuaia)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Araguaina",
+                "name": "(UTC -03:00) Tocantins (Araguaina)"
+            },
+            {
+                "id": -300,
+                "timezone": "America/Argentina/Tucuman",
+                "name": "(UTC -03:00) Tucuman (TM) (Argentina, Tucuman)"
+            },
+            {
+                "id": -230,
+                "timezone": "America/St_Johns",
+                "name": "(UTC -02:30) Newfoundland, Labrador (SE) (St. Johns)"
+            },
+            {
+                "id": -200,
+                "timezone": "America/Noronha",
+                "name": "(UTC -02:00) Atlantic islands (Noronha)"
+            },
+            {
+                "id": -200,
+                "timezone": "America/Miquelon",
+                "name": "(UTC -02:00) Miquelon"
+            },
+            {
+                "id": -200,
+                "timezone": "Atlantic/South_Georgia",
+                "name": "(UTC -02:00) South Georgia"
+            },
+            {
+                "id": -100,
+                "timezone": "Atlantic/Cape_Verde",
+                "name": "(UTC -01:00) Cape Verde"
+            },
+            {
+                "id": -100,
+                "timezone": "America/Nuuk",
+                "name": "(UTC -01:00) most of Greenland (Nuuk)"
+            },
+            {
+                "id": -100,
+                "timezone": "America/Scoresbysund",
+                "name": "(UTC -01:00) Scoresbysund/Ittoqqortoormiit (Scoresbysund)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Abidjan",
+                "name": "(UTC +00:00) Abidjan"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Accra",
+                "name": "(UTC +00:00) Accra"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Azores",
+                "name": "(UTC +00:00) Azores (Azores)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Bamako",
+                "name": "(UTC +00:00) Bamako"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Banjul",
+                "name": "(UTC +00:00) Banjul"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Bissau",
+                "name": "(UTC +00:00) Bissau"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Conakry",
+                "name": "(UTC +00:00) Conakry"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Dakar",
+                "name": "(UTC +00:00) Dakar"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Freetown",
+                "name": "(UTC +00:00) Freetown"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Lome",
+                "name": "(UTC +00:00) Lome"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Monrovia",
+                "name": "(UTC +00:00) Monrovia"
+            },
+            {
+                "id": 0,
+                "timezone": "America/Danmarkshavn",
+                "name": "(UTC +00:00) National Park (east coast) (Danmarkshavn)"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Nouakchott",
+                "name": "(UTC +00:00) Nouakchott"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Ouagadougou",
+                "name": "(UTC +00:00) Ouagadougou"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/Reykjavik",
+                "name": "(UTC +00:00) Reykjavik"
+            },
+            {
+                "id": 0,
+                "timezone": "Africa/Sao_Tome",
+                "name": "(UTC +00:00) Sao Tome"
+            },
+            {
+                "id": 0,
+                "timezone": "Atlantic/St_Helena",
+                "name": "(UTC +00:00) St. Helena"
+            },
+            {
+                "id": 0,
+                "timezone": "UTC",
+                "name": "(UTC) Universal Time Coordinated"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Algiers",
+                "name": "(UTC +01:00) Algiers"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Bangui",
+                "name": "(UTC +01:00) Bangui"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Brazzaville",
+                "name": "(UTC +01:00) Brazzaville"
+            },
+            {
+                "id": 100,
+                "timezone": "Atlantic/Canary",
+                "name": "(UTC +01:00) Canary Islands (Canary)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Casablanca",
+                "name": "(UTC +01:00) Casablanca"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Kinshasa",
+                "name": "(UTC +01:00) Dem. Rep. of Congo (west) (Kinshasa)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Douala",
+                "name": "(UTC +01:00) Douala"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Dublin",
+                "name": "(UTC +01:00) Dublin"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/El_Aaiun",
+                "name": "(UTC +01:00) El Aaiun"
+            },
+            {
+                "id": 100,
+                "timezone": "Atlantic/Faroe",
+                "name": "(UTC +01:00) Faroe"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Guernsey",
+                "name": "(UTC +01:00) Guernsey"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Isle_of_Man",
+                "name": "(UTC +01:00) Isle of Man"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Jersey",
+                "name": "(UTC +01:00) Jersey"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Lagos",
+                "name": "(UTC +01:00) Lagos"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Libreville",
+                "name": "(UTC +01:00) Libreville"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/London",
+                "name": "(UTC +01:00) London"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Luanda",
+                "name": "(UTC +01:00) Luanda"
+            },
+            {
+                "id": 100,
+                "timezone": "Atlantic/Madeira",
+                "name": "(UTC +01:00) Madeira Islands (Madeira)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Malabo",
+                "name": "(UTC +01:00) Malabo"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Ndjamena",
+                "name": "(UTC +01:00) Ndjamena"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Niamey",
+                "name": "(UTC +01:00) Niamey"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Porto-Novo",
+                "name": "(UTC +01:00) Porto-Novo"
+            },
+            {
+                "id": 100,
+                "timezone": "Europe/Lisbon",
+                "name": "(UTC +01:00) Portugal (mainland) (Lisbon)"
+            },
+            {
+                "id": 100,
+                "timezone": "Africa/Tunis",
+                "name": "(UTC +01:00) Tunis"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Amsterdam",
+                "name": "(UTC +02:00) Amsterdam"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Andorra",
+                "name": "(UTC +02:00) Andorra"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Belgrade",
+                "name": "(UTC +02:00) Belgrade"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Blantyre",
+                "name": "(UTC +02:00) Blantyre"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Bratislava",
+                "name": "(UTC +02:00) Bratislava"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Brussels",
+                "name": "(UTC +02:00) Brussels"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Budapest",
+                "name": "(UTC +02:00) Budapest"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Bujumbura",
+                "name": "(UTC +02:00) Bujumbura"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Busingen",
+                "name": "(UTC +02:00) Busingen (Busingen)"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Ceuta",
+                "name": "(UTC +02:00) Ceuta, Melilla (Ceuta)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Copenhagen",
+                "name": "(UTC +02:00) Copenhagen"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Lubumbashi",
+                "name": "(UTC +02:00) Dem. Rep. of Congo (east) (Lubumbashi)"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Gaborone",
+                "name": "(UTC +02:00) Gaborone"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Gibraltar",
+                "name": "(UTC +02:00) Gibraltar"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Harare",
+                "name": "(UTC +02:00) Harare"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Johannesburg",
+                "name": "(UTC +02:00) Johannesburg"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Juba",
+                "name": "(UTC +02:00) Juba"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Khartoum",
+                "name": "(UTC +02:00) Khartoum"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Kigali",
+                "name": "(UTC +02:00) Kigali"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Ljubljana",
+                "name": "(UTC +02:00) Ljubljana"
+            },
+            {
+                "id": 200,
+                "timezone": "Arctic/Longyearbyen",
+                "name": "(UTC +02:00) Longyearbyen"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Lusaka",
+                "name": "(UTC +02:00) Lusaka"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Luxembourg",
+                "name": "(UTC +02:00) Luxembourg"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Malta",
+                "name": "(UTC +02:00) Malta"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Maputo",
+                "name": "(UTC +02:00) Maputo"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Maseru",
+                "name": "(UTC +02:00) Maseru"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Mbabane",
+                "name": "(UTC +02:00) Mbabane"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Monaco",
+                "name": "(UTC +02:00) Monaco"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Berlin",
+                "name": "(UTC +02:00) most of Germany (Berlin)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Kaliningrad",
+                "name": "(UTC +02:00) MSK-01 - Kaliningrad (Kaliningrad)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Oslo",
+                "name": "(UTC +02:00) Oslo"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Paris",
+                "name": "(UTC +02:00) Paris"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Podgorica",
+                "name": "(UTC +02:00) Podgorica"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Prague",
+                "name": "(UTC +02:00) Prague"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Rome",
+                "name": "(UTC +02:00) Rome"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/San_Marino",
+                "name": "(UTC +02:00) San Marino"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Sarajevo",
+                "name": "(UTC +02:00) Sarajevo"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Skopje",
+                "name": "(UTC +02:00) Skopje"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Madrid",
+                "name": "(UTC +02:00) Spain (mainland) (Madrid)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Stockholm",
+                "name": "(UTC +02:00) Stockholm"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Tirane",
+                "name": "(UTC +02:00) Tirane"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Tripoli",
+                "name": "(UTC +02:00) Tripoli"
+            },
+            {
+                "id": 200,
+                "timezone": "Antarctica/Troll",
+                "name": "(UTC +02:00) Troll (Troll)"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Vaduz",
+                "name": "(UTC +02:00) Vaduz"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Vatican",
+                "name": "(UTC +02:00) Vatican"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Vienna",
+                "name": "(UTC +02:00) Vienna"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Warsaw",
+                "name": "(UTC +02:00) Warsaw"
+            },
+            {
+                "id": 200,
+                "timezone": "Africa/Windhoek",
+                "name": "(UTC +02:00) Windhoek"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Zagreb",
+                "name": "(UTC +02:00) Zagreb"
+            },
+            {
+                "id": 200,
+                "timezone": "Europe/Zurich",
+                "name": "(UTC +02:00) Zurich"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Addis_Ababa",
+                "name": "(UTC +03:00) Addis Ababa"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Aden",
+                "name": "(UTC +03:00) Aden"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Amman",
+                "name": "(UTC +03:00) Amman"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Antananarivo",
+                "name": "(UTC +03:00) Antananarivo"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Asmara",
+                "name": "(UTC +03:00) Asmara"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Athens",
+                "name": "(UTC +03:00) Athens"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Baghdad",
+                "name": "(UTC +03:00) Baghdad"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Bahrain",
+                "name": "(UTC +03:00) Bahrain"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Beirut",
+                "name": "(UTC +03:00) Beirut"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Bucharest",
+                "name": "(UTC +03:00) Bucharest"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Cairo",
+                "name": "(UTC +03:00) Cairo"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Chisinau",
+                "name": "(UTC +03:00) Chisinau"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Comoro",
+                "name": "(UTC +03:00) Comoro"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Simferopol",
+                "name": "(UTC +03:00) Crimea (Simferopol)"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Damascus",
+                "name": "(UTC +03:00) Damascus"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Dar_es_Salaam",
+                "name": "(UTC +03:00) Dar es Salaam"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Djibouti",
+                "name": "(UTC +03:00) Djibouti"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Gaza",
+                "name": "(UTC +03:00) Gaza Strip (Gaza)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Helsinki",
+                "name": "(UTC +03:00) Helsinki"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Istanbul",
+                "name": "(UTC +03:00) Istanbul"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Jerusalem",
+                "name": "(UTC +03:00) Jerusalem"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Kampala",
+                "name": "(UTC +03:00) Kampala"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Kuwait",
+                "name": "(UTC +03:00) Kuwait"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Mariehamn",
+                "name": "(UTC +03:00) Mariehamn"
+            },
+            {
+                "id": 300,
+                "timezone": "Indian/Mayotte",
+                "name": "(UTC +03:00) Mayotte"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Minsk",
+                "name": "(UTC +03:00) Minsk"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Mogadishu",
+                "name": "(UTC +03:00) Mogadishu"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Nicosia",
+                "name": "(UTC +03:00) most of Cyprus (Nicosia)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Kyiv",
+                "name": "(UTC +03:00) most of Ukraine (Kyiv)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Kirov",
+                "name": "(UTC +03:00) MSK+00 - Kirov (Kirov)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Moscow",
+                "name": "(UTC +03:00) MSK+00 - Moscow area (Moscow)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Volgograd",
+                "name": "(UTC +03:00) MSK+00 - Volgograd (Volgograd)"
+            },
+            {
+                "id": 300,
+                "timezone": "Africa/Nairobi",
+                "name": "(UTC +03:00) Nairobi"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Famagusta",
+                "name": "(UTC +03:00) Northern Cyprus (Famagusta)"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Qatar",
+                "name": "(UTC +03:00) Qatar"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Riga",
+                "name": "(UTC +03:00) Riga"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Riyadh",
+                "name": "(UTC +03:00) Riyadh"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Sofia",
+                "name": "(UTC +03:00) Sofia"
+            },
+            {
+                "id": 300,
+                "timezone": "Antarctica/Syowa",
+                "name": "(UTC +03:00) Syowa (Syowa)"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Tallinn",
+                "name": "(UTC +03:00) Tallinn"
+            },
+            {
+                "id": 300,
+                "timezone": "Europe/Vilnius",
+                "name": "(UTC +03:00) Vilnius"
+            },
+            {
+                "id": 300,
+                "timezone": "Asia/Hebron",
+                "name": "(UTC +03:00) West Bank (Hebron)"
+            },
+            {
+                "id": 330,
+                "timezone": "Asia/Tehran",
+                "name": "(UTC +03:30) Tehran"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Baku",
+                "name": "(UTC +04:00) Baku"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Dubai",
+                "name": "(UTC +04:00) Dubai"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Mahe",
+                "name": "(UTC +04:00) Mahe"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Mauritius",
+                "name": "(UTC +04:00) Mauritius"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Astrakhan",
+                "name": "(UTC +04:00) MSK+01 - Astrakhan (Astrakhan)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Samara",
+                "name": "(UTC +04:00) MSK+01 - Samara, Udmurtia (Samara)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Saratov",
+                "name": "(UTC +04:00) MSK+01 - Saratov (Saratov)"
+            },
+            {
+                "id": 400,
+                "timezone": "Europe/Ulyanovsk",
+                "name": "(UTC +04:00) MSK+01 - Ulyanovsk (Ulyanovsk)"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Muscat",
+                "name": "(UTC +04:00) Muscat"
+            },
+            {
+                "id": 400,
+                "timezone": "Indian/Reunion",
+                "name": "(UTC +04:00) Reunion"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Tbilisi",
+                "name": "(UTC +04:00) Tbilisi"
+            },
+            {
+                "id": 400,
+                "timezone": "Asia/Yerevan",
+                "name": "(UTC +04:00) Yerevan"
+            },
+            {
+                "id": 430,
+                "timezone": "Asia/Kabul",
+                "name": "(UTC +04:30) Kabul"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Aqtobe",
+                "name": "(UTC +05:00) Aqtobe/Aktobe (Aqtobe)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Ashgabat",
+                "name": "(UTC +05:00) Ashgabat"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Atyrau",
+                "name": "(UTC +05:00) Atyrau/Atirau/Gur'yev (Atyrau)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Dushanbe",
+                "name": "(UTC +05:00) Dushanbe"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Karachi",
+                "name": "(UTC +05:00) Karachi"
+            },
+            {
+                "id": 500,
+                "timezone": "Indian/Kerguelen",
+                "name": "(UTC +05:00) Kerguelen"
+            },
+            {
+                "id": 500,
+                "timezone": "Indian/Maldives",
+                "name": "(UTC +05:00) Maldives"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Aqtau",
+                "name": "(UTC +05:00) Mangghystau/Mankistau (Aqtau)"
+            },
+            {
+                "id": 500,
+                "timezone": "Antarctica/Mawson",
+                "name": "(UTC +05:00) Mawson (Mawson)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Almaty",
+                "name": "(UTC +05:00) most of Kazakhstan (Almaty)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Yekaterinburg",
+                "name": "(UTC +05:00) MSK+02 - Urals (Yekaterinburg)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Qostanay",
+                "name": "(UTC +05:00) Qostanay/Kostanay/Kustanay (Qostanay)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Qyzylorda",
+                "name": "(UTC +05:00) Qyzylorda/Kyzylorda/Kzyl-Orda (Qyzylorda)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Tashkent",
+                "name": "(UTC +05:00) Uzbekistan (east) (Tashkent)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Samarkand",
+                "name": "(UTC +05:00) Uzbekistan (west) (Samarkand)"
+            },
+            {
+                "id": 500,
+                "timezone": "Antarctica/Vostok",
+                "name": "(UTC +05:00) Vostok (Vostok)"
+            },
+            {
+                "id": 500,
+                "timezone": "Asia/Oral",
+                "name": "(UTC +05:00) West Kazakhstan (Oral)"
+            },
+            {
+                "id": 530,
+                "timezone": "Asia/Colombo",
+                "name": "(UTC +05:30) Colombo"
+            },
+            {
+                "id": 530,
+                "timezone": "Asia/Kolkata",
+                "name": "(UTC +05:30) Kolkata"
+            },
+            {
+                "id": 545,
+                "timezone": "Asia/Kathmandu",
+                "name": "(UTC +05:45) Kathmandu"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Bishkek",
+                "name": "(UTC +06:00) Bishkek"
+            },
+            {
+                "id": 600,
+                "timezone": "Indian/Chagos",
+                "name": "(UTC +06:00) Chagos"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Dhaka",
+                "name": "(UTC +06:00) Dhaka"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Omsk",
+                "name": "(UTC +06:00) MSK+03 - Omsk (Omsk)"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Thimphu",
+                "name": "(UTC +06:00) Thimphu"
+            },
+            {
+                "id": 600,
+                "timezone": "Asia/Urumqi",
+                "name": "(UTC +06:00) Xinjiang Time (Urumqi)"
+            },
+            {
+                "id": 630,
+                "timezone": "Indian/Cocos",
+                "name": "(UTC +06:30) Cocos"
+            },
+            {
+                "id": 630,
+                "timezone": "Asia/Yangon",
+                "name": "(UTC +06:30) Yangon"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Bangkok",
+                "name": "(UTC +07:00) Bangkok"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Hovd",
+                "name": "(UTC +07:00) Bayan-Olgii, Hovd, Uvs (Hovd)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Pontianak",
+                "name": "(UTC +07:00) Borneo (west, central) (Pontianak)"
+            },
+            {
+                "id": 700,
+                "timezone": "Indian/Christmas",
+                "name": "(UTC +07:00) Christmas"
+            },
+            {
+                "id": 700,
+                "timezone": "Antarctica/Davis",
+                "name": "(UTC +07:00) Davis (Davis)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Ho_Chi_Minh",
+                "name": "(UTC +07:00) Ho Chi Minh"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Jakarta",
+                "name": "(UTC +07:00) Java, Sumatra (Jakarta)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Barnaul",
+                "name": "(UTC +07:00) MSK+04 - Altai (Barnaul)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Novokuznetsk",
+                "name": "(UTC +07:00) MSK+04 - Kemerovo (Novokuznetsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Krasnoyarsk",
+                "name": "(UTC +07:00) MSK+04 - Krasnoyarsk area (Krasnoyarsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Novosibirsk",
+                "name": "(UTC +07:00) MSK+04 - Novosibirsk (Novosibirsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Tomsk",
+                "name": "(UTC +07:00) MSK+04 - Tomsk (Tomsk)"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Phnom_Penh",
+                "name": "(UTC +07:00) Phnom Penh"
+            },
+            {
+                "id": 700,
+                "timezone": "Asia/Vientiane",
+                "name": "(UTC +07:00) Vientiane"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Shanghai",
+                "name": "(UTC +08:00) Beijing Time (Shanghai)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Makassar",
+                "name": "(UTC +08:00) Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west) (Makassar)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Brunei",
+                "name": "(UTC +08:00) Brunei"
+            },
+            {
+                "id": 800,
+                "timezone": "Antarctica/Casey",
+                "name": "(UTC +08:00) Casey (Casey)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Hong_Kong",
+                "name": "(UTC +08:00) Hong Kong"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Macau",
+                "name": "(UTC +08:00) Macau"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Kuala_Lumpur",
+                "name": "(UTC +08:00) Malaysia (peninsula) (Kuala Lumpur)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Manila",
+                "name": "(UTC +08:00) Manila"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Ulaanbaatar",
+                "name": "(UTC +08:00) most of Mongolia (Ulaanbaatar)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Irkutsk",
+                "name": "(UTC +08:00) MSK+05 - Irkutsk, Buryatia (Irkutsk)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Kuching",
+                "name": "(UTC +08:00) Sabah, Sarawak (Kuching)"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Singapore",
+                "name": "(UTC +08:00) Singapore"
+            },
+            {
+                "id": 800,
+                "timezone": "Asia/Taipei",
+                "name": "(UTC +08:00) Taipei"
+            },
+            {
+                "id": 800,
+                "timezone": "Australia/Perth",
+                "name": "(UTC +08:00) Western Australia (most areas) (Perth)"
+            },
+            {
+                "id": 845,
+                "timezone": "Australia/Eucla",
+                "name": "(UTC +08:45) Western Australia (Eucla) (Eucla)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Dili",
+                "name": "(UTC +09:00) Dili"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Yakutsk",
+                "name": "(UTC +09:00) MSK+06 - Lena River (Yakutsk)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Khandyga",
+                "name": "(UTC +09:00) MSK+06 - Tomponsky, Ust-Maysky (Khandyga)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Chita",
+                "name": "(UTC +09:00) MSK+06 - Zabaykalsky (Chita)"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Jayapura",
+                "name": "(UTC +09:00) New Guinea (West Papua / Irian Jaya), Malukus/Moluccas (Jayapura)"
+            },
+            {
+                "id": 900,
+                "timezone": "Pacific/Palau",
+                "name": "(UTC +09:00) Palau"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Pyongyang",
+                "name": "(UTC +09:00) Pyongyang"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Seoul",
+                "name": "(UTC +09:00) Seoul"
+            },
+            {
+                "id": 900,
+                "timezone": "Asia/Tokyo",
+                "name": "(UTC +09:00) Tokyo"
+            },
+            {
+                "id": 930,
+                "timezone": "Australia/Broken_Hill",
+                "name": "(UTC +09:30) New South Wales (Yancowinna) (Broken Hill)"
+            },
+            {
+                "id": 930,
+                "timezone": "Australia/Darwin",
+                "name": "(UTC +09:30) Northern Territory (Darwin)"
+            },
+            {
+                "id": 930,
+                "timezone": "Australia/Adelaide",
+                "name": "(UTC +09:30) South Australia (Adelaide)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Chuuk",
+                "name": "(UTC +10:00) Chuuk/Truk, Yap (Chuuk)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Antarctica/DumontDUrville",
+                "name": "(UTC +10:00) Dumont-d'Urville (DumontDUrville)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Guam",
+                "name": "(UTC +10:00) Guam"
+            },
+            {
+                "id": 1000,
+                "timezone": "Antarctica/Macquarie",
+                "name": "(UTC +10:00) Macquarie Island (Macquarie)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Port_Moresby",
+                "name": "(UTC +10:00) most of Papua New Guinea (Port Moresby)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Asia/Vladivostok",
+                "name": "(UTC +10:00) MSK+07 - Amur River (Vladivostok)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Asia/Ust-Nera",
+                "name": "(UTC +10:00) MSK+07 - Oymyakonsky (Ust-Nera)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Sydney",
+                "name": "(UTC +10:00) New South Wales (most areas) (Sydney)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Brisbane",
+                "name": "(UTC +10:00) Queensland (most areas) (Brisbane)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Lindeman",
+                "name": "(UTC +10:00) Queensland (Whitsunday Islands) (Lindeman)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Pacific/Saipan",
+                "name": "(UTC +10:00) Saipan"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Hobart",
+                "name": "(UTC +10:00) Tasmania (Hobart)"
+            },
+            {
+                "id": 1000,
+                "timezone": "Australia/Melbourne",
+                "name": "(UTC +10:00) Victoria (Melbourne)"
+            },
+            {
+                "id": 1030,
+                "timezone": "Australia/Lord_Howe",
+                "name": "(UTC +10:30) Lord Howe Island (Lord Howe)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Bougainville",
+                "name": "(UTC +11:00) Bougainville (Bougainville)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Efate",
+                "name": "(UTC +11:00) Efate"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Guadalcanal",
+                "name": "(UTC +11:00) Guadalcanal"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Kosrae",
+                "name": "(UTC +11:00) Kosrae (Kosrae)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Magadan",
+                "name": "(UTC +11:00) MSK+08 - Magadan (Magadan)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Srednekolymsk",
+                "name": "(UTC +11:00) MSK+08 - Sakha (E), N Kuril Is (Srednekolymsk)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Asia/Sakhalin",
+                "name": "(UTC +11:00) MSK+08 - Sakhalin Island (Sakhalin)"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Norfolk",
+                "name": "(UTC +11:00) Norfolk"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Noumea",
+                "name": "(UTC +11:00) Noumea"
+            },
+            {
+                "id": 1100,
+                "timezone": "Pacific/Pohnpei",
+                "name": "(UTC +11:00) Pohnpei/Ponape (Pohnpei)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Fiji",
+                "name": "(UTC +12:00) Fiji"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Funafuti",
+                "name": "(UTC +12:00) Funafuti"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Tarawa",
+                "name": "(UTC +12:00) Gilbert Islands (Tarawa)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Kwajalein",
+                "name": "(UTC +12:00) Kwajalein (Kwajalein)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Majuro",
+                "name": "(UTC +12:00) most of Marshall Islands (Majuro)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Auckland",
+                "name": "(UTC +12:00) most of New Zealand (Auckland)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Asia/Anadyr",
+                "name": "(UTC +12:00) MSK+09 - Bering Sea (Anadyr)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Asia/Kamchatka",
+                "name": "(UTC +12:00) MSK+09 - Kamchatka (Kamchatka)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Nauru",
+                "name": "(UTC +12:00) Nauru"
+            },
+            {
+                "id": 1200,
+                "timezone": "Antarctica/McMurdo",
+                "name": "(UTC +12:00) New Zealand time - McMurdo, South Pole (McMurdo)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Wake",
+                "name": "(UTC +12:00) Wake Island (Wake)"
+            },
+            {
+                "id": 1200,
+                "timezone": "Pacific/Wallis",
+                "name": "(UTC +12:00) Wallis"
+            },
+            {
+                "id": 1245,
+                "timezone": "Pacific/Chatham",
+                "name": "(UTC +12:45) Chatham Islands (Chatham)"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Apia",
+                "name": "(UTC +13:00) Apia"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Fakaofo",
+                "name": "(UTC +13:00) Fakaofo"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Kanton",
+                "name": "(UTC +13:00) Phoenix Islands (Kanton)"
+            },
+            {
+                "id": 1300,
+                "timezone": "Pacific/Tongatapu",
+                "name": "(UTC +13:00) Tongatapu"
+            },
+            {
+                "id": 1400,
+                "timezone": "Pacific/Kiritimati",
+                "name": "(UTC +14:00) Line Islands (Kiritimati)"
+            }
+        ]
+    }
+]

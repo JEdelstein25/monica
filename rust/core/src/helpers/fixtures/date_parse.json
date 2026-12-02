@@ -1,0 +1,743 @@
+{
+    "now": "2026-12-01 10:20:30",
+    "cases": [
+        {
+            "input": "2017-01-22 17:56:03",
+            "timezone": null,
+            "date_time": "2017-01-22T17:56:03.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T22:56:03.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-22T12:26:03.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "2017-01-22",
+            "timezone": null,
+            "date_time": "2017-01-22T00:00:00.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T05:00:00.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-21T18:30:00.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "20190120T232144Z",
+            "timezone": null,
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-20T00:00:00+00:00"
+        },
+        {
+            "input": "20190120T232144Z",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "20190120T232144Z",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "20190120T232144",
+            "timezone": null,
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-20T00:00:00+00:00"
+        },
+        {
+            "input": "20190120T232144",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-21T04:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "20190120T232144",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T17:51:44.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44Z",
+            "timezone": null,
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-20T00:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44Z",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44Z",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T23:21:44.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44+02:00",
+            "timezone": null,
+            "date_time": "2019-01-20T21:21:44.000000+00:00",
+            "date": "2019-01-19T22:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44+02:00",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-20T21:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44+02:00",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T21:21:44.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44-0500",
+            "timezone": null,
+            "date_time": "2019-01-21T04:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44-0500",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-21T04:21:44.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44-0500",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-21T04:21:44.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44.123456Z",
+            "timezone": null,
+            "date_time": "2019-01-20T23:21:44.123456+00:00",
+            "date": "2019-01-20T00:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44.123456Z",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-20T23:21:44.123456+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20T23:21:44.123456Z",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T23:21:44.123456+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00.000Z",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00.000Z",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00.000Z",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "2019-01-20 23:21",
+            "timezone": null,
+            "date_time": "2019-01-20T23:21:00.000000+00:00",
+            "date": "2019-01-20T00:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20 23:21",
+            "timezone": "America/New_York",
+            "date_time": "2019-01-21T04:21:00.000000+00:00",
+            "date": "2019-01-20T05:00:00+00:00"
+        },
+        {
+            "input": "2019-01-20 23:21",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2019-01-20T17:51:00.000000+00:00",
+            "date": "2019-01-19T18:30:00+00:00"
+        },
+        {
+            "input": "2017-01-22T17:56",
+            "timezone": null,
+            "date_time": "2017-01-22T17:56:00.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22T17:56",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T22:56:00.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22T17:56",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-22T12:26:00.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "19810329",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "19810329",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "19810329",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "1981-03-29T00:00:00",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "1981-3-9",
+            "timezone": null,
+            "date_time": "1981-03-09T00:00:00.000000+00:00",
+            "date": "1981-03-09T00:00:00+00:00"
+        },
+        {
+            "input": "1981-3-9",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-09T05:00:00.000000+00:00",
+            "date": "1981-03-09T05:00:00+00:00"
+        },
+        {
+            "input": "1981-3-9",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-08T18:30:00.000000+00:00",
+            "date": "1981-03-08T18:30:00+00:00"
+        },
+        {
+            "input": "2017/01/22",
+            "timezone": null,
+            "date_time": "2017-01-22T00:00:00.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "2017/01/22",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T05:00:00.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017/01/22",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-21T18:30:00.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "03/29/1981",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "03/29/1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "03/29/1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "29.03.1981",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "29.03.1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "29.03.1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "22-01-2017",
+            "timezone": null,
+            "date_time": "2017-01-22T00:00:00.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "22-01-2017",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T05:00:00.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "22-01-2017",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-21T18:30:00.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "March 29, 1981",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "March 29, 1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "March 29, 1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "29 March 1981",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "29 March 1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "29 March 1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "Mar 29 1981",
+            "timezone": null,
+            "date_time": "1981-03-29T00:00:00.000000+00:00",
+            "date": "1981-03-29T00:00:00+00:00"
+        },
+        {
+            "input": "Mar 29 1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-03-29T05:00:00.000000+00:00",
+            "date": "1981-03-29T05:00:00+00:00"
+        },
+        {
+            "input": "Mar 29 1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-03-28T18:30:00.000000+00:00",
+            "date": "1981-03-28T18:30:00+00:00"
+        },
+        {
+            "input": "sept 3 2001",
+            "timezone": null,
+            "date_time": "2001-09-03T00:00:00.000000+00:00",
+            "date": "2001-09-03T00:00:00+00:00"
+        },
+        {
+            "input": "sept 3 2001",
+            "timezone": "America/New_York",
+            "date_time": "2001-09-03T04:00:00.000000+00:00",
+            "date": "2001-09-03T04:00:00+00:00"
+        },
+        {
+            "input": "sept 3 2001",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2001-09-02T18:30:00.000000+00:00",
+            "date": "2001-09-02T18:30:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 UTC",
+            "timezone": null,
+            "date_time": "2017-01-22T17:56:03.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 UTC",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T17:56:03.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 UTC",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-22T17:56:03.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 Europe/Paris",
+            "timezone": null,
+            "date_time": "2017-01-22T16:56:03.000000+00:00",
+            "date": "2017-01-21T23:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 Europe/Paris",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T16:56:03.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": "2017-01-22 17:56:03 Europe/Paris",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-22T16:56:03.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": " 2017-01-22 ",
+            "timezone": null,
+            "date_time": "2017-01-22T00:00:00.000000+00:00",
+            "date": "2017-01-22T00:00:00+00:00"
+        },
+        {
+            "input": " 2017-01-22 ",
+            "timezone": "America/New_York",
+            "date_time": "2017-01-22T05:00:00.000000+00:00",
+            "date": "2017-01-22T05:00:00+00:00"
+        },
+        {
+            "input": " 2017-01-22 ",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-01-21T18:30:00.000000+00:00",
+            "date": "2017-01-21T18:30:00+00:00"
+        },
+        {
+            "input": "2017-02-30",
+            "timezone": null,
+            "date_time": "2017-03-02T00:00:00.000000+00:00",
+            "date": "2017-03-02T00:00:00+00:00"
+        },
+        {
+            "input": "2017-02-30",
+            "timezone": "America/New_York",
+            "date_time": "2017-03-02T05:00:00.000000+00:00",
+            "date": "2017-03-02T05:00:00+00:00"
+        },
+        {
+            "input": "2017-02-30",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-03-01T18:30:00.000000+00:00",
+            "date": "2017-03-01T18:30:00+00:00"
+        },
+        {
+            "input": "2017-02-29",
+            "timezone": null,
+            "date_time": "2017-03-01T00:00:00.000000+00:00",
+            "date": "2017-03-01T00:00:00+00:00"
+        },
+        {
+            "input": "2017-02-29",
+            "timezone": "America/New_York",
+            "date_time": "2017-03-01T05:00:00.000000+00:00",
+            "date": "2017-03-01T05:00:00+00:00"
+        },
+        {
+            "input": "2017-02-29",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2017-02-28T18:30:00.000000+00:00",
+            "date": "2017-02-28T18:30:00+00:00"
+        },
+        {
+            "input": "0000-00-00",
+            "timezone": null,
+            "date_time": "-0001-11-30T00:00:00.000000+00:00",
+            "date": "-0001-11-30T00:00:00+00:00"
+        },
+        {
+            "input": "0000-00-00",
+            "timezone": "America/New_York",
+            "date_time": "-0001-11-30T04:56:02.000000+00:00",
+            "date": "-0001-11-30T04:56:02+00:00"
+        },
+        {
+            "input": "0000-00-00",
+            "timezone": "Asia/Kolkata",
+            "date_time": "-0001-11-29T18:06:32.000000+00:00",
+            "date": "-0001-11-29T18:06:32+00:00"
+        },
+        {
+            "input": "1900-01-01",
+            "timezone": null,
+            "date_time": "1900-01-01T00:00:00.000000+00:00",
+            "date": "1900-01-01T00:00:00+00:00"
+        },
+        {
+            "input": "1900-01-01",
+            "timezone": "America/New_York",
+            "date_time": "1900-01-01T05:00:00.000000+00:00",
+            "date": "1900-01-01T05:00:00+00:00"
+        },
+        {
+            "input": "1900-01-01",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1899-12-31T18:38:50.000000+00:00",
+            "date": "1899-12-31T18:38:50+00:00"
+        },
+        {
+            "input": "",
+            "timezone": null,
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-12-01T00:00:00+00:00"
+        },
+        {
+            "input": "",
+            "timezone": "America/New_York",
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-12-01T05:00:00+00:00"
+        },
+        {
+            "input": "",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-11-30T18:30:00+00:00"
+        },
+        {
+            "input": "now",
+            "timezone": null,
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-12-01T00:00:00+00:00"
+        },
+        {
+            "input": "now",
+            "timezone": "America/New_York",
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-12-01T05:00:00+00:00"
+        },
+        {
+            "input": "now",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2026-12-01T10:20:30.000000+00:00",
+            "date": "2026-11-30T18:30:00+00:00"
+        },
+        {
+            "input": "today",
+            "timezone": null,
+            "date_time": "2026-12-01T00:00:00.000000+00:00",
+            "date": "2026-12-01T00:00:00+00:00"
+        },
+        {
+            "input": "today",
+            "timezone": "America/New_York",
+            "date_time": "2026-12-01T05:00:00.000000+00:00",
+            "date": "2026-12-01T05:00:00+00:00"
+        },
+        {
+            "input": "today",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2026-11-30T18:30:00.000000+00:00",
+            "date": "2026-11-30T18:30:00+00:00"
+        },
+        {
+            "input": "tomorrow",
+            "timezone": null,
+            "date_time": "2026-12-02T00:00:00.000000+00:00",
+            "date": "2026-12-02T00:00:00+00:00"
+        },
+        {
+            "input": "tomorrow",
+            "timezone": "America/New_York",
+            "date_time": "2026-12-02T05:00:00.000000+00:00",
+            "date": "2026-12-02T05:00:00+00:00"
+        },
+        {
+            "input": "tomorrow",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2026-12-01T18:30:00.000000+00:00",
+            "date": "2026-12-01T18:30:00+00:00"
+        },
+        {
+            "input": "yesterday",
+            "timezone": null,
+            "date_time": "2026-11-30T00:00:00.000000+00:00",
+            "date": "2026-11-30T00:00:00+00:00"
+        },
+        {
+            "input": "yesterday",
+            "timezone": "America/New_York",
+            "date_time": "2026-11-30T05:00:00.000000+00:00",
+            "date": "2026-11-30T05:00:00+00:00"
+        },
+        {
+            "input": "yesterday",
+            "timezone": "Asia/Kolkata",
+            "date_time": "2026-11-29T18:30:00.000000+00:00",
+            "date": "2026-11-29T18:30:00+00:00"
+        },
+        {
+            "input": "xF 2017",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "xF 2017",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "xF 2017",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-13-01",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-13-01",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-13-01",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "--0329",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "--0329",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "--0329",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "1981-03-29 25:00:00",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "1981-03-29 25:00:00",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "1981-03-29 25:00:00",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-01-32",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-01-32",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "2017-01-32",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "abc",
+            "timezone": null,
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "abc",
+            "timezone": "America/New_York",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "abc",
+            "timezone": "Asia/Kolkata",
+            "date_time": null,
+            "date": null
+        },
+        {
+            "input": "1981",
+            "timezone": null,
+            "date_time": "1981-12-01T10:20:30.000000+00:00",
+            "date": "1981-12-01T00:00:00+00:00"
+        },
+        {
+            "input": "1981",
+            "timezone": "America/New_York",
+            "date_time": "1981-12-01T10:20:30.000000+00:00",
+            "date": "1981-12-01T05:00:00+00:00"
+        },
+        {
+            "input": "1981",
+            "timezone": "Asia/Kolkata",
+            "date_time": "1981-12-01T10:20:30.000000+00:00",
+            "date": "1981-11-30T18:30:00+00:00"
+        }
+    ]
+}

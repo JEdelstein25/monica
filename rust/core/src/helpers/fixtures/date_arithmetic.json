@@ -1,0 +1,786 @@
+{
+    "cases": [
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "week",
+            "number": 1,
+            "output": "2017-01-29 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "week",
+            "number": 2,
+            "output": "2017-02-05 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "week",
+            "number": 13,
+            "output": "2017-04-23 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "week",
+            "number": 0,
+            "output": "2017-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "week",
+            "number": -1,
+            "output": "2017-01-15 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "month",
+            "number": 1,
+            "output": "2017-02-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "month",
+            "number": 2,
+            "output": "2017-03-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "month",
+            "number": 13,
+            "output": "2018-02-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "month",
+            "number": 0,
+            "output": "2017-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "month",
+            "number": -1,
+            "output": "2016-12-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "year",
+            "number": 1,
+            "output": "2018-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "year",
+            "number": 2,
+            "output": "2019-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "year",
+            "number": 13,
+            "output": "2030-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "year",
+            "number": 0,
+            "output": "2017-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "year",
+            "number": -1,
+            "output": "2016-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "day",
+            "number": 1,
+            "output": "2018-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "day",
+            "number": 2,
+            "output": "2019-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "day",
+            "number": 13,
+            "output": "2030-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "day",
+            "number": 0,
+            "output": "2017-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "day",
+            "number": -1,
+            "output": "2016-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "",
+            "number": 1,
+            "output": "2018-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "",
+            "number": 2,
+            "output": "2019-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "",
+            "number": 13,
+            "output": "2030-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "",
+            "number": 0,
+            "output": "2017-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-22 17:56:03",
+            "frequency": "",
+            "number": -1,
+            "output": "2016-01-22 17:56:03"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "week",
+            "number": 1,
+            "output": "2017-02-07 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "week",
+            "number": 2,
+            "output": "2017-02-14 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "week",
+            "number": 13,
+            "output": "2017-05-02 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "week",
+            "number": 0,
+            "output": "2017-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "week",
+            "number": -1,
+            "output": "2017-01-24 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "month",
+            "number": 1,
+            "output": "2017-03-03 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "month",
+            "number": 2,
+            "output": "2017-03-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "month",
+            "number": 13,
+            "output": "2018-03-03 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "month",
+            "number": 0,
+            "output": "2017-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "month",
+            "number": -1,
+            "output": "2016-12-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "year",
+            "number": 1,
+            "output": "2018-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "year",
+            "number": 2,
+            "output": "2019-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "year",
+            "number": 13,
+            "output": "2030-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "year",
+            "number": 0,
+            "output": "2017-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "year",
+            "number": -1,
+            "output": "2016-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "day",
+            "number": 1,
+            "output": "2018-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "day",
+            "number": 2,
+            "output": "2019-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "day",
+            "number": 13,
+            "output": "2030-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "day",
+            "number": 0,
+            "output": "2017-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "day",
+            "number": -1,
+            "output": "2016-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "",
+            "number": 1,
+            "output": "2018-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "",
+            "number": 2,
+            "output": "2019-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "",
+            "number": 13,
+            "output": "2030-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "",
+            "number": 0,
+            "output": "2017-01-31 08:00:00"
+        },
+        {
+            "start": "2017-01-31 08:00:00",
+            "frequency": "",
+            "number": -1,
+            "output": "2016-01-31 08:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "week",
+            "number": 1,
+            "output": "2016-03-07 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "week",
+            "number": 2,
+            "output": "2016-03-14 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "week",
+            "number": 13,
+            "output": "2016-05-30 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "week",
+            "number": 0,
+            "output": "2016-02-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "week",
+            "number": -1,
+            "output": "2016-02-22 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "month",
+            "number": 1,
+            "output": "2016-03-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "month",
+            "number": 2,
+            "output": "2016-04-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "month",
+            "number": 13,
+            "output": "2017-03-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "month",
+            "number": 0,
+            "output": "2016-02-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "month",
+            "number": -1,
+            "output": "2016-01-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "year",
+            "number": 1,
+            "output": "2017-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "year",
+            "number": 2,
+            "output": "2018-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "year",
+            "number": 13,
+            "output": "2029-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "year",
+            "number": 0,
+            "output": "2016-02-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "year",
+            "number": -1,
+            "output": "2015-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "day",
+            "number": 1,
+            "output": "2017-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "day",
+            "number": 2,
+            "output": "2018-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "day",
+            "number": 13,
+            "output": "2029-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "day",
+            "number": 0,
+            "output": "2016-02-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "day",
+            "number": -1,
+            "output": "2015-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "",
+            "number": 1,
+            "output": "2017-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "",
+            "number": 2,
+            "output": "2018-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "",
+            "number": 13,
+            "output": "2029-03-01 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "",
+            "number": 0,
+            "output": "2016-02-29 00:00:00"
+        },
+        {
+            "start": "2016-02-29 00:00:00",
+            "frequency": "",
+            "number": -1,
+            "output": "2015-03-01 00:00:00"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "week",
+            "number": 1,
+            "output": "2018-01-07 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "week",
+            "number": 2,
+            "output": "2018-01-14 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "week",
+            "number": 13,
+            "output": "2018-04-01 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "week",
+            "number": 0,
+            "output": "2017-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "week",
+            "number": -1,
+            "output": "2017-12-24 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "month",
+            "number": 1,
+            "output": "2018-01-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "month",
+            "number": 2,
+            "output": "2018-03-03 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "month",
+            "number": 13,
+            "output": "2019-01-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "month",
+            "number": 0,
+            "output": "2017-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "month",
+            "number": -1,
+            "output": "2017-12-01 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "year",
+            "number": 1,
+            "output": "2018-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "year",
+            "number": 2,
+            "output": "2019-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "year",
+            "number": 13,
+            "output": "2030-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "year",
+            "number": 0,
+            "output": "2017-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "year",
+            "number": -1,
+            "output": "2016-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "day",
+            "number": 1,
+            "output": "2018-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "day",
+            "number": 2,
+            "output": "2019-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "day",
+            "number": 13,
+            "output": "2030-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "day",
+            "number": 0,
+            "output": "2017-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "day",
+            "number": -1,
+            "output": "2016-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "",
+            "number": 1,
+            "output": "2018-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "",
+            "number": 2,
+            "output": "2019-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "",
+            "number": 13,
+            "output": "2030-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "",
+            "number": 0,
+            "output": "2017-12-31 23:59:59"
+        },
+        {
+            "start": "2017-12-31 23:59:59",
+            "frequency": "",
+            "number": -1,
+            "output": "2016-12-31 23:59:59"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "week",
+            "number": 1,
+            "output": "2017-04-02 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "week",
+            "number": 2,
+            "output": "2017-04-09 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "week",
+            "number": 13,
+            "output": "2017-06-25 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "week",
+            "number": 0,
+            "output": "2017-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "week",
+            "number": -1,
+            "output": "2017-03-19 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "month",
+            "number": 1,
+            "output": "2017-04-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "month",
+            "number": 2,
+            "output": "2017-05-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "month",
+            "number": 13,
+            "output": "2018-04-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "month",
+            "number": 0,
+            "output": "2017-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "month",
+            "number": -1,
+            "output": "2017-02-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "year",
+            "number": 1,
+            "output": "2018-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "year",
+            "number": 2,
+            "output": "2019-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "year",
+            "number": 13,
+            "output": "2030-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "year",
+            "number": 0,
+            "output": "2017-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "year",
+            "number": -1,
+            "output": "2016-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "day",
+            "number": 1,
+            "output": "2018-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "day",
+            "number": 2,
+            "output": "2019-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "day",
+            "number": 13,
+            "output": "2030-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "day",
+            "number": 0,
+            "output": "2017-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "day",
+            "number": -1,
+            "output": "2016-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "",
+            "number": 1,
+            "output": "2018-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "",
+            "number": 2,
+            "output": "2019-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "",
+            "number": 13,
+            "output": "2030-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "",
+            "number": 0,
+            "output": "2017-03-26 01:30:00"
+        },
+        {
+            "start": "2017-03-26 01:30:00",
+            "frequency": "",
+            "number": -1,
+            "output": "2016-03-26 01:30:00"
+        }
+    ],
+    "billing": [
+        {
+            "now": "2017-01-01 00:00:00",
+            "interval": "monthly",
+            "output": "2017-02-01 00:00:00"
+        },
+        {
+            "now": "2017-01-01 00:00:00",
+            "interval": "yearly",
+            "output": "2018-01-01 00:00:00"
+        },
+        {
+            "now": "2017-01-31 12:00:00",
+            "interval": "monthly",
+            "output": "2017-03-03 12:00:00"
+        },
+        {
+            "now": "2017-01-31 12:00:00",
+            "interval": "yearly",
+            "output": "2018-01-31 12:00:00"
+        },
+        {
+            "now": "2016-02-29 12:00:00",
+            "interval": "monthly",
+            "output": "2016-03-29 12:00:00"
+        },
+        {
+            "now": "2016-02-29 12:00:00",
+            "interval": "yearly",
+            "output": "2017-03-01 12:00:00"
+        }
+    ]
+}
