@@ -11,6 +11,7 @@
 //! - [`form`], `FormHelper`.
 //! - [`money`], `MoneyHelper` and the `AmountFormatter` trait.
 //! - [`request`], `RequestHelper`.
+//! - [`search`], `SearchHelper`.
 //! - [`storage`], `StorageHelper`.
 //! - [`string`], `StringHelper`.
 
@@ -21,6 +22,7 @@ pub mod form;
 pub mod locale;
 pub mod money;
 pub mod request;
+pub mod search;
 pub mod storage;
 pub mod string;
 pub mod timezone;
