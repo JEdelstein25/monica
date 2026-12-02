@@ -34,14 +34,14 @@ pub fn register(app: &mut Registrar, schedule: &mut ScheduledEntries) {
     app.singleton(async |_| Ok(MyService::new()));
     app.commands().add::<MyCommand>();
 
-    // Scheduled entries: PHP's command name, a five-field cron frequency (UTC), and an async job.
-    schedule.add("send:reminders", "0 * * * *", send_reminders);
+    // Scheduled entries: PHP's command name, "* * * * *" (the gate decides how often it runs), and an async job.
+    schedule.add("send:reminders", "* * * * *", send_reminders);
 }
 ```
 
 Add scheduled work only through `schedule.add`, never `app.schedule()`: `app` passes every entry through `monica_core::schedule::gate`, where the CronEvent `last_run` gate lives, and `app.schedule()` would skip it. Do not use `#[schedule::tasks]` either, for the same reason.
 
-Name each entry with the PHP command it replaces (`send:reminders`, `send:stay_in_touch`, `monica:davclients`, as in `app/Console/Kernel.php`). The gate keys the shared `crons` row on that name, so a different name would let both apps run the same job in the same hour.
+Name each entry with the PHP command it replaces (`send:reminders`, `send:stay_in_touch`, `monica:davclients`, as in `app/Console/Kernel.php`). The gate keys the shared `crons` row on that name, so a different name would let both apps run the same job in the same hour. Register every entry with `"* * * * *"`: the gate runs it only when its period is due, taking the period from `monica_core::schedule::Frequency::of` (copied from `Kernel.php`; `send:reminders` is hourly). The framework's scheduler doesn't catch up on missed minutes, so an entry that fired only at minute 0 would skip a period after downtime that spans it.
 
 ## Config sections
 
