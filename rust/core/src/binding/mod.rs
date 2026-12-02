@@ -28,7 +28,30 @@
 //! `contact_id` is the `{contact}` parameter's when [`CONTACT_ID`](RouteBinding::CONTACT_ID) is
 //! set. Like PHP, it answers `404` for a guest, a missing `{contact}`, or no such row, and `500`
 //! ([`DecodeIdError::WrongId`], PHP's `WrongIdException`) for a parameter that isn't a hash.
+//!
+//! # Tests
+//!
+//! Until the auth section registers [`CurrentAccount`], every [`Bind`] answers `500`. A feature
+//! section's tests act as an account with [`testing::act_as_account`], PHP's `actingAs` for
+//! route binding, after enabling the `testing` feature under `[dev-dependencies]` only:
+//!
+//! ```toml
+//! [dev-dependencies]
+//! monica-core = { workspace = true, features = ["testing"] }
+//! ```
+//!
+//! ```ignore
+//! use monica_core::binding::testing::act_as_account;
+//!
+//! #[laravel::test]
+//! async fn a_debt_of_another_account_is_not_found(app: Application) {
+//!     act_as_account(&app, account.id);
+//!     app.get(&format!("/people/{contact}/debts/{debt}")).await.assert_not_found();
+//! }
+//! ```
 
+#[cfg(any(test, feature = "testing"))]
+pub mod testing;
 #[cfg(test)]
 mod tests;
 

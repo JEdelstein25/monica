@@ -9,6 +9,7 @@ use laravel::db;
 use laravel::model::{Column, model};
 use laravel::testing::prelude::*;
 
+use super::testing::{act_as_account, act_as_guest};
 use super::{Bind, CurrentAccount, RouteBinding};
 use crate::hashing::IdHasher;
 use crate::scoping::AccountScoped;
@@ -63,6 +64,26 @@ impl RouteBinding for Hashed {
     const CONTACT_ID: Option<Column<Self, i64>> = Some(Hashed::contact_id);
 }
 
+/// PHP's `ModelBinding`, over its own table for the `act_as_account` test.
+#[model(table = "core_test_acting")]
+struct Acting {
+    id: i64,
+    account_id: i64,
+}
+
+impl AccountScoped for Acting {
+    const ACCOUNT_ID: Column<Self, i64> = Acting::account_id;
+}
+
+impl RouteBinding for Acting {
+    const PARAMETER: &str = "acting";
+    const ID: Column<Self, i64> = Acting::id;
+}
+
+async fn acting(Bind(row): Bind<Acting>) -> String {
+    row.id.to_string()
+}
+
 async fn plain(Bind(row): Bind<Plain>) -> String {
     row.id.to_string()
 }
@@ -72,6 +93,11 @@ async fn hashed(Bind(row): Bind<Hashed>) -> String {
 }
 
 fn app() -> Application {
+    app_with(true)
+}
+
+/// The app, with [`HeaderAccount`] registered or with no `CurrentAccount` at all.
+fn app_with(header_account: bool) -> Application {
     let mut builder = Application::configure().for_testing(env!("CARGO_MANIFEST_DIR"));
     for (key, default) in [
         ("DB_TEST_HOST", "127.0.0.1"),
@@ -90,10 +116,13 @@ fn app() -> Application {
             config.discover("monica_core", env);
             crate::db::configure_testing(config, env);
         })
-        .with_services(|app| {
-            app.instance_as::<dyn CurrentAccount>(Arc::new(HeaderAccount));
+        .with_services(move |app| {
+            if header_account {
+                app.instance_as::<dyn CurrentAccount>(Arc::new(HeaderAccount));
+            }
             app.routing().web(|route| {
                 route.get("/plain/{plain}", plain);
+                route.get("/acting/{acting}", acting);
                 route.get("/people/{contact}/hashed/{hashed}", hashed);
                 route.get("/hashed/{hashed}", hashed);
             });
@@ -178,5 +207,43 @@ async fn bindings_find_rows_of_the_user_s_account_only(app: Application) -> lara
         .assert_not_found();
 
     db::query!("DROP TABLE core_test_bound").statement().await?;
+    Ok(())
+}
+
+fn app_without_current_account() -> Application {
+    app_with(false)
+}
+
+#[laravel::test(app = app_without_current_account)]
+async fn act_as_account_stands_in_for_the_auth_section(app: Application) -> laravel::Result<()> {
+    db::query!("DROP TABLE IF EXISTS core_test_acting")
+        .statement()
+        .await?;
+    db::query!(
+        "CREATE TABLE core_test_acting (id BIGINT UNSIGNED PRIMARY KEY, account_id BIGINT NOT NULL)"
+    )
+    .statement()
+    .await?;
+    // Row 7 is account A's (1), row 8 account B's (2).
+    db::query!("INSERT INTO core_test_acting VALUES (7, 1), (8, 2)")
+        .statement()
+        .await?;
+
+    // No CurrentAccount registered: the binding can't scope, a 500.
+    app.get("/acting/7").await.assert_status(500);
+
+    act_as_account(&app, 1);
+    app.get("/acting/7").await.assert_ok().assert_see("7");
+    app.get("/acting/8").await.assert_not_found();
+
+    act_as_account(&app, 2);
+    app.get("/acting/8").await.assert_ok().assert_see("8");
+
+    act_as_guest(&app);
+    app.get("/acting/8").await.assert_not_found();
+
+    db::query!("DROP TABLE core_test_acting")
+        .statement()
+        .await?;
     Ok(())
 }
