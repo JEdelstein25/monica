@@ -1,16 +1,20 @@
 //! Shared code for every Monica section, and the `core` section itself.
 //!
+//! - [`binding`]: route binding for account data, PHP's `ModelBinding*` bases.
 //! - [`crypt`]: `encrypt()`/`decrypt()` and `Crypt::encryptString()` values that PHP and Rust
 //!   both read, under `APP_KEY`.
 //! - [`db`]: the MySQL connection from Monica's `DB_*` variables, soft deletes, pruning, lazily
 //!   written uuids, and the conventions for eager loads.
+//! - [`hashing`]: PHP's `IdHasher`, the `h:…` ids in URLs and API responses.
 //! - [`helpers`]: ports of PHP's `app/Helpers` (dates, timezones, collation, locale).
 //! - [`mail`]: the SMTP mail transport.
 //! - [`scoping`]: the `account_id` filter for account-owned models.
 //! - [`schedule`]: scheduled entries and the gate they pass through.
 
+pub mod binding;
 pub mod crypt;
 pub mod db;
+pub mod hashing;
 pub mod helpers;
 pub mod mail;
 pub mod schedule;

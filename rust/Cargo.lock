@@ -3362,6 +3362,7 @@ dependencies = [
 name = "monica-core"
 version = "0.1.0"
 dependencies = [
+ "async-trait",
  "base64 0.22.1",
  "icu_collator",
  "icu_locale_core",
@@ -3370,6 +3371,7 @@ dependencies = [
  "regex",
  "serde",
  "serde_json",
+ "thiserror",
 ]
 
 [[package]]
