@@ -36,13 +36,11 @@ services:
       title: Monica PHP (legacy)
   rust-app:
     # The monica binary of monica-app at http://rust.localhost:8080, reading the shared env.
-    # MAIL_MAILER=log until rust/app registers monica_core::mail's smtp mailer (#163):
-    # laravel-rust refuses to boot when the default mailer is not defined.
     cwd: rust
     command: >-
       cargo build --locked -q -p monica-app --bin monica &&
       set -a && . ../.amp/env/shared.env && set +a &&
-      APP_URL=http://rust.localhost:8080 SESSION_COOKIE=monica_rust_session MAIL_MAILER=log SERVER_PORT="$PORT"
+      APP_URL=http://rust.localhost:8080 SESSION_COOKIE=monica_rust_session SERVER_PORT="$PORT"
       exec target/debug/monica
     port: 8080
     health: /up

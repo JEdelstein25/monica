@@ -65,9 +65,15 @@ pub fn configure() -> ApplicationBuilder {
 /// (`#[derive(Section)]` structs and `#[config::section]` functions), then calls its `configure`,
 /// so a section's own `with_config` can change what discovery loaded. Every `register` runs later.
 pub fn configure_with(sections: Vec<Section>, gate: Gate) -> ApplicationBuilder {
-    let builder = Application::configure().with_routing(|routing, _| {
-        routing.health("/up");
-    });
+    let builder = Application::configure()
+        .with_routing(|routing, _| {
+            routing.health("/up");
+        })
+        // The orb's Caddy fronts (https://localhost:8444) forward from loopback; trusting only
+        // loopback keeps X-Forwarded-* from any other client ignored.
+        .with_middleware(|middleware, _| {
+            middleware.trust_proxies(["127.0.0.1", "::1"]);
+        });
     let builder = sections.iter().fold(builder, |builder, section| {
         let crate_name = section.crate_name;
         (section.configure)(builder.with_config(move |config, env| {
