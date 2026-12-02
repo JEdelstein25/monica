@@ -134,14 +134,18 @@ CREATE DATABASE IF NOT EXISTS monica_test CHARACTER SET utf8mb4 COLLATE utf8mb4_
 "
 root_mysql() { "$opt/mysql/bin/mysql" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
 root_admin() { "$opt/mysql/bin/mysqladmin" --no-defaults -uroot --socket="$data/mysql/mysql.sock" "$@"; }
-# Both apps start from the legacy reference snapshot (#13) the first time; an existing
-# monica database, with whatever people changed in it, stays as it is.
+# Both apps and the Rust tests start from the legacy reference snapshot (#13) the first
+# time, as rust.yml does for monica_test; an existing database, with whatever people or
+# tests changed in it, stays as it is.
 mysql_bootstrap() {
   root_mysql -e "$mysql_bootstrap_sql"
-  if [[ "$(root_mysql -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='monica'")" == 0 ]]; then
-    echo "Loading scripts/legacy/reference.sql into monica"
-    root_mysql monica <"$repo/scripts/legacy/reference.sql"
-  fi
+  local db
+  for db in monica monica_test; do
+    if [[ "$(root_mysql -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='$db'")" == 0 ]]; then
+      echo "Loading scripts/legacy/reference.sql into $db"
+      root_mysql "$db" <"$repo/scripts/legacy/reference.sql"
+    fi
+  done
 }
 if root_admin ping >/dev/null 2>&1; then
   mysql_bootstrap

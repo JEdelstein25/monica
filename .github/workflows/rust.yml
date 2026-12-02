@@ -69,7 +69,11 @@ jobs:
       # Frontend first: npm run build writes public/build, which the Rust tests may read.
       - run: npm ci
       - run: npm run build
+      # laravel-vite-plugin refuses to load when CI is set (it guards against a dev server in
+      # CI); Vitest only runs tests, so bypass that check for this step.
       - run: npm test
+        env:
+          LARAVEL_BYPASS_ENV_CHECK: 1
       - run: cargo fmt --check
       - run: cargo clippy --workspace --all-targets -- -D warnings
       - run: cargo build --workspace
