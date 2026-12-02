@@ -1,0 +1,25 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:1d3f0c9e-5b7a-4c2e-9f10-3a2b4c5d6e7f
+SOURCE:https://monica.test/people/h:Mzy4n9x
+FN:Zoë O'Brien-Łukasiewicz
+N:O'Brien-Łukasiewicz;Zoë;Maria;;
+NICKNAME:Zo\, the\; first
+GENDER:F
+PHOTO;VALUE=URI:data:image/png;base64\,iVBORw0KGgoAAAANSUhEUgiVBORw0KGgoAAA
+ ANSUhEUgiVBORw0KGgoAAAANSUhEUgiVBORw0KGgoAAAANSUhEUgiVBORw0KGgoAAAANSUhEUg
+ iVBORw0KGgoAAAANSUhEUgiVBORw0KGgoAAAANSUhEUgiVBORw0KGgoAAAANSUhEUg
+ORG:ACME\; Inc\, Ltd
+TITLE:Head of Ünicode «ÿ» 日本語テキスト and a long tail to fold
+  over the limit
+BDAY:--0510
+ADR;TYPE=home:;;12 Rue de l'Église;Paris;Île-de-France;75001;France
+TEL;TYPE=cell,work:+33 1 23 45 67 89
+EMAIL;TYPE=internet,"pref:^'1^'":zoe@example.com
+SOCIALPROFILE;TYPE=twitter:https://twitter.com/zoe
+URL;VALUE=URI:https://example.com/a\,b
+NOTE:Line one\nLine two \\ with a backslash
+REV:20260101T120000Z
+CATEGORIES:friends,family\, extended
+END:VCARD

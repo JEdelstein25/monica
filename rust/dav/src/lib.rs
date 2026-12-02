@@ -1,6 +1,7 @@
 //! The `dav` section of Monica. See `rust/AGENTS.md` for what goes here.
 
 pub mod client;
+pub mod vobject;
 
 use laravel::container::Registrar;
 use laravel::foundation::ApplicationBuilder;

@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:1bc5acf0-4abe-45cb-be07-5debdce7d310
+SOURCE:http://localhost:8000/people/h:J8q5QDvrkno20yWO7n
+FN:John Doe
+N:Doe;John;;;
+GENDER:M
+PHOTO;VALUE=URI:http://localhost:8000/store/avatars/img.png
+REV:20261202T013801Z
+CATEGORIES:tag1,tag2
+END:VCARD

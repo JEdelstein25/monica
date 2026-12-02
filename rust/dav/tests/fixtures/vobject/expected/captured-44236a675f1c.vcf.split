@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:97be12c9-ad62-4d11-86c7-82cc01449df2
+SOURCE:http://localhost:8000/people/h:YG0QB2q6YjZldL8R5g
+FN:John Doe
+N:Doe;John;;;
+GENDER:M
+PHOTO;VALUE=URI:http://localhost:8000/store/avatars/img.png
+ADR:;;12;beverly hills;;90210;US
+ADR:;;12;beverly hills;;90210;US
+EMAIL:john@doe.com
+REV:20261202T013801Z
+END:VCARD

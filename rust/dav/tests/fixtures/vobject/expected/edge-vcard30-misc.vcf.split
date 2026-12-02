@@ -1,0 +1,22 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Folded Name
+N:Name;Folded;;;
+NOTE:A very long note with unicode éééééééééééééééééééé
+ éééééééééééééééééééé and 日本語日本語日本語
+ 日本語日本語 and 😀😀😀😀😀😀😀😀
+ITEM1.EMAIL;TYPE=INTERNET,pref:a@example.com
+EMAIL;TYPE=home:dup@example.com
+ITEM1.X-ABLABEL:_$!<Other>!$_
+X-SOCIALPROFILE;TYPE=twitter;X-USER=zoe:http://twitter.com/zoe
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Some; place":geo:1\,2
+TEL;TYPE="cell,voice",pref:+1 555
+PHOTO;ENCODING=b;TYPE=JPEG:aGVsbG8gd29ybGQ=
+URL;VALUE=URI:http://example.com/a\\,b
+CATEGORIES:a,b\,c,d
+ORG:ACME\; Inc;Dept
+NICKNAME:one,two
+X-WEIRD;PARAM="a^nb^^c^'d":value
+BDAY;VALUE=date:1960-05-10
+X-EMPTY:
+END:VCARD

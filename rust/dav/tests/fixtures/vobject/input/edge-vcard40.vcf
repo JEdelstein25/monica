@@ -1,0 +1,12 @@
+﻿BEGIN:VCARD
+VERSION:4.0
+UID:urn:uuid:1
+FN:Four
+N:Four;;;;
+PHOTO:data:image/png;base64,AAAA
+GENDER:M;male
+KIND:individual
+REV:20260101T000000Z
+RELATED;TYPE=friend:urn:uuid:2
+X-NAME+PLUS;X-P=a+b:v
+END:VCARD

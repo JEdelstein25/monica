@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+END:VTIMEZONE
+BEGIN:VTODO
+UID:7f6e5d4c-3b2a-4190-8f7e-6d5c4b3a2910
+SUMMARY:Call Zoë about the trip\; bring maps\, tickets
+DTSTAMP:20260102T030405Z
+CREATED:20260102T030405Z
+DESCRIPTION:First line\nSecond line\, which is long enough that sabre has t
+ o fold it at seventy-five octets
+ATTACH:https://monica.test/people/h:Mzy4n9x
+STATUS:COMPLETED
+COMPLETED:20260103T000000Z
+END:VTODO
+END:VCALENDAR

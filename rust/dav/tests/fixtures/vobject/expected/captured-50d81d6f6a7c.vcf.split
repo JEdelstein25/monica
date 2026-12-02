@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:sabre-vobject-28b6ad14-375b-4ec8-8e09-429542e0a0c9
+N:John;Doe;;;
+EMAIL:john@doe.com
+END:VCARD

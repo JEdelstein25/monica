@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:d403af1c-8492-4e9b-9833-cf18c795dfa9
+SOURCE:http://localhost:8000/people/h:j5MYEGzZNOpoDnmbPp
+FN:John Doe
+N:Doe;John;;;
+GENDER:M
+PHOTO;VALUE=URI:http://localhost:8000/store/avatars/img.png
+REV:20261202T013814Z
+END:VCARD

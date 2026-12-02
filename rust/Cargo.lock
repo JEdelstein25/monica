@@ -3391,6 +3391,7 @@ dependencies = [
  "roxmltree",
  "thiserror",
  "url",
+ "uuid",
 ]
 
 [[package]]

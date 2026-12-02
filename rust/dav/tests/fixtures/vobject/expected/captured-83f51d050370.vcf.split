@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:sabre-vobject-21f2faa7-fc0c-463d-8442-83351119a253
+PHOTO;VALUE=URI:gravatar
+END:VCARD

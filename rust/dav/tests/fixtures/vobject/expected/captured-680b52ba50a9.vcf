@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 4.5.4//EN
+UID:sabre-vobject-2df2176f-a99c-4af0-aad8-4269778e6c8c
+FN:John Doe
+N:Doe;John;;;
+NICKNAME:the nickname
+END:VCARD
