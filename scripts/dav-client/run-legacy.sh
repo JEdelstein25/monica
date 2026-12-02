@@ -13,6 +13,10 @@ PORT="${DAV_PORT:-8001}"
 cd "$ROOT"
 
 "$ROOT/scripts/legacy/bootstrap-db.sh" >/dev/null
+# Contact hashids appear in vCard SOURCE and event URLs. .agents/setup draws a random
+# HASH_SALT per orb, so pin the salt and length for this run; process env wins over
+# .env in Laravel. Not a secret: the Rust app must use the same values for #98.
+export HASH_SALT=monica-dav-client-baseline HASH_LENGTH=18
 # The DAV routes are rate limited per user in the Redis cache; start each run fresh.
 php artisan cache:clear -q
 "$ROOT/scripts/legacy/tinker.sh" --execute "require '$HERE/seed.php';"

@@ -357,7 +357,7 @@
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000001
-SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+SOURCE:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 FN:Ada Lovelace (Enchantress)
 N:Lovelace;Ada;;;
 NICKNAME:Enchantress
@@ -379,7 +379,7 @@ END:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000002
-SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+SOURCE:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 FN:Alan Turing
 N:Turing;Alan;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
@@ -400,7 +400,7 @@ END:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000003
-SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+SOURCE:{{BASE}}/people/h:8gp0oPwkQ0WQNY2yr9
 FN:Grace Hopper
 N:Hopper;Grace;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
@@ -420,7 +420,7 @@ END:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000004
-SOURCE:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+SOURCE:{{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
 FN:Edsger Dijkstra
 N:Dijkstra;Edsger;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000004.jpg?{{MTIME}}
@@ -461,8 +461,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Ada Lovelace (Enchantress)
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
-DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VEVENT
 END:VCALENDAR
 </cal:calendar-data>
@@ -490,8 +490,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Alan Turing
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
-DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
+DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:zjmPYbKEO2krnN759v
 END:VEVENT
 END:VCALENDAR
 </cal:calendar-data>
@@ -519,8 +519,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Edsger Dijkstra
-ATTACH:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
-DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+ATTACH:{{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
+DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
 END:VEVENT
 END:VCALENDAR
 </cal:calendar-data>
@@ -555,7 +555,7 @@ SUMMARY:Buy a birthday present for Ada
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 DESCRIPTION:A first edition of the Notes.
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VTODO
 END:VCALENDAR
 </cal:calendar-data>
@@ -580,7 +580,7 @@ UID:44444444-4444-4444-8444-000000000002
 SUMMARY:Read On Computable Numbers
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 STATUS:COMPLETED
 COMPLETED:20260102T090000Z
 END:VTODO
@@ -627,7 +627,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000001
-SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+SOURCE:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 FN:Ada Lovelace (Enchantress)
 N:Lovelace;Ada;;;
 NICKNAME:Enchantress
@@ -646,7 +646,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000002
-SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+SOURCE:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 FN:Alan Turing
 N:Turing;Alan;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
@@ -664,7 +664,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000003
-SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+SOURCE:{{BASE}}/people/h:8gp0oPwkQ0WQNY2yr9
 FN:Grace Hopper
 N:Hopper;Grace;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
@@ -681,7 +681,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000004
-SOURCE:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+SOURCE:{{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
 FN:Edsger Dijkstra
 N:Dijkstra;Edsger;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000004.jpg?{{MTIME}}
@@ -710,8 +710,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Ada Lovelace (Enchantress)
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
-DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VEVENT
 END:VCALENDAR
 
@@ -736,8 +736,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Alan Turing
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
-DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
+DESCRIPTION:See Alan Turing’s profile: {{BASE}}/people/h:zjmPYbKEO2krnN759v
 END:VEVENT
 END:VCALENDAR
 
@@ -762,8 +762,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Edsger Dijkstra
-ATTACH:{{BASE}}/people/h:XBblPJQr4K7OyLDxdj
-DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:XBblPJQr4K7OyLDxdj
+ATTACH:{{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
+DESCRIPTION:See Edsger Dijkstra’s profile: {{BASE}}/people/h:VnG1gXzkpPk7ZOP0r5
 END:VEVENT
 END:VCALENDAR
 
@@ -786,7 +786,7 @@ SUMMARY:Buy a birthday present for Ada
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 DESCRIPTION:A first edition of the Notes.
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VTODO
 END:VCALENDAR
 
@@ -808,7 +808,7 @@ UID:44444444-4444-4444-8444-000000000002
 SUMMARY:Read On Computable Numbers
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 STATUS:COMPLETED
 COMPLETED:20260102T090000Z
 END:VTODO
@@ -1060,7 +1060,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000001
-SOURCE:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+SOURCE:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 FN:Ada Lovelace (Enchantress)
 N:Lovelace;Ada;;;
 NICKNAME:Enchantress
@@ -1079,7 +1079,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000002
-SOURCE:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+SOURCE:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 FN:Alan Mathison Turing
 N:Turing;Alan;Mathison;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000002.jpg?{{MTIME}}
@@ -1098,7 +1098,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:11111111-1111-4111-8111-000000000003
-SOURCE:{{BASE}}/people/h:bZRdweDzgWzP0jJgWa
+SOURCE:{{BASE}}/people/h:8gp0oPwkQ0WQNY2yr9
 FN:Grace Hopper
 N:Hopper;Grace;;;
 PHOTO;VALUE=URI:{{BASE}}/store/avatars/11111111-1111-4111-8111-000000000003.jpg?{{MTIME}}
@@ -1115,7 +1115,7 @@ BEGIN:VCARD
 VERSION:3.0
 PRODID:-//Sabre//Sabre VObject 4.5.4//EN
 UID:55555555-5555-4555-8555-000000000001
-SOURCE:{{BASE}}/people/h:O9xwoNApPEzaXv6G5M
+SOURCE:{{BASE}}/people/h:9DGZgz5W2rWdqVXJpO
 FN:Margaret Hamilton (Maggie)
 N:Hamilton;Margaret;;;
 NICKNAME:Maggie
@@ -1235,8 +1235,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 SUMMARY:Birthday of Ada Lovelace (Enchantress)
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
-DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
+DESCRIPTION:See Ada Lovelace (Enchantress)’s profile: {{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VEVENT
 END:VCALENDAR
 
@@ -1261,8 +1261,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:{{NOW}}
 CREATED:{{NOW}}
 SUMMARY:Birthday of Alan Mathison Turing
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
-DESCRIPTION:See Alan Mathison Turing’s profile: {{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
+DESCRIPTION:See Alan Mathison Turing’s profile: {{BASE}}/people/h:zjmPYbKEO2krnN759v
 END:VEVENT
 END:VCALENDAR
 
@@ -1287,8 +1287,8 @@ RRULE:FREQ=YEARLY
 DTSTAMP:{{NOW}}
 CREATED:{{NOW}}
 SUMMARY:Birthday of Margaret Hamilton (Maggie)
-ATTACH:{{BASE}}/people/h:O9xwoNApPEzaXv6G5M
-DESCRIPTION:See Margaret Hamilton (Maggie)’s profile: {{BASE}}/people/h:O9xwoNApPEzaXv6G5M
+ATTACH:{{BASE}}/people/h:9DGZgz5W2rWdqVXJpO
+DESCRIPTION:See Margaret Hamilton (Maggie)’s profile: {{BASE}}/people/h:9DGZgz5W2rWdqVXJpO
 END:VEVENT
 END:VCALENDAR
 
@@ -1398,7 +1398,7 @@ SUMMARY:Buy a birthday present for Ada
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
 DESCRIPTION:A first edition of the Notes.
-ATTACH:{{BASE}}/people/h:G9KBowPpxXpn4xgWlD
+ATTACH:{{BASE}}/people/h:Pqgy2pnE8wkRA4rKaX
 END:VTODO
 END:VCALENDAR
 
@@ -1420,7 +1420,7 @@ UID:44444444-4444-4444-8444-000000000002
 SUMMARY:Read On Computable Numbers
 DTSTAMP:20260102T090000Z
 CREATED:20260102T090000Z
-ATTACH:{{BASE}}/people/h:lEPdOG07ybra36nxqD
+ATTACH:{{BASE}}/people/h:zjmPYbKEO2krnN759v
 STATUS:COMPLETED
 COMPLETED:20260102T090000Z
 END:VTODO

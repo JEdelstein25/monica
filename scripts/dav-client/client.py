@@ -237,8 +237,11 @@ class Session:
 def tick():
     """Moves to the next second. Monica's sync tokens and updated_at have one-second
     resolution, so a change in the same second as a token is not seen as newer than it.
-    A real client never syncs that fast; waiting keeps the session deterministic."""
-    time.sleep(1.1)
+    A real client never syncs that fast; waiting keeps the session deterministic.
+    Each phase also starts just after a second boundary: a sync-collection mints its
+    token and then re-exports modified cards (ExportVCard saves the contact), and both
+    must fall in the same second, or the next sync mints an extra token."""
+    time.sleep(2.05 - time.time() % 1)
 
 
 def run(s):

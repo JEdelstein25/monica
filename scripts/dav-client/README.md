@@ -27,6 +27,21 @@ bytes every time. It needs the dev services (`amp orb services ensure`).
 
 Auth is HTTP Basic with the user's email and the token as the password.
 
+## Hashids
+
+Contact hashids, such as `/people/h:…` in vCard `SOURCE` and in birthday and task URLs,
+depend on `HASH_SALT` and `HASH_LENGTH`. `.agents/setup` draws a random salt per orb in
+`.amp/env/shared.env`. So that the baseline is the same in every orb, `run-legacy.sh` pins
+these values in the environment of the PHP processes it seeds and serves with. Process
+environment wins over `.env`, and `shared.env` itself is left alone:
+
+    HASH_SALT=monica-dav-client-baseline
+    HASH_LENGTH=18
+
+They are not secret. Run the Rust app with the same two values when you compare it with
+the baseline. Hashids are compared as they are, not replaced by placeholders, so a hashid
+mismatch shows up in the diff.
+
 ## Seed data
 
 `seed.php` runs through tinker on the real clock, because MinIO rejects the avatar
@@ -56,9 +71,12 @@ rows. The session's first sync-collection then mints the first token.
 - `{{sync-N}}` and `{{etag-N}}` are numbered by first appearance, so a repeated value keeps
   its number. `{{uuid-N}}` is numbered by the content of the item it names, because random
   UUIDs sort differently on every run. Runs of item GETs are listed in that order too.
-- The client waits just over a second between phases. Monica's sync tokens and
-  `updated_at` have one-second resolution, so a change made in the same second as a token
-  is not newer than the token. A real client never syncs that fast.
+- The client waits until just after the second boundary that follows the next full second
+  before each phase. Monica's sync tokens and `updated_at` have one-second resolution, so
+  a change made in the same second as a token is not newer than the token. A
+  sync-collection also mints its token before it re-exports the modified cards, and
+  `ExportVCard` saves the contact. Starting at a boundary keeps both in the same second;
+  otherwise the next sync mints an extra token. A real client never syncs that fast.
 
 ## What the PHP baseline shows
 
