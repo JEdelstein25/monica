@@ -1,5 +1,7 @@
 ## Migration
 
+Migration Tracker: https://monica-migration--amp.onamp.dev
+
 This repository is being migrated: Monica 4.x, a Laravel 9 PHP app, to Laravel Rust (the `laravel-rust` crate, beta). Agents work on the migration through the code-migration plugin. The Migration Tracker at https://monica-migration--amp.onamp.dev is the shared record: the brief, the sections, their issues, the decisions, and the dashboard people watch. Read it with `migration_state` at the start of every turn, because people and other threads change it.
 
 ### Threads
