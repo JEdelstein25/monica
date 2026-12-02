@@ -39,6 +39,11 @@ jobs:
       mailpit:
         image: axllent/mailpit:v1.34.1
         ports: ['1025:1025', '8025:8025']
+        # Like the orb's mailpit service: accept any SMTP login over plain text, as Monica's
+        # MAIL_USERNAME/MAIL_PASSWORD send one.
+        env:
+          MP_SMTP_AUTH_ACCEPT_ANY: 1
+          MP_SMTP_AUTH_ALLOW_INSECURE: 1
     steps:
       - uses: actions/checkout@v4
       # Like scripts/legacy/bootstrap-db.sh: utf8mb4_unicode_ci databases, with the seeded
