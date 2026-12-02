@@ -3322,8 +3322,13 @@ dependencies = [
 name = "monica-api"
 version = "0.1.0"
 dependencies = [
+ "async-trait",
  "laravel-rust",
+ "monica-app",
  "monica-core",
+ "monica-frontend",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

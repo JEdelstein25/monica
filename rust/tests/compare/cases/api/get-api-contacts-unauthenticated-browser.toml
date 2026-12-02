@@ -1,0 +1,3 @@
+description = "Unauthenticated GET /api/contacts without Accept: application/json redirects to loginRedirect"
+method = "GET"
+path = "/api/contacts"

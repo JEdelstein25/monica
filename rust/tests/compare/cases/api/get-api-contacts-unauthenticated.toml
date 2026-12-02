@@ -1,0 +1,6 @@
+description = "Unauthenticated GET /api/contacts asking for JSON gets 401 Unauthenticated."
+method = "GET"
+path = "/api/contacts"
+
+[headers]
+Accept = "application/json"
