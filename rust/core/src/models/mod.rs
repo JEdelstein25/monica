@@ -39,7 +39,8 @@ mod tests;
 pub use self::account::{Account, Company, GENDER_TRANSLATION_KEYS, Place};
 pub use self::contact::{
     Address, AddressContactFieldLabel, Contact, ContactField, ContactFieldContactFieldLabel,
-    ContactFieldLabel, ContactFieldType, ContactTag, Gender, Occupation, Tag,
+    ContactFieldLabel, ContactFieldType, ContactTag, Gender, Occupation, Reminder, ReminderOutbox,
+    ReminderRule, Tag,
 };
 pub use self::instance::{
     AuditLog, Emotion, Instance, PrimaryEmotion, SecondaryEmotion, SpecialDate, Statistic,

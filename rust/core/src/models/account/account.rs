@@ -5,8 +5,8 @@ use laravel::time::Timestamp;
 use crate::db::HasUuid;
 use crate::models::{
     Address, AuditLog, Company, Contact, ContactField, ContactFieldType, Gender, Module,
-    Occupation, Place, Relationship, RelationshipType, RelationshipTypeGroup, SpecialDate, Tag,
-    User,
+    Occupation, Place, Relationship, RelationshipType, RelationshipTypeGroup, Reminder,
+    ReminderOutbox, ReminderRule, SpecialDate, Tag, User,
 };
 
 /// The translation keys of the three genders a new account gets, with each gender's `type`:
@@ -20,8 +20,8 @@ pub const GENDER_TRANSLATION_KEYS: [(&str, &str); 3] = [
 
 /// A row of `accounts`: PHP's `App\Models\Account\Account`.
 ///
-/// Relationships to models that aren't ported yet (activities, reminder rules and the rest of
-/// PHP's `hasMany`) are added by the tasks that port them. PHP's
+/// Relationships to models that aren't ported yet (activities and the rest of PHP's
+/// `hasMany`) are added by the tasks that port them. PHP's
 /// `contacts()` is [`all_contacts`](Self::all_contacts) in the default address book:
 /// `account.all_contacts().filter(Contact::in_address_book(None))`.
 /// Read the uuid with [`HasUuid::ensure_uuid`].
@@ -83,6 +83,12 @@ pub struct Account {
     pub relationship_types: HasMany<RelationshipType>,
     #[has_many]
     pub relationship_type_groups: HasMany<RelationshipTypeGroup>,
+    #[has_many]
+    pub reminders: HasMany<Reminder>,
+    #[has_many]
+    pub reminder_outboxes: HasMany<ReminderOutbox>,
+    #[has_many]
+    pub reminder_rules: HasMany<ReminderRule>,
 }
 
 impl HasUuid for Account {

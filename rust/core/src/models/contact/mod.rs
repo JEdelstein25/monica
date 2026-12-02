@@ -7,6 +7,7 @@ mod contact;
 mod fields;
 mod gender;
 mod occupation;
+mod reminders;
 mod tag;
 
 pub use self::contact::Contact;
@@ -17,4 +18,5 @@ pub use self::fields::{
 };
 pub use self::gender::Gender;
 pub use self::occupation::Occupation;
+pub use self::reminders::{Reminder, ReminderOutbox, ReminderRule};
 pub use self::tag::{ContactTag, Tag, TagContactCount};

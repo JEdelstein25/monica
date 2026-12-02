@@ -11,7 +11,9 @@ use crate::binding::RouteBinding;
 use crate::db::{HasUuid, Prunable, SoftDeletes};
 use crate::helpers::locale::lang;
 use crate::models::Account;
-use crate::models::{Address, ContactField, ContactTag, Gender, Occupation, Relationship, Tag};
+use crate::models::{
+    Address, ContactField, ContactTag, Gender, Occupation, Relationship, Reminder, Tag,
+};
 use crate::scoping::AccountScoped;
 
 /// PHP's `App\Models\Contact\Contact`: a person in an account's address book.
@@ -34,7 +36,7 @@ use crate::scoping::AccountScoped;
 ///
 /// Not yet ported, because the model on the other side isn't: `account`, `addressBook`,
 /// `activities`, `activityStatistics`, `debts`, `gifts`, `notes`,
-/// `reminders`, `tasks`, `calls`, `entries`, `pets`, `specialDates`,
+/// `tasks`, `calls`, `entries`, `pets`, `specialDates`,
 /// `birthdate`, `deceasedDate`, `firstMetDate`, `conversations`, `messages`, `documents`,
 /// `photos`, `lifeEvents`, `avatarPhoto` and `logs`, and the methods that read them.
 #[model(table = "contacts", hooks)]
@@ -115,6 +117,8 @@ pub struct Contact {
     pub addresses: HasMany<Address>,
     #[has_many]
     pub occupations: HasMany<Occupation>,
+    #[has_many]
+    pub reminders: HasMany<Reminder>,
     /// The tags, with the `contact_tag` row.
     #[belongs_to_many]
     pub tags: BelongsToMany<Tag, ContactTag>,
